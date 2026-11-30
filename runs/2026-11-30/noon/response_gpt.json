@@ -1,0 +1,222 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": 15.14,
+        "trend": "accelerating"
+      },
+      {
+        "name": "渔业",
+        "5d_pct": 12.58,
+        "trend": "steady"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": 11.74,
+        "trend": "accelerating"
+      },
+      {
+        "name": "自动化设备",
+        "5d_pct": 11.72,
+        "trend": "accelerating"
+      },
+      {
+        "name": "数字媒体",
+        "5d_pct": 11.08,
+        "trend": "accelerating"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "航空机场",
+        "5d_pct": -2.52,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "乘用车",
+        "5d_pct": -1.64,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "油气开采Ⅱ",
+        "5d_pct": -1.56,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "白色家电",
+        "5d_pct": -1.23,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": -0.95,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "0/4 positions in hot sectors — all 4 in cold sectors (cold_days=1)",
+    "regime": "科技/算力/半导体主线加速(国常会'国家队'稳市+黄仁勋复职催化)，红利防御(银行/电力/公路/白电)遭系统性抛售，风格极致切向成长"
+  },
+  "position_decisions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "新仓2日浮盈+0.44%；铁路公路从开仓时hot(rank27)滑至cold(rank111/128,cold_days=1未达3日不触发行业卖出)；未触止损13.01；红利公路被成长虹吸为红旗，若cold_days达3日按纪律卖出",
+      "sector_rank": "铁路公路 rank111/128 (cold, cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": 0.44,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "HOLD",
+      "reason": "时间止损14/15日逼近(机械层INFO，明日触发除非PnL达+3%)，浮亏-0.21%<3%无例外；电力转cold(rank112/128)；今日不抢跑，明日机械时间止损，预备离场不找理由",
+      "sector_rank": "电力 rank112/128 (cold, cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": -0.21,
+      "days_held": 14,
+      "exit_price": null
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "action": "HOLD",
+      "reason": "浮盈+4.8%(另有中期分红874.42元到账)，未达+10%抬止损线；江苏交控增持至15.09%催化新鲜(中国基金报11-25)；城商行Ⅱ从top5.5%滑至cold(rank123/128,cold_days=1未达3日)，银行遭科技虹吸；让赢家奔跑，冷3日即卖纪律盯紧",
+      "sector_rank": "城商行Ⅱ rank123/128 (cold, cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": 4.8,
+      "days_held": 14,
+      "exit_price": null
+    },
+    {
+      "code": "601077",
+      "name": "渝农商行",
+      "action": "SELL",
+      "reason": "stop_proximity CRITICAL(距止损6.85仅1.72%)+农商行Ⅱ转cold(rank122/128)+银行遭科技虹吸集体回调+11-27被罚600万(10项违规,澎湃新闻)负面催化；h024主动止损不等-5%精确触发",
+      "sector_rank": "农商行Ⅱ rank122/128 (cold, cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": -3.33,
+      "days_held": 5,
+      "exit_price": 6.97
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "通信设备hot(rank3/128)、RPS94.78扩展区可豁免、0风险，但dist_ma5 6.3%>6%追高(Rule 2b不可协商)，仅超0.3pp——等回踩MA5/MA10",
+      "rps120": 94.78
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体hot(rank8/128)、RPS93.7，但dist_ma5 15.5%/dist_ma10 16.8%/dist_ma20 13.6%全线极端超买，Rule 2b跳过",
+      "rps120": 93.7
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备hot(rank15/128)、MA全在均线下方不追高，但RPS120=95.92>95%封顶(Rule 2不可移除)，边际超限等RPS回落",
+      "rps120": 95.92
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电hot(rank28/128)、不追高，但RPS120=95.31>95%封顶，边际超限",
+      "rps120": 95.31
+    },
+    {
+      "code": "601728",
+      "name": "中国电信",
+      "reason": "通信服务hot(rank39/128)，RPS120=97.51>95%封顶",
+      "rps120": 97.51
+    },
+    {
+      "code": "600941",
+      "name": "中国移动",
+      "reason": "通信服务hot(rank39/128)，RPS120=96.17>95%封顶",
+      "rps120": 96.17
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "汽车零部件hot(rank36/128)，RPS98.28>95%封顶且dist_ma5 24.4%极端追高",
+      "rps120": 98.28
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "通信设备hot(rank3/128)，RPS99.4>95%封顶且dist_ma5 16.3%追高",
+      "rps120": 99.4
+    },
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "reason": "白色家电cold(rank125/128)，死板块不进场(Rule 1)",
+      "rps120": 94.8
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "reason": "调味发酵品Ⅱcold(rank113/128)且11-27刚止损离场(-3.87%)，重入举证不足(价位/形态/催化无新变化)",
+      "rps120": 91.75
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "reason": "电网设备mid(rank74/128)非top30%，板块不热不进场(Rule 1)",
+      "rps120": 90.25
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "强势breadth(7.38:1,164涨停)不等于有合规买入：今日hot板块候选全部倒在RPS>95%封顶或dist_ma超限追高两关，正确动作是持币而非强凑仓位",
+      "type": "signal",
+      "tags": [
+        "entry-filter",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h013, h027",
+      "mechanism": "涨得最快的主线个股动量已极致拥挤(RPS>95)且远离均线，追进去的均值回归风险大于踏空风险"
+    },
+    {
+      "text": "4只持仓全部滑入cold板块(cold_days=1)是组合级红旗：红利防御被成长系统性虹吸，若轮动延续2日，cold-3日纪律将同时触发多只持仓",
+      "type": "observation",
+      "tags": [
+        "sector",
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076, h203",
+      "mechanism": "国常会稳市+黄仁勋复职把资金从防御压舱石(银行/电力/公路)抽向科技成长，红利阶段性失效"
+    },
+    {
+      "text": "IV'极度恐慌'(avg IV rank 0.86)与强势breadth并存是背离信号：期权在高波动定价而现货狂拉，只接受最强setup且默认宽止损，不冻结也不追高",
+      "type": "signal",
+      "tags": [
+        "timing",
+        "position-sizing"
+      ],
+      "evidence_type": "supporting",
+      "mechanism": "高IV意味着未来波动放大、入场盈亏不对称性上升，但对已过全部硬门槛的最强标的不构成一票否决"
+    },
+    {
+      "text": "渝农商行案例再验证h024：stop_proximity CRITICAL(1.7%)+板块转cold+个股利空(被罚600万)三重共振时，主动止损优于等-5%精确触发",
+      "type": "heuristic",
+      "tags": [
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h024",
+      "mechanism": "接近止损时剩余缓冲已无法抵御跳空风险，且板块与个股消息面同时恶化，等精确触发反而扩大亏损"
+    }
+  ],
+  "market_summary": "强势放量普涨延续：breadth 7.38:1(4798涨/650跌)、164涨停/0跌停、3/3指数红、科创50+4.6%；国常会首次定调'加力国家队稳市'+类平准基金(财联社11-30)解除流动性负反馈，国产算力链(华为昇腾/半导体设备材料)成结构主线。IV却极端高位(avg IV rank 0.86,'极度恐慌'信号)——期权高波动定价与强势spot背离，属'仅最强setup可进'环境。核心矛盾在轮动方向：4只持仓全部落在cold板块(银行/电力/公路，cold_days=1)，红利防御被系统性抛售(新浪财经：红利属性阶段性失效)，组合站在轮动错误一侧；候选池hot板块标的要么RPS>95%封顶要么dist_ma超限追高，今日无合规买入，保持85.6%现金。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-30",
   "hypotheses": [
     {
       "id": "h001",
@@ -2601,7 +2601,7 @@
       "type": "signal",
       "status": "rule",
       "created": "2026-04-02",
-      "lastTested": "2026-11-27",
+      "lastTested": "2026-11-30",
       "mechanism": "Once price is within 1-2% of the stop, randomness and opening gaps dominate; waiting for exact triggers worsens realized exits.",
       "evidence": {
         "supporting": [
@@ -2760,6 +2760,10 @@
           {
             "date": "2026-11-27",
             "detail": "stop_proximity CRITICAL(距止损<1.2%)+跌破全部均线时主动离场(h024)再次验证：中炬高新-3.87%未触-5%硬止损但已符主动止损条件，不等精确触发"
+          },
+          {
+            "date": "2026-11-30",
+            "detail": "渝农商行案例再验证h024：stop_proximity CRITICAL(1.7%)+板块转cold+个股利空(被罚600万)三重共振时，主动止损优于等-5%精确触发"
           }
         ],
         "contradicting": [
@@ -2773,9 +2777,9 @@
           }
         ]
       },
-      "sampleSize": 41,
-      "hitRate": 0.951,
-      "confidence": 0.93,
+      "sampleSize": 42,
+      "hitRate": 0.952,
+      "confidence": 0.932,
       "tags": [
         "exit-rule",
         "timing"
@@ -4832,7 +4836,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-11-27",
+      "lastTested": "2026-11-30",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5087,6 +5091,10 @@
           {
             "date": "2026-11-27",
             "detail": "单日内板块级轮动可瞬间完成：国常会'平准基金'表态+英伟达停发东南亚后科技虹吸全市场，城商行Ⅱ一天内从top5.5%(rank7)滑至cold(rank123)、农商行Ⅱ/电力/铁路公路同步转冷。cold_days=1尚不触发行业卖出，但若连续3日cold，Sector Overlay将对全部持仓机械卖出——需提前预备换仓而非临场决策"
+          },
+          {
+            "date": "2026-11-30",
+            "detail": "4只持仓全部滑入cold板块(cold_days=1)是组合级红旗：红利防御被成长系统性虹吸，若轮动延续2日，cold-3日纪律将同时触发多只持仓"
           }
         ],
         "contradicting": [
@@ -5096,8 +5104,8 @@
           }
         ]
       },
-      "sampleSize": 64,
-      "hitRate": 0.984,
+      "sampleSize": 65,
+      "hitRate": 0.985,
       "confidence": 0.97,
       "tags": [
         "sector",
@@ -7102,9 +7110,9 @@
       "id": "h139",
       "text": "IV Rank整体仍处极度恐慌区间（科创50=95.65%, 创业板=86.05%），但广度2.35:1+三大指数全红表明恐慌正在消退。当前是「恐慌后的反弹窗口」——高IV提供机会但也要求更严格的风控和仓位管理。",
       "type": "observation",
-      "status": "hypothesis",
+      "status": "validated",
       "created": "2026-08-04",
-      "lastTested": "2026-11-04",
+      "lastTested": "2026-11-30",
       "mechanism": "高IV+强广度=恐慌消退初期的反弹窗口，应参与但控制仓位（本次总仓位~38%，保留62%现金应对高IV冲击）",
       "evidence": {
         "supporting": [
@@ -7123,13 +7131,17 @@
           {
             "date": "2026-11-04",
             "detail": "IV'极度恐慌'(均值0.85)+breadth 0.44:1双弱共振时，即使机械层sizing_multiplier=0.5放行半仓，判断层仍应默认空仓。高IV可能是超卖反弹机会，但配合弱宽度时短期剧烈波动概率高，不宜主动承担新风险"
+          },
+          {
+            "date": "2026-11-30",
+            "detail": "IV'极度恐慌'(avg IV rank 0.86)与强势breadth并存是背离信号：期权在高波动定价而现货狂拉，只接受最强setup且默认宽止损，不冻结也不追高"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 4,
+      "sampleSize": 5,
       "hitRate": 1.0,
-      "confidence": 0.833,
+      "confidence": 0.857,
       "tags": [
         "timing",
         "position-sizing"
@@ -7812,9 +7824,9 @@
       "id": "h156",
       "text": "指数全绿（3/3：上证+0.42%、深成+0.73%、创业板+1.61%）但涨跌家数0.74:1（2287涨/3095跌、56涨停/0跌停）是典型'二八分化'窄幅行情——医药/半导体/通信权重拉指数，多数个股下跌。此环境正确动作是持有赢家+保留现金，不强行开新仓。",
       "type": "signal",
-      "status": "hypothesis",
+      "status": "validated",
       "created": "2026-08-13",
-      "lastTested": "2026-11-13",
+      "lastTested": "2026-11-30",
       "mechanism": "指数由大盘权重贡献，breadth为负说明资金高度集中少数板块，此时分散性新开仓胜率低，且易被权重股补跌带崩。",
       "evidence": {
         "supporting": [
@@ -7833,13 +7845,17 @@
           {
             "date": "2026-11-13",
             "detail": "弱市（涨跌比0.78:1、仅1/3指数收红）且无任何候选处于当日top5板块时，正确决策是new_positions空仓——即使entry_regime允许半仓开新，弱市+无板块确认=跳过。"
+          },
+          {
+            "date": "2026-11-30",
+            "detail": "强势breadth(7.38:1,164涨停)不等于有合规买入：今日hot板块候选全部倒在RPS>95%封顶或dist_ma超限追高两关，正确动作是持币而非强凑仓位"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 4,
+      "sampleSize": 5,
       "hitRate": 1.0,
-      "confidence": 0.833,
+      "confidence": 0.857,
       "tags": [
         "entry-filter",
         "timing"

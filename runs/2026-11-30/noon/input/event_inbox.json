@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-11-30",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 14,
+    "new": 2,
+    "pending": 2,
+    "expired": 0,
+    "ai_retired": 2,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 10,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 2,
+    "fetch_errors": 0,
+    "empty_days": 3,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 2,
+    "kept": 0,
+    "skipped": 2,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261130-2204ac09",
+        "name": "美国英伟达GTC华盛顿特区大会",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "英伟达GTC大会属行业会议，非系统性政策事件，对A股整体影响有限"
+      },
+      {
+        "id": "wscn-20261130-b8daa4fc",
+        "name": "美国亚马逊AWS技术大会",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "亚马逊AWS技术大会为产品发布与行业交流，非系统性宏观事件"
+      }
+    ],
+    "provider": "openai",
+    "model": "deepseek-v4-pro",
+    "tokens_in": 1458,
+    "tokens_out": 131
+  },
+  "pending_items": []
+}

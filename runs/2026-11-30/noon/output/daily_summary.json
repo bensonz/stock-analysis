@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-30",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 13.75,
+      "pnl_pct": 0.44,
+      "note": "新仓2日浮盈+0.44%；铁路公路从开仓时hot(rank27)滑至cold(rank111/128,cold_days=1未达3日不触发行业卖出)；未触止损13.01；红利公路被成长虹吸为红旗，若cold_days达3日按纪律卖出"
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "HOLD",
+      "price": 4.67,
+      "pnl_pct": -0.21,
+      "note": "时间止损14/15日逼近(机械层INFO，明日触发除非PnL达+3%)，浮亏-0.21%<3%无例外；电力转cold(rank112/128)；今日不抢跑，明日机械时间止损，预备离场不找理由"
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "action": "HOLD",
+      "price": 13.11,
+      "pnl_pct": 4.8,
+      "note": "浮盈+4.8%(另有中期分红874.42元到账)，未达+10%抬止损线；江苏交控增持至15.09%催化新鲜(中国基金报11-25)；城商行Ⅱ从top5.5%滑至cold(rank123/128,cold_days=1未达3日)，银行遭科技虹吸；让赢家奔跑，冷3日即卖纪律盯紧"
+    },
+    {
+      "code": "601077",
+      "name": "渝农商行",
+      "action": "SELL",
+      "price": 6.97,
+      "pnl_pct": -3.33,
+      "note": "stop_proximity CRITICAL(距止损6.85仅1.72%)+农商行Ⅱ转cold(rank122/128)+银行遭科技虹吸集体回调+11-27被罚600万(10项违规,澎湃新闻)负面催化；h024主动止损不等-5%精确触发"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 3,
+    "totalEquity": 959604.36,
+    "dayPnl": 818.0,
+    "dayReturnPct": 0.09,
+    "totalReturnPct": -4.04,
+    "unrealizedPnl": 2056.0,
+    "realizedPnl": -42451.64,
+    "cashPct": 88.74
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 7.3815,
+    "up": 4798,
+    "down": 650,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 164,
+    "limit_downs": 0,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 7.38:1, 3/3 major indices green, 164 limit-ups / 0 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "强势放量普涨延续：breadth 7.38:1(4798涨/650跌)、164涨停/0跌停、3/3指数红、科创50+4.6%；国常会首次定调'加力国家队稳市'+类平准基金(财联社11-30)解除流动性负反馈，国产算力链(华为昇腾/半导体设备材料)成结构主线。IV却极端高位(avg IV rank 0.86,'极度恐慌'信号)——期权高波动定价与强势spot背离，属'仅最强setup可进'环境。核心矛盾在轮动方向：4只持仓全部落在cold板块(银行/电力/公路，cold_days=1)，红利防御被系统性抛售(新浪财经：红利属性阶段性失效)，组合站在轮动错误一侧；候选池hot板块标的要么RPS>95%封顶要么dist_ma超限追高，今日无合规买入，保持85.6%现金。"
+  }
+}
