@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-30",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796022338.88742,
+      "errors": [],
+      "end": 1796022384.3783429,
+      "duration_sec": 45.5
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 7326,
+      "tokens": {
+        "input_tokens": 189722,
+        "output_tokens": 21419
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 298.5,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796022682.942636,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h156 (validated): +1 supporting evidence → hitRate=100%, n=6",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=98%, n=66",
+        "Hypothesis: Created h230 (observation): 中国广核台山3号机组全面建设催化14日未推动股价(现价低于均线簇)——事件未在15日内兑现即择时错误，印证Rule 5时间止损不设事件豁免的正确性。...",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-11-30",
+        "status": "ok",
+        "checked": 3,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 3,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000429",
+                "name": "粤高速A",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 13.66,
+                "stopLoss": 13.01,
+                "distance_pct": 4.76,
+                "suggestion": "🟠 WATCH — 4.8% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "003816",
+                "name": "中国广核",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 4.65,
+                "stopLoss": 4.45,
+                "distance_pct": 4.3,
+                "suggestion": "🟠 WATCH — 4.3% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "003816",
+                "name": "中国广核",
+                "rule": "time_decay",
+                "severity": "INFO",
+                "trading_days": 14,
+                "threshold": 15,
+                "pnl_pct": -0.64,
+                "is_commodity": false,
+                "suggestion": "APPROACHING threshold — 14/15 trading days, PnL=-0.6%. Will trigger in 1 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1796022684.088678,
+      "duration_sec": 1.1
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 000429 — 🟠 WATCH — 4.8% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 003816 — 🟠 WATCH — 4.3% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_time_decay: 003816 — APPROACHING threshold — 14/15 trading days, PnL=-0.6%. Will trigger in 1 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 345.1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 13.66,
+      "pnl_pct": -0.22,
+      "note": "铁路公路rank121/128 cold(第2日未达3日不触发行业卖出)；新仓2日<5日不churn；浮亏-0.22%距止损13.01约4.76%；股东会已通过14.37亿收购(证券日报11-27)但板块遭科技虹吸转冷，明日若cold_days=3按纪律卖出"
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "HOLD",
+      "price": 4.65,
+      "pnl_pct": -0.64,
+      "note": "时间止损14/15日明日机械触发(Rule5无例外)；电力rank109/128 cold(第2日)；台山3号机组全面建设(财联社11-25)14日未推动股价，现价4.65低于MA5/10/20均线簇；今日反弹+1.09%不抢跑，明日无条件离场"
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "action": "HOLD",
+      "price": 13.11,
+      "pnl_pct": 4.8,
+      "note": "浮盈+4.8%未达+10%抬止损线；江苏交控增持至15.09%(中国基金报11-25)催化新鲜；但城商行Ⅱ从hot滑至cold(rank125/128,第2日)遭科技虹吸；让赢家奔跑，明日若cold_days=3触发行业卖出纪律"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 3,
+    "totalEquity": 959252.36,
+    "dayPnl": 466.0,
+    "dayReturnPct": 0.05,
+    "totalReturnPct": -4.07,
+    "unrealizedPnl": 1704.0,
+    "realizedPnl": -42451.64,
+    "cashPct": 88.78
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 9.4438,
+    "up": 4958,
+    "down": 525,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 235,
+    "limit_downs": 0,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 9.44:1, 3/3 major indices green, 235 limit-ups / 0 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "上证+1.89%、深成+3.14%、创业板+4.02%、科创50+5.63%，涨跌比9.44:1(4958涨/525跌)，235涨停/0跌停——极强广度。但r4_7+r7_10+r10合计2096>500属亢奋，且IV仍处极度恐慌区间(平均IV Rank 0.73，500ETF 0.85/创业板ETF 0.88/科创50 0.84)。华为昇腾950商用+半导体自主可控驱动科技全面领涨(半导体+7.68%)，银行/煤炭/铁路公路/养殖垫底，红利防御遭科技虹吸。持仓3/3全部在cold板块(第2日)。热区候选全部RPS>95%或MA距离超限，不追高，持币等回调。"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 189722,
+  "output_tokens": 21419,
+  "rounds": 2,
+  "duration_sec": 298.5,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "南京银行"
+      },
+      "result_length": 1994
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "中国广核"
+      },
+      "result_length": 2133
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "粤高速"
+      },
+      "result_length": 2082
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 2026年11月30日 半导体 通信设备 大涨 原因 算力"
+      },
+      "result_length": 3209,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 银行股 下跌 原因 2026年11月 科技虹吸"
+      },
+      "result_length": 3161,
+      "fallback": "exa"
+    }
+  ],
+  "fallback_used": false
+}
