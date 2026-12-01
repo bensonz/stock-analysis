@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-01",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796096125.6285162,
+      "errors": [],
+      "end": 1796096191.450082,
+      "duration_sec": 65.8
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 5220,
+      "tokens": {
+        "input_tokens": 196425,
+        "output_tokens": 28295
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 484.5,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796096675.981589,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Created h231 (observation): 5日动量hot的板块在当日弱市中可能成为领跌方——通信设备rank3/128(5日+14.21%)今日-3.43%领跌，唯一通过全部技术门槛的亿联网络(通信设备...",
+        "Hypothesis: Updated h151 (rule): +1 supporting evidence → hitRate=100%, n=38",
+        "Hypothesis: Created h232 (observation): 时间止损15日REVIEW但个股当日反弹>2%且PnL由负转正时，按LEARNINGS#20延迟2个交易日而非机械卖出(中国广核今日+2.37%，-0.64%→...",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=116",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-01",
+        "status": "ok",
+        "checked": 3,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 1,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "003816",
+                "name": "中国广核",
+                "rule": "time_decay",
+                "severity": "REVIEW",
+                "trading_days": 15,
+                "threshold": 15,
+                "pnl_pct": 1.71,
+                "is_commodity": false,
+                "suggestion": "REVIEW — held 15 trading days (threshold: 15d) with PnL=1.7% (<3%). PnL slightly positive — check if today's stock is rebounding (>2% intraday gain). If yes AND PnL just turned positive from negative, delay 2 trading days (LEARNINGS #20)."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1796096677.3234692,
+      "duration_sec": 1.3
+    }
+  ],
+  "validation_errors": [
+    "RULE check_time_decay: 003816 — REVIEW — held 15 trading days (threshold: 15d) with PnL=1.7% (<3%). PnL slightly positive — check if today's stock is rebounding (>2% intraday gain). If yes AND PnL just turned positive from negative, delay 2 trading days (LEARNINGS #20)."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 551.6
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 196425,
+  "output_tokens": 28295,
+  "rounds": 2,
+  "duration_sec": 484.5,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 2026年12月1日 大盘 下跌 原因 市场",
+        "max_results": 5
+      },
+      "result_length": 3427
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "亿联网络"
+      },
+      "result_length": 2325
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "粤高速A"
+      },
+      "result_length": 2141
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "南京银行"
+      },
+      "result_length": 1994
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "中国广核"
+      },
+      "result_length": 2133
+    }
+  ],
+  "fallback_used": false
+}

@@ -1,0 +1,145 @@
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "元件", "5d_pct": 15.38, "trend": "高位回落"},
+      {"name": "半导体", "5d_pct": 14.48, "trend": "高位回落"},
+      {"name": "通信设备", "5d_pct": 14.21, "trend": "今日领跌(-3.43%)"},
+      {"name": "电子化学品Ⅱ", "5d_pct": 13.23, "trend": "高位回落"},
+      {"name": "自动化设备", "5d_pct": 11.99, "trend": "高位回落"}
+    ],
+    "cold_sectors": [
+      {"name": "航空机场", "5d_pct": -2.34, "trend": "持续走弱"},
+      {"name": "股份制银行Ⅱ", "5d_pct": -1.64, "trend": "持续走弱"},
+      {"name": "国有大型银行Ⅱ", "5d_pct": -1.43, "trend": "持续走弱"},
+      {"name": "城商行Ⅱ", "5d_pct": -1.05, "trend": "持续走弱"},
+      {"name": "养殖业", "5d_pct": -0.65, "trend": "走弱"}
+    ],
+    "position_alignment": "0/3持仓在热门板块(铁路公路rank121/128、电力rank109/128、城商行Ⅱrank125/128全在cold区)",
+    "regime": "科技/半导体5日领涨但今日大幅回落(通信设备-3.43%、科创50-3.24%)，红利/银行防御同样走冷，普跌弱市"
+  },
+  "position_decisions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "新仓3日浮盈+0.80%未触止损13.01；铁路公路rank121/128 cold但cold_days=2(11-30口径)未达3日行业卖出阈值，<5日不churn；14.37亿收购广珠段25%股权股东会已通过(证券日报11-27)但板块自开仓时rank27滑入deep cold，margin deleveraging(chg5-21.13%)为红旗，明日若cold_days=3按纪律卖出",
+      "sector_rank": "铁路公路 rank 121/128 (cold, cold_days=2)",
+      "new_stop": null,
+      "pnl_pct": 0.8,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "HOLD",
+      "reason": "时间止损15日REVIEW(机械层check_time_decay)：今日+2.37%反弹且PnL由负转正(-0.64%→+1.71%)，按LEARNINGS#20延迟2交易日观察；台山3号机组全面建设(财联社11-25)催化未完全兑现；电力rank109/128 cold_days=2未达3日。2日内若仍<3%无条件离场",
+      "sector_rank": "电力 rank 109/128 (cold, cold_days=2)",
+      "new_stop": null,
+      "pnl_pct": 1.71,
+      "days_held": 15,
+      "exit_price": null
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "action": "HOLD",
+      "reason": "浮盈+5.67%(另有中期分红874.42到账)，未达+10%抬止损线；江苏交控增持至15.09%(中国基金报11-24)催化新鲜、11-26盘中创历史新高；城商行Ⅱrank125/128 cold但cold_days=2(11-30口径)未达3日行业卖出阈值，让赢家奔跑；明日若cold_days=3触发行业卖出纪律",
+      "sector_rank": "城商行Ⅱ rank 125/128 (cold, cold_days=2)",
+      "new_stop": null,
+      "pnl_pct": 5.67,
+      "days_held": 15,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "通信设备rank3/128(hot)且RPS120=94.92、MA距离全合规，是唯一通过全部技术门槛的候选；但今日通信设备板块-3.43%(市场数据)、个股跌超5%(每日经济新闻12-01)，Q3营收+3.44%/净利+4.74%增速放缓；弱市广度0.36:1默认不新建仓，板块当日领跌不追",
+      "rps120": 94.92
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体rank2/128(hot)但dist_ma10_pct+15.0%>8%、dist_ma5+11.7%>6%，Rule2b追高拦截，不追",
+      "rps120": 94.29
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank19/128(hot)但RPS120=95.14>95%封顶规则，相对强度过热",
+      "rps120": 95.14
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank16/128(hot)但RPS120=95.81>95%封顶规则",
+      "rps120": 95.81
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "通信设备rank3/128(hot)但RPS120=99.43>95%且dist_ma10_pct+18.4%严重超买",
+      "rps120": 99.43
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "汽车零部件rank37/128(hot)但RPS120=98.54>95%且dist_ma5_pct+17.6%追高",
+      "rps120": 98.54
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "reason": "电网设备rank58/128(中游，非top30%)，Rule1板块不满足，无论个股多强只WATCH不买",
+      "rps120": 90.16
+    },
+    {
+      "code": "600323",
+      "name": "瀚蓝环境",
+      "reason": "环境治理rank86/128(中游，非top30%)，Rule1板块不满足",
+      "rps120": 93.42
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "5日动量hot的板块在当日弱市中可能成为领跌方——通信设备rank3/128(5日+14.21%)今日-3.43%领跌，唯一通过全部技术门槛的亿联网络(通信设备)个股跌超5%。新建仓除查5日板块动量外，必须交叉验证板块当日1日表现，板块当日领跌即放弃。",
+      "type": "rule",
+      "tags": ["entry-filter", "sector", "timing"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h013, h027",
+      "mechanism": "5日领涨板块往往是短线获利盘最集中处，风险偏好骤降日被优先抛售，追入等于接盘"
+    },
+    {
+      "text": "RPS>95%封顶规则再次过滤掉今日科技暴跌重灾区：海康威视95.81、海信视像95.14、福赛科技98.54、移远通信99.43全部被挡在场外，而这些恰是今日高位动量股领跌对象——验证h151拥挤动量均值回归风险。",
+      "type": "rule",
+      "tags": ["entry-filter", "sector"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "RPS进入98-99%时动量已极致拥挤，普跌日首当其冲"
+    },
+    {
+      "text": "时间止损15日REVIEW但个股当日反弹>2%且PnL由负转正时，按LEARNINGS#20延迟2个交易日而非机械卖出(中国广核今日+2.37%，-0.64%→+1.71%)。",
+      "type": "rule",
+      "tags": ["exit-rule", "timing"],
+      "evidence_type": "supporting",
+      "related_hypothesis": null,
+      "mechanism": "PnL刚由负转正+放量反弹说明修复刚开始，立即卖出会踏空修复段"
+    },
+    {
+      "text": "cold_days=2(11-30口径)未达3日行业卖出阈值时不抢跑——三个持仓(铁路公路rank121/电力rank109/城商行rank125)全在cold区但今日均HOLD，明日起逐日核对cold_days=3触发纪律卖出，不因单日情绪提前砍仓。",
+      "type": "observation",
+      "tags": ["exit-rule", "sector"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h019",
+      "mechanism": "机械冷3日阈值给持仓波动留空间，避免单日误杀"
+    }
+  ],
+  "market_summary": "弱市普跌：广度0.36:1(1444涨/3966跌)、三大指数全绿(上证-0.63%/深成-1.19%/创业板-2.29%)、科创50-3.24%，58涨停/10跌停，近八成个股飘绿。5日动量领涨的科技板块今日领跌(通信设备-3.43%)，风险偏好骤降。IV整体偏悲观(avg_iv_rank 0.62)：创业板ETF 0.75、科创50 0.75极高，50ETF 0.29中性。entry_regime=weak(0.5×仓位)，弱市默认不新建仓，全部现金观望。",
+  "market_sentiment": "bearish",
+  "market_call": "谨慎"
+}
+```

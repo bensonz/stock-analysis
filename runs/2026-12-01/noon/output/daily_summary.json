@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 13.8,
+      "pnl_pct": 0.8,
+      "note": "新仓3日浮盈+0.80%未触止损13.01；铁路公路rank121/128 cold但cold_days=2(11-30口径)未达3日行业卖出阈值，<5日不churn；14.37亿收购广珠段25%股权股东会已通过(证券日报11-27)但板块自开仓时rank27滑入deep cold，margin deleveraging(chg5-21.13%)为红旗，明日若cold_days=3按纪律卖出"
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "HOLD",
+      "price": 4.76,
+      "pnl_pct": 1.71,
+      "note": "时间止损15日REVIEW(机械层check_time_decay)：今日+2.37%反弹且PnL由负转正(-0.64%→+1.71%)，按LEARNINGS#20延迟2交易日观察；台山3号机组全面建设(财联社11-25)催化未完全兑现；电力rank109/128 cold_days=2未达3日。2日内若仍<3%无条件离场"
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "action": "HOLD",
+      "price": 13.22,
+      "pnl_pct": 5.67,
+      "note": "浮盈+5.67%(另有中期分红874.42到账)，未达+10%抬止损线；江苏交控增持至15.09%(中国基金报11-24)催化新鲜、11-26盘中创历史新高；城商行Ⅱrank125/128 cold但cold_days=2(11-30口径)未达3日行业卖出阈值，让赢家奔跑；明日若cold_days=3触发行业卖出纪律"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 3,
+    "totalEquity": 960699.36,
+    "dayPnl": 1447.0,
+    "dayReturnPct": 0.15,
+    "totalReturnPct": -3.93,
+    "unrealizedPnl": 3151.0,
+    "realizedPnl": -42451.64,
+    "cashPct": 88.64
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "weak",
+    "breadth_ratio": 0.3641,
+    "up": 1444,
+    "down": 3966,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 58,
+    "limit_downs": 10,
+    "sizing_multiplier": 0.5,
+    "hard_block": false,
+    "reason": "Entry regime weak: breadth 0.36:1, 0/3 major indices green, 58 limit-ups / 10 limit-downs. Allow entries only with 50% sizing."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "弱市普跌：广度0.36:1(1444涨/3966跌)、三大指数全绿(上证-0.63%/深成-1.19%/创业板-2.29%)、科创50-3.24%，58涨停/10跌停，近八成个股飘绿。5日动量领涨的科技板块今日领跌(通信设备-3.43%)，风险偏好骤降。IV整体偏悲观(avg_iv_rank 0.62)：创业板ETF 0.75、科创50 0.75极高，50ETF 0.29中性。entry_regime=weak(0.5×仓位)，弱市默认不新建仓，全部现金观望。"
+  }
+}

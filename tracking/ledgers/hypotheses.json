@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "hypotheses": [
     {
       "id": "h001",
@@ -1298,7 +1298,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-11-24",
+      "lastTested": "2026-12-01",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1761,13 +1761,17 @@
           {
             "date": "2026-11-24",
             "detail": "VCP PREMIUM(瀚蓝环境收缩比0.33)出现在cold行业(环境治理rank104)时，Rule 1行业冷禁买优先级高于VCP结构信号——h019再次验证"
+          },
+          {
+            "date": "2026-12-01",
+            "detail": "cold_days=2(11-30口径)未达3日行业卖出阈值时不抢跑——三个持仓(铁路公路rank121/电力rank109/城商行rank125)全在cold区但今日均HOLD，明日起逐日核对cold_days=3触发纪律卖出，不因单日情绪提前砍仓。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 115,
+      "sampleSize": 116,
       "hitRate": 1.0,
-      "confidence": 0.991,
+      "confidence": 0.992,
       "tags": [
         "sector",
         "entry-filter"
@@ -7523,7 +7527,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-08-11",
-      "lastTested": "2026-11-27",
+      "lastTested": "2026-12-01",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -7674,13 +7678,17 @@
           {
             "date": "2026-11-27",
             "detail": "全策略池77只中约七成RPS120>95%被cap过滤(再次验证h151)，剩余甜点区+扩展区再经Rule 1 sector过滤仅剩瑞芯微、亿联网络两只过关——候选稀缺时宁可小仓买最强的一只，不摊饼不强凑数"
+          },
+          {
+            "date": "2026-12-01",
+            "detail": "RPS>95%封顶规则再次过滤掉今日科技暴跌重灾区：海康威视95.81、海信视像95.14、福赛科技98.54、移远通信99.43全部被挡在场外，而这些恰是今日高位动量股领跌对象——验证h151拥挤动量均值回归风险。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 37,
+      "sampleSize": 38,
       "hitRate": 1.0,
-      "confidence": 0.974,
+      "confidence": 0.975,
       "tags": [
         "entry-filter"
       ],
@@ -10100,6 +10108,63 @@
           {
             "date": "2026-11-30",
             "detail": "中国广核台山3号机组全面建设催化14日未推动股价(现价低于均线簇)——事件未在15日内兑现即择时错误，印证Rule 5时间止损不设事件豁免的正确性。"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "exit-rule",
+        "timing"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h231",
+      "text": "5日动量hot的板块在当日弱市中可能成为领跌方——通信设备rank3/128(5日+14.21%)今日-3.43%领跌，唯一通过全部技术门槛的亿联网络(通信设备)个股跌超5%。新建仓除查5日板块动量外，必须交叉验证板块当日1日表现，板块当日领跌即放弃。",
+      "type": "rule",
+      "status": "observation",
+      "created": "2026-12-01",
+      "lastTested": "2026-12-01",
+      "mechanism": "5日领涨板块往往是短线获利盘最集中处，风险偏好骤降日被优先抛售，追入等于接盘",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-01",
+            "detail": "5日动量hot的板块在当日弱市中可能成为领跌方——通信设备rank3/128(5日+14.21%)今日-3.43%领跌，唯一通过全部技术门槛的亿联网络(通信设备)个股跌超5%。新建仓除查5日板块动量外，必须交叉验证板块当日1日表现，板块当日领跌即放弃。"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "entry-filter",
+        "sector",
+        "timing"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h232",
+      "text": "时间止损15日REVIEW但个股当日反弹>2%且PnL由负转正时，按LEARNINGS#20延迟2个交易日而非机械卖出(中国广核今日+2.37%，-0.64%→+1.71%)。",
+      "type": "rule",
+      "status": "observation",
+      "created": "2026-12-01",
+      "lastTested": "2026-12-01",
+      "mechanism": "PnL刚由负转正+放量反弹说明修复刚开始，立即卖出会踏空修复段",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-01",
+            "detail": "时间止损15日REVIEW但个股当日反弹>2%且PnL由负转正时，按LEARNINGS#20延迟2个交易日而非机械卖出(中国广核今日+2.37%，-0.64%→+1.71%)。"
           }
         ],
         "contradicting": []
