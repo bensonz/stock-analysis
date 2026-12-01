@@ -1,7 +1,7 @@
 {
   "code": "000429",
   "name": "粤高速A",
-  "status": "active",
+  "status": "closed",
   "thesis": "铁路公路hot(rank27/top21%)，0风险因子豁免RPS94.01扩展区，MA距离全合规(回踩MA20支撑dist_ma20-1.0%)，margin adding(chg5+12.22%)；今日股东会表决14.37亿收购广珠段25%股权。IV0.789>75%+红利股抛售逆风→仅小仓",
   "entryDate": "2026-11-27",
   "entrySlot": "noon",
@@ -60,15 +60,25 @@
       "change_pct": 0.8,
       "action": "HOLD",
       "note": "新仓3日浮盈+0.80%未触止损13.01；铁路公路rank121/128 cold但cold_days=2(11-30口径)未达3日行业卖出阈值，<5日不churn；14.37亿收购广珠段25%股权股东会已通过(证券日报11-27)但板块自开仓时rank27滑入deep cold，margin deleveraging(chg5-21.13%)为红旗，明日若cold_days=3按纪律卖出"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "afternoon",
+      "price": 13.83,
+      "change_pct": 1.02,
+      "action": "SELL",
+      "shares": 2400,
+      "note": "铁路公路板块连续3日底部30%(rank119/128, cold_days=3)，触发行业冷3日卖出纪律；行业引力优先于个股(+1.02%浮盈不改变卖出)"
     }
   ],
-  "exitDate": null,
-  "exitPrice": null,
-  "exitReason": null,
-  "returnPct": null,
-  "holdingDays": null,
-  "lessonLearned": null,
+  "exitDate": "2026-12-01",
+  "exitPrice": 13.83,
+  "exitReason": "铁路公路板块连续3日底部30%(rank119/128, cold_days=3)，触发行业冷3日卖出纪律；行业引力优先于个股(+1.02%浮盈不改变卖出)",
+  "returnPct": 1.02,
+  "holdingDays": 2,
+  "lessonLearned": "",
   "createdAt": "2026-11-27T11:44:13.822902+08:00",
-  "updatedAt": "2026-12-01T11:44:36.711807+08:00",
-  "trackerVersion": "2.1"
+  "updatedAt": "2026-12-01T15:13:42.849891+08:00",
+  "trackerVersion": "2.1",
+  "exitSlot": "afternoon"
 }

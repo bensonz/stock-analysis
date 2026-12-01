@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "SELL",
+      "price": 13.83,
+      "pnl_pct": 1.02,
+      "note": "铁路公路板块连续3日底部30%(rank119/128, cold_days=3)，触发行业冷3日卖出纪律；行业引力优先于个股(+1.02%浮盈不改变卖出)"
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "HOLD",
+      "price": 4.76,
+      "pnl_pct": 1.71,
+      "note": "时间止损15交易日REVIEW(机械层check_time_decay非SELL)：今日+2.37%反弹且PnL由负转正(-0.64%→+1.71%)，符合LEARNINGS#20延迟条件，再观察2交易日；电力rank88/128(mid)未冷；2日内PnL仍<3%无条件离场"
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "action": "SELL",
+      "price": 13.21,
+      "pnl_pct": 5.6,
+      "note": "城商行Ⅱ板块连续3日底部30%(rank122/128, cold_days=3)，触发行业冷3日卖出纪律；虽+5.60%浮盈且江苏交控增持(中国基金报11-24)，行业引力优先落袋为安"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 1,
+    "totalEquity": 960738.36,
+    "dayPnl": 748.0,
+    "dayReturnPct": 0.08,
+    "totalReturnPct": -3.93,
+    "unrealizedPnl": 544.0,
+    "realizedPnl": -39805.64,
+    "cashPct": 96.63
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "weak",
+    "breadth_ratio": 0.3927,
+    "up": 1533,
+    "down": 3904,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 72,
+    "limit_downs": 18,
+    "sizing_multiplier": 0.5,
+    "hard_block": false,
+    "reason": "Entry regime weak: breadth 0.39:1, 0/3 major indices green, 72 limit-ups / 18 limit-downs. Allow entries only with 50% sizing."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "2026-12-01弱市：三大指数全绿(上证-0.58%/深成-1.37%/创业板-2.88%/科创50-3.54%)，涨跌1533/3904(0.39:1)，72涨停/18跌停。5日强势的硬科技当日遭集中抛售(半导体均跌5.46%、通信设备净流出约200亿，来源:新浪财经)，资金转向贵金属/小金属避险。IV偏悲观(500ETF 0.71/创业板0.73/科创50 0.78)。弱市默认不开新仓；铁路公路/城商行cold_days=3触发行业卖出，落袋南京银行+5.6%。"
+  }
+}

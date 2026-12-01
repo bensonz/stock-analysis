@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-01",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796108765.078152,
+      "errors": [],
+      "end": 1796108846.0731149,
+      "duration_sec": 81.0
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 7213,
+      "tokens": {
+        "input_tokens": 325645,
+        "output_tokens": 30268
+      },
+      "rounds": 3,
+      "tool_calls_count": 7,
+      "duration_sec": 375.7,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796109221.822665,
+      "actions": [
+        "SELL 000429",
+        "SELL 601009",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=117",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=98%, n=67",
+        "Hypothesis: Updated h144 (rule): +1 supporting evidence → hitRate=93%, n=14",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-01",
+        "status": "ok",
+        "checked": 3,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 1,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "003816",
+                "name": "中国广核",
+                "rule": "time_decay",
+                "severity": "REVIEW",
+                "trading_days": 15,
+                "threshold": 15,
+                "pnl_pct": 1.71,
+                "is_commodity": false,
+                "suggestion": "REVIEW — held 15 trading days (threshold: 15d) with PnL=1.7% (<3%). PnL slightly positive — check if today's stock is rebounding (>2% intraday gain). If yes AND PnL just turned positive from negative, delay 2 trading days (LEARNINGS #20)."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1796109223.0980139,
+      "duration_sec": 1.3
+    }
+  ],
+  "validation_errors": [
+    "RULE check_time_decay: 003816 — REVIEW — held 15 trading days (threshold: 15d) with PnL=1.7% (<3%). PnL slightly positive — check if today's stock is rebounding (>2% intraday gain). If yes AND PnL just turned positive from negative, delay 2 trading days (LEARNINGS #20)."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 458.0
+  }
+}

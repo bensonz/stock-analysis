@@ -1,7 +1,7 @@
 {
   "code": "601009",
   "name": "南京银行",
-  "status": "active",
+  "status": "closed",
   "thesis": "城商行Ⅱ自2026年7月以来持续走强，0风险因子豁免扩展区(RPS120=94.47)，今日盘中创历史新高，IV低(50ETF 0.19)，margin adding",
   "entryDate": "2026-11-10",
   "entrySlot": "afternoon",
@@ -263,16 +263,25 @@
       "change_pct": 5.68,
       "action": "HOLD",
       "note": "浮盈+5.67%(另有中期分红874.42到账)，未达+10%抬止损线；江苏交控增持至15.09%(中国基金报11-24)催化新鲜、11-26盘中创历史新高；城商行Ⅱrank125/128 cold但cold_days=2(11-30口径)未达3日行业卖出阈值，让赢家奔跑；明日若cold_days=3触发行业卖出纪律"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "afternoon",
+      "price": 13.21,
+      "change_pct": 7.71,
+      "action": "SELL",
+      "shares": 3300,
+      "note": "城商行Ⅱ板块连续3日底部30%(rank122/128, cold_days=3)，触发行业冷3日卖出纪律；虽+5.60%浮盈且江苏交控增持(中国基金报11-24)，行业引力优先落袋为安"
     }
   ],
-  "exitDate": null,
-  "exitPrice": null,
-  "exitReason": null,
-  "returnPct": null,
-  "holdingDays": null,
-  "lessonLearned": null,
+  "exitDate": "2026-12-01",
+  "exitPrice": 13.21,
+  "exitReason": "城商行Ⅱ板块连续3日底部30%(rank122/128, cold_days=3)，触发行业冷3日卖出纪律；虽+5.60%浮盈且江苏交控增持(中国基金报11-24)，行业引力优先落袋为安",
+  "returnPct": 7.71,
+  "holdingDays": 15,
+  "lessonLearned": "",
   "createdAt": "2026-11-10T15:14:52.264431+08:00",
-  "updatedAt": "2026-12-01T11:44:36.772327+08:00",
+  "updatedAt": "2026-12-01T15:13:42.888259+08:00",
   "trackerVersion": "2.1",
   "corporateActions": [
     {
@@ -290,5 +299,6 @@
       "netCash": 874.42,
       "appliedAt": "2026-11-25T11:41:22.165157+08:00"
     }
-  ]
+  ],
+  "exitSlot": "afternoon"
 }

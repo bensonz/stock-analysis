@@ -1765,11 +1765,15 @@
           {
             "date": "2026-12-01",
             "detail": "cold_days=2(11-30口径)未达3日行业卖出阈值时不抢跑——三个持仓(铁路公路rank121/电力rank109/城商行rank125)全在cold区但今日均HOLD，明日起逐日核对cold_days=3触发纪律卖出，不因单日情绪提前砍仓。"
+          },
+          {
+            "date": "2026-12-01",
+            "detail": "行业冷3日卖出纪律今日双触发(铁路公路rank119/城商行Ⅱrank122, cold_days=3)：南京银行虽+5.6%浮盈且大股东增持，仍机械卖出。行业引力优先于个股盈亏与催化。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 116,
+      "sampleSize": 117,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -4840,7 +4844,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-11-30",
+      "lastTested": "2026-12-01",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5103,6 +5107,10 @@
           {
             "date": "2026-11-30",
             "detail": "科技虹吸红利：持仓3/3板块(铁路公路/电力/城商行)一日内全部滑入cold且cold_days=2，银行/公路/电力成为科技反弹的资金来源；红利防御在强市中是相对弱势，冷3日纪律明日可能同时触发多仓卖出。"
+          },
+          {
+            "date": "2026-12-01",
+            "detail": "5日动量排名领涨的硬科技(半导体/通信设备/元件)恰是12-01当日被集中抛售对象(半导体均跌5.46%、通信设备净流出约200亿、六大科技方向净流出超1000亿，来源:新浪财经)。5日排名领先≠当日可买，入场前必须验证当日资金是否仍在场。"
           }
         ],
         "contradicting": [
@@ -5112,7 +5120,7 @@
           }
         ]
       },
-      "sampleSize": 66,
+      "sampleSize": 67,
       "hitRate": 0.985,
       "confidence": 0.971,
       "tags": [
@@ -7283,7 +7291,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-08-06",
-      "lastTested": "2026-11-25",
+      "lastTested": "2026-12-01",
       "mechanism": "强基本面的股票在弱市中同样会跟随大盘回调——市场beta在短期压倒alpha。弱breadth环境中开仓应更严格或减半仓位。",
       "evidence": {
         "supporting": [
@@ -7334,6 +7342,10 @@
           {
             "date": "2026-11-25",
             "detail": "breadth≈1.08:1且0/3主要指数翻红时，即便出现浙江鼎力这类'hot sector+业绩超预期+0风险'的干净候选也默认不开新仓——h144弱市开仓即使标的优秀时机也偏早(本次breadth1.0754与h144样本一致)"
+          },
+          {
+            "date": "2026-12-01",
+            "detail": "弱市(breadth 0.39:1)下，即使候选满足hot sector(通信设备rank3)+0风险+强吸筹(亿联网络股东户数-7.79%)+MA合规，RPS在扩展区(94.51)非甜点区且当日跌超5%时，默认空仓正确——不因候选'看起来不错'强开半仓。"
           }
         ],
         "contradicting": [
@@ -7343,9 +7355,9 @@
           }
         ]
       },
-      "sampleSize": 13,
-      "hitRate": 0.923,
-      "confidence": 0.867,
+      "sampleSize": 14,
+      "hitRate": 0.929,
+      "confidence": 0.875,
       "tags": [
         "timing",
         "position-sizing"

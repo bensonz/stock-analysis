@@ -1,0 +1,166 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": 14.59,
+        "trend": "accelerating"
+      },
+      {
+        "name": "金属新材料",
+        "5d_pct": 12.09,
+        "trend": "accelerating"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": 11.73,
+        "trend": "steady"
+      },
+      {
+        "name": "电子化学品Ⅱ",
+        "5d_pct": 11.14,
+        "trend": "steady"
+      },
+      {
+        "name": "半导体",
+        "5d_pct": 10.45,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "航空机场",
+        "5d_pct": -2.94,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": -2.29,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": -1.8,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "城商行Ⅱ",
+        "5d_pct": -0.3,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "铁路公路",
+        "5d_pct": 0.19,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "0/3 positions in hot sectors (1 mid, 2 cold)",
+    "regime": "电子/半导体5日领涨但当日被集中抛售(半导体均跌5.46%/通信设备净流出约200亿，来源:新浪财经)，资金转向贵金属/小金属避险；防御红利(银行/公路)连续3日转冷"
+  },
+  "position_decisions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "SELL",
+      "reason": "铁路公路板块连续3日底部30%(rank119/128, cold_days=3)，触发行业冷3日卖出纪律；行业引力优先于个股(+1.02%浮盈不改变卖出)",
+      "sector_rank": "rank 119/128 (cold, 底部7%)",
+      "new_stop": null,
+      "pnl_pct": 1.02,
+      "days_held": 3,
+      "exit_price": 13.83
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "HOLD",
+      "reason": "时间止损15交易日REVIEW(机械层check_time_decay非SELL)：今日+2.37%反弹且PnL由负转正(-0.64%→+1.71%)，符合LEARNINGS#20延迟条件，再观察2交易日；电力rank88/128(mid)未冷；2日内PnL仍<3%无条件离场",
+      "sector_rank": "rank 88/128 (mid)",
+      "new_stop": null,
+      "pnl_pct": 1.71,
+      "days_held": 15,
+      "exit_price": null
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "action": "SELL",
+      "reason": "城商行Ⅱ板块连续3日底部30%(rank122/128, cold_days=3)，触发行业冷3日卖出纪律；虽+5.60%浮盈且江苏交控增持(中国基金报11-24)，行业引力优先落袋为安",
+      "sector_rank": "rank 122/128 (cold, 底部5%)",
+      "new_stop": null,
+      "pnl_pct": 5.6,
+      "days_held": 15,
+      "exit_price": 13.21
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "通信设备虽hot(rank3/128)且0风险+股东户数环比-7.79%筹码集中(证券时报11-23)，但RPS120=94.51扩展区非甜点区、Q3净利+4.74%环比放缓、当日跌超5%(每日经济新闻12-01)、通信设备当日主力净流出约200亿(新浪财经)；弱市breadth 0.39:1默认空仓",
+      "rps120": 94.51
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电hot(rank27/128)但RPS120=94.67扩展区仅靠0风险因子豁免(板块非top10%)，彩电内销下滑(10月线上/线下零售额同比-4.2%/-9.3%)，无VCP，弱市mediocre setup跳过",
+      "rps120": 94.67
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体hot(rank5)但RPS120=95.02>95%封顶，且dist_ma10=13.1%>8%触发Rule 2b追高拦截",
+      "rps120": 95.02
+    },
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "reason": "元件hot(rank1)但RPS120=97.2>95%封顶，且dist_ma20=28.2%>12%极端超买",
+      "rps120": 97.2
+    },
+    {
+      "code": "000598",
+      "name": "兴蓉环境",
+      "reason": "环境治理mid(rank50/128)非top30%，Rule 1不买入",
+      "rps120": 94.66
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "行业冷3日卖出纪律今日双触发(铁路公路rank119/城商行Ⅱrank122, cold_days=3)：南京银行虽+5.6%浮盈且大股东增持，仍机械卖出。行业引力优先于个股盈亏与催化。",
+      "type": "rule",
+      "tags": [
+        "sector",
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h019",
+      "mechanism": "板块连续3日处于底部30%意味着资金持续流出该方向，个股相对强势难以持续，行业beta主导短期走势"
+    },
+    {
+      "text": "5日动量排名领涨的硬科技(半导体/通信设备/元件)恰是12-01当日被集中抛售对象(半导体均跌5.46%、通信设备净流出约200亿、六大科技方向净流出超1000亿，来源:新浪财经)。5日排名领先≠当日可买，入场前必须验证当日资金是否仍在场。",
+      "type": "observation",
+      "tags": [
+        "sector",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "高5日动量往往意味着筹码拥挤，一旦高位科技遭系统性减仓，前期强势板块跌幅最大(均值回归)"
+    },
+    {
+      "text": "弱市(breadth 0.39:1)下，即使候选满足hot sector(通信设备rank3)+0风险+强吸筹(亿联网络股东户数-7.79%)+MA合规，RPS在扩展区(94.51)非甜点区且当日跌超5%时，默认空仓正确——不因候选'看起来不错'强开半仓。",
+      "type": "observation",
+      "tags": [
+        "entry-filter",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h144",
+      "mechanism": "弱市breadth<1时胜率结构恶化，半仓小赌仍需正期望；扩展区RPS+业绩环比放缓的候选在弱市无alpha"
+    }
+  ],
+  "market_summary": "2026-12-01弱市：三大指数全绿(上证-0.58%/深成-1.37%/创业板-2.88%/科创50-3.54%)，涨跌1533/3904(0.39:1)，72涨停/18跌停。5日强势的硬科技当日遭集中抛售(半导体均跌5.46%、通信设备净流出约200亿，来源:新浪财经)，资金转向贵金属/小金属避险。IV偏悲观(500ETF 0.71/创业板0.73/科创50 0.78)。弱市默认不开新仓；铁路公路/城商行cold_days=3触发行业卖出，落袋南京银行+5.6%。",
+  "market_sentiment": "bearish",
+  "market_call": "谨慎"
+}
