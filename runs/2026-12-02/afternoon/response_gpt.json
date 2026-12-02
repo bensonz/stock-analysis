@@ -1,0 +1,178 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": 25.79,
+        "trend": "accelerating"
+      },
+      {
+        "name": "电子化学品Ⅱ",
+        "5d_pct": 23.99,
+        "trend": "accelerating"
+      },
+      {
+        "name": "半导体",
+        "5d_pct": 23.68,
+        "trend": "accelerating"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": 21.22,
+        "trend": "accelerating"
+      },
+      {
+        "name": "电网设备",
+        "5d_pct": 11.34,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": -2.74,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": -2.67,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "航空机场",
+        "5d_pct": -2.38,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "城商行Ⅱ",
+        "5d_pct": -0.56,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "乘用车",
+        "5d_pct": 0.26,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "0/0 持仓（空仓）；今日新开仓全部落在 hot 行业（电网设备 rank32/128, ret5 +11.34%）",
+    "regime": "AI/半导体/通信设备主线加速，特高压招标放量带动电网设备走强；银行/家电/铁路公路等防御红筹连续3-4日处底部30%被持续抽血"
+  },
+  "position_decisions": [],
+  "new_positions": [
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "entry_price": 34.16,
+      "allocation_pct": 6,
+      "stop": 32.45,
+      "target": 39.3,
+      "thesis": "电网设备 rank32/128(hot, ret5 +11.34%)，继电器全球龙头，RPS120=89.82处80-92甜点区，0风险因子，股价贴MA20未超买(dist_ma20 -0.1%)，新能源车/储能/AIDC/集成四维需求+特高压招标放量驱动；因h152价格背离疑虑按moderate仓位而非strong",
+      "sector": "电网设备",
+      "sector_rank": "top 25% (rank 32/128)",
+      "catalyst": "2026特高压招标累计有望超580亿创纪录(搜狐/网易财经)；第一财经10-30'订单饱满叠加提价盈利加速释放'；11-17~20接待33家机构调研(东方财富Choice)；12-01外资持股27.316%入超24%名单(证券时报12-02)；近3月大宗交易4.92亿；margin signal=adding",
+      "catalyst_freshness": "ongoing",
+      "rps120": 89.82,
+      "conviction": "moderate"
+    }
+  ],
+  "skip_list": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "通信设备rank4(top3%)、RPS120=94.51满足扩展区豁免、MA合规，但12-01放量-7.42%破位(1.77x量)+Q3单季净利增速放缓至4.74%(输入risks/events，东方财富12-02确认)，不接下跌中的刀，等企稳",
+      "rps120": 94.51
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank16(top12.5%未进top10%)，RPS120=94.21扩展区需sector top10%/0风险/净利>50%之一豁免，均不满足(1风险因子、净利+21.8%)",
+      "rps120": 94.21
+    },
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "reason": "元件rank1但RPS120=97.62>95封顶，且dist_ma5+6.1%/ma10+16.4%/ma20+25.6%严重超买",
+      "rps120": 97.62
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体rank3但RPS120=95.73>95封顶，dist_ma10+12.1%超买",
+      "rps120": 95.73
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "通信设备rank4但RPS120=99.4>95封顶，dist_ma10+9.3%超买",
+      "rps120": 99.4
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "汽车零部件rank35但RPS120=98.81>95封顶，dist_ma5+6.4%/ma10+15.5%超买",
+      "rps120": 98.81
+    },
+    {
+      "code": "600941",
+      "name": "中国移动",
+      "reason": "通信服务rank19 hot但RPS120=95.29>95封顶",
+      "rps120": 95.29
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank11 hot但RPS120=95.37>95封顶",
+      "rps120": 95.37
+    },
+    {
+      "code": "002807",
+      "name": "江阴银行",
+      "reason": "农商行Ⅱ rank123/128 cold(cold_days=4)，Rule1行业硬过滤，个股再强也不买",
+      "rps120": 94.87
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "reason": "煤炭开采 rank113/128 cold(cold_days=4)，Rule1行业硬过滤",
+      "rps120": 94.93
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "强市(89涨停、广度2.38:1)+科技主线下，cheesefortune_intersection池内hot行业候选几乎全部RPS120>95%(超声97.6/移远99.4/瑞芯微95.7/福赛98.8/中国移动95.3/海康95.4)，被RPS>95封顶规则集体过滤，可用甜点区仅宏发(89.82)一只——再次验证RPS封顶规则在动量极致拥挤期过滤约70%池子、只放过甜点区候选",
+      "type": "observation",
+      "tags": [
+        "entry-filter",
+        "sector"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "趋势后段相对强度被推至高位，98-99分位候选的均值回归风险大于动量惯性，封顶规则恰好把候选限制在80-92甜点区"
+    },
+    {
+      "text": "亿联网络教训：hot行业(通信设备rank4 top3%)+扩展区豁免(92-95%且sector top10%)+MA全合规仍应跳过，因个股12-01放量-7.42%破位+Q3单季净利增速放缓至4.74%——行业豁免可放宽RPS上限，但不能覆盖个股刚破位的下跌惯性；'买强势'≠接下跌中的刀",
+      "type": "heuristic",
+      "tags": [
+        "entry-filter",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h027",
+      "mechanism": "放量破位后筹码松动，短期惯性向下，此时入场是在赌均值回归而非跟随动量"
+    },
+    {
+      "text": "开仓宏发是对'行业hot+0风险+RPS甜点区能否克服个股价格背离(h152)'的实测：外资27.3%/33家调研/大宗4.92亿属机构吸筹证据，但可能是左侧而非右侧；因此按moderate 6%而非strong，并严格执行-5%止损+15日时间止损，价格不兑现就砍，不因thesis有效放宽",
+      "type": "observation",
+      "tags": [
+        "position-sizing",
+        "exit-rule"
+      ],
+      "evidence_type": "contradicting",
+      "related_hypothesis": "h152",
+      "mechanism": "价格是真理——机构增持若未转化为价格上行，说明仍是分歧而非共识，时间止损是最终裁判"
+    }
+  ],
+  "market_summary": "广度2.38:1(3803涨/1598跌)，89涨停/1跌停，上证+0.40%/深成+0.55%/创业板+0.62%/科创50+1.90%三指全红，entry_regime=strong满仓额度。IV结构分化：50ETF iv_rank 0.215(低)、300ETF 0.49(中性)、500ETF 0.71/科创50 0.76/创业板0.71(偏高)——大盘平静、小盘成长仍带恐慌溢价，开仓避开最高IV区间。行业：AI/半导体/通信设备主线加速(元件5日+25.8%/半导体+23.7%/通信设备+21.2%)，特高压招标放量带动电网设备走强(rank32)，银行/家电/铁路/煤炭防御红筹连续3-4日底部30%被抽血。今日仅宏发股份一只干净通过全部规则，开6%仓位，其余hot行业个股均因RPS>95%封顶或MA超买跳过。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}

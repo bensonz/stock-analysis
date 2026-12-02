@@ -2876,7 +2876,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-06",
-      "lastTested": "2026-11-12",
+      "lastTested": "2026-12-02",
       "mechanism": "In weak regimes, extended names have less room for upside expansion and much higher snapback risk, so buying pullbacks is superior to buying spikes.",
       "evidence": {
         "supporting": [
@@ -3171,11 +3171,15 @@
           {
             "date": "2026-11-12",
             "detail": "四会富仕在top5元件板块内但dist_ma5 8.8%/dist_ma10 9.4%超限被Rule 2b拦截，再次验证热板块不覆盖追高风险"
+          },
+          {
+            "date": "2026-12-02",
+            "detail": "亿联网络教训：hot行业(通信设备rank4 top3%)+扩展区豁免(92-95%且sector top10%)+MA全合规仍应跳过，因个股12-01放量-7.42%破位+Q3单季净利增速放缓至4.74%——行业豁免可放宽RPS上限，但不能覆盖个股刚破位的下跌惯性；'买强势'≠接下跌中的刀"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 73,
+      "sampleSize": 74,
       "hitRate": 1.0,
       "confidence": 0.987,
       "tags": [
@@ -7702,11 +7706,15 @@
           {
             "date": "2026-12-02",
             "detail": "强市(广度1.78:1+3/3指数红)但策略池内热点板块候选RPS120几乎全部>95%过热或被dist_ma超买拦截时，正确动作是持币等待而非勉强入场——RPS>95封顶再次过滤掉元件/通信设备/半导体全部头部候选"
+          },
+          {
+            "date": "2026-12-02",
+            "detail": "强市(89涨停、广度2.38:1)+科技主线下，cheesefortune_intersection池内hot行业候选几乎全部RPS120>95%(超声97.6/移远99.4/瑞芯微95.7/福赛98.8/中国移动95.3/海康95.4)，被RPS>95封顶规则集体过滤，可用甜点区仅宏发(89.82)一只——再次验证RPS封顶规则在动量极致拥挤期过滤约70%池子、只放过甜点区候选"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 39,
+      "sampleSize": 40,
       "hitRate": 1.0,
       "confidence": 0.976,
       "tags": [
@@ -7722,7 +7730,7 @@
       "type": "observation",
       "status": "validated",
       "created": "2026-08-11",
-      "lastTested": "2026-11-26",
+      "lastTested": "2026-12-02",
       "mechanism": "当优质基本面无法推动股价上涨时，往往意味着资金在别处或有未知风险被定价，止损纪律保护资本。",
       "evidence": {
         "supporting": [
@@ -7751,11 +7759,16 @@
             "detail": "中炬高新案例：hot板块+新鲜催化(Q3+59.61%)的新仓3日-2.5%且跌破全部均线——催化新鲜但股价不认账=价格是真理，明日跳空破18.4直接止损，不因thesis有效找例外"
           }
         ],
-        "contradicting": []
+        "contradicting": [
+          {
+            "date": "2026-12-02",
+            "detail": "开仓宏发是对'行业hot+0风险+RPS甜点区能否克服个股价格背离(h152)'的实测：外资27.3%/33家调研/大宗4.92亿属机构吸筹证据，但可能是左侧而非右侧；因此按moderate 6%而非strong，并严格执行-5%止损+15日时间止损，价格不兑现就砍，不因thesis有效放宽"
+          }
+        ]
       },
-      "sampleSize": 6,
-      "hitRate": 1.0,
-      "confidence": 0.875,
+      "sampleSize": 7,
+      "hitRate": 0.857,
+      "confidence": 0.778,
       "tags": [
         "exit-rule",
         "timing"
