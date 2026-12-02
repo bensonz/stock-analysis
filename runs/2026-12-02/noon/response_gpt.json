@@ -1,0 +1,142 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": 14.59,
+        "trend": "accelerating"
+      },
+      {
+        "name": "金属新材料",
+        "5d_pct": 12.09,
+        "trend": "spike"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": 11.73,
+        "trend": "accelerating"
+      },
+      {
+        "name": "电子化学品Ⅱ",
+        "5d_pct": 11.14,
+        "trend": "persistent"
+      },
+      {
+        "name": "半导体",
+        "5d_pct": 10.45,
+        "trend": "persistent"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "航空机场",
+        "5d_pct": -2.94,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": -2.29,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": -1.8,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "养殖业",
+        "5d_pct": -1.2,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "厨卫电器",
+        "5d_pct": -0.9,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "0/1 持仓在热门板块（中国广核 电力 rank88/128 mid，即将离场）",
+    "regime": "科技链(元件/半导体/通信设备/电子化学品/军工电子)5日动量领跑，防御与顺周期(银行/铁路公路/航运/煤炭/白电)资金流出"
+  },
+  "position_decisions": [
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "action": "SELL",
+      "reason": "时间止损机械触发：持有16交易日(阈值15)，PnL -0.21% < 3%（Rule 5无例外）；今日-1.89%回落至入场价4.68下方，动量未兑现；叠加12-01董事会通过广核转债提前赎回(强制赎回压力,搜狐网/证券日报)，离场不恋战",
+      "sector_rank": "电力 rank88/128 (mid)",
+      "new_stop": null,
+      "pnl_pct": -0.21,
+      "days_held": 16,
+      "exit_price": 4.67
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "通信设备 rank3/128 hot、RPS120 94.51满足扩展区豁免(sector top10%)，但12-01单日-7.42%放量1.77倍(风险字段/界面新闻)、12-02续跌超5%(每日经济新闻)，Q3净利环比降9-18%业绩减速——动能破坏，不接飞刀",
+      "rps120": 94.51
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电 rank27/128 hot，但RPS120 94.67处92-95扩展区，三项豁免均不满足：sector非top10%、1个风险(调整/资金出逃)、净利+13.23%非>50%(上海证券报)，Rule 2扩展区需豁免",
+      "rps120": 94.67
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体 rank5/128 hot，RPS120 95.02 >95封顶 + dist_ma5_pct 9.0%追高(Rule 2b)",
+      "rps120": 95.02
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "通信设备 rank3/128 hot，RPS120 99.41 >95封顶 + dist_ma10_pct 10.2%追高(Rule 2b)",
+      "rps120": 99.41
+    },
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "reason": "元件 rank1/128 hot，RPS120 97.2 >95封顶 + dist_ma5_pct 8.7%追高(Rule 2b)",
+      "rps120": 97.2
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "强市(广度1.78:1+3/3指数红)但策略池内热点板块候选RPS120几乎全部>95%过热或被dist_ma超买拦截时，正确动作是持币等待而非勉强入场——RPS>95封顶再次过滤掉元件/通信设备/半导体全部头部候选",
+      "type": "observation",
+      "tags": [
+        "entry-filter",
+        "sector"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "当大量热点股RPS进入98-99%时动量极致拥挤，均值回归风险高；强广度只解决'能不能买'，不解决'买什么不贵'"
+    },
+    {
+      "text": "亿联网络12-01单日-7.42%放量1.77倍后12-02续跌，即使sector top3+RPS94.51满足扩展区豁免也不接飞刀——单日重挫+业绩环比减速(Q3净利环比-9~-18%)是动量破坏信号，'价格是真理'优先于行业排名",
+      "type": "signal",
+      "tags": [
+        "entry-filter",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h024",
+      "mechanism": "高位放量下跌往往是资金出逃启动，负催化(业绩减速)叠加技术破位，接刀胜率低"
+    },
+    {
+      "text": "中国广核时间止损16日(阈值15日)PnL-0.21%机械触发SELL，验证Rule5无例外——12-01反弹+2.37%时的'延迟2日观察'宽限已用完，今日-1.89%回到入场价下方；不因'台山3号机组开工'等事件叙事延长亏损仓",
+      "type": "rule",
+      "tags": [
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "mechanism": "时间止损强制离开不兑现动量的标的；事件催化若14日未能推动股价，说明时机错误，可重新入场"
+    }
+  ],
+  "market_summary": "强广度多头：涨跌比1.78:1(3450涨/1935跌)、54涨停/1跌停、上证+0.25%/深成+0.41%/创业板+0.58%/科创50+1.3%，entry_regime=strong可满仓。热点为科技链(元件+14.59%/通信设备+11.73%/电子化学品+11.14%/半导体+10.45%，5日等权)与军工电子，防御顺周期(银行/铁路公路/航运/煤炭/白电)遭抛售。IV分化：平均IV Rank 0.57，50ETF仅0.23(低波动)但中证500=0.69/创业板=0.71/科创50=0.74(偏高)。策略池热点候选RPS120几乎全部>95过热或超买/破位，强市无干净买点，故今日卖出时间止损的中国广核后持币等待，不勉强开仓。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}

@@ -1,7 +1,7 @@
 {
   "code": "003816",
   "name": "中国广核",
-  "status": "active",
+  "status": "closed",
   "thesis": "核电/水电在电力子行业涨幅居前(开源证券)，RPS120=91.37甜点区，MA距离全部合规，margin adding；1偿债风险+IV0.66偏高→小仓",
   "entryDate": "2026-11-10",
   "entrySlot": "afternoon",
@@ -260,15 +260,25 @@
       "change_pct": 1.71,
       "action": "HOLD",
       "note": "时间止损15交易日REVIEW(机械层check_time_decay非SELL)：今日+2.37%反弹且PnL由负转正(-0.64%→+1.71%)，符合LEARNINGS#20延迟条件，再观察2交易日；电力rank88/128(mid)未冷；2日内PnL仍<3%无条件离场"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "noon",
+      "price": 4.67,
+      "change_pct": -0.21,
+      "action": "SELL",
+      "shares": 6800,
+      "note": "时间止损机械触发：持有16交易日(阈值15)，PnL -0.21% < 3%（Rule 5无例外）；今日-1.89%回落至入场价4.68下方，动量未兑现；叠加12-01董事会通过广核转债提前赎回(强制赎回压力,搜狐网/证券日报)，离场不恋战"
     }
   ],
-  "exitDate": null,
-  "exitPrice": null,
-  "exitReason": null,
-  "returnPct": null,
-  "holdingDays": null,
-  "lessonLearned": null,
+  "exitDate": "2026-12-02",
+  "exitPrice": 4.67,
+  "exitReason": "时间止损机械触发：持有16交易日(阈值15)，PnL -0.21% < 3%（Rule 5无例外）；今日-1.89%回落至入场价4.68下方，动量未兑现；叠加12-01董事会通过广核转债提前赎回(强制赎回压力,搜狐网/证券日报)，离场不恋战",
+  "returnPct": -0.21,
+  "holdingDays": 15,
+  "lessonLearned": "",
   "createdAt": "2026-11-10T15:14:52.274298+08:00",
-  "updatedAt": "2026-12-01T15:13:42.883794+08:00",
-  "trackerVersion": "2.1"
+  "updatedAt": "2026-12-02T11:41:09.452638+08:00",
+  "trackerVersion": "2.1",
+  "exitSlot": "noon"
 }

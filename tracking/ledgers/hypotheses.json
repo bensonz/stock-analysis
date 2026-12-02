@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "hypotheses": [
     {
       "id": "h001",
@@ -2609,7 +2609,7 @@
       "type": "signal",
       "status": "rule",
       "created": "2026-04-02",
-      "lastTested": "2026-11-30",
+      "lastTested": "2026-12-02",
       "mechanism": "Once price is within 1-2% of the stop, randomness and opening gaps dominate; waiting for exact triggers worsens realized exits.",
       "evidence": {
         "supporting": [
@@ -2772,6 +2772,10 @@
           {
             "date": "2026-11-30",
             "detail": "渝农商行案例再验证h024：stop_proximity CRITICAL(1.7%)+板块转cold+个股利空(被罚600万)三重共振时，主动止损优于等-5%精确触发"
+          },
+          {
+            "date": "2026-12-02",
+            "detail": "亿联网络12-01单日-7.42%放量1.77倍后12-02续跌，即使sector top3+RPS94.51满足扩展区豁免也不接飞刀——单日重挫+业绩环比减速(Q3净利环比-9~-18%)是动量破坏信号，'价格是真理'优先于行业排名"
           }
         ],
         "contradicting": [
@@ -2785,9 +2789,9 @@
           }
         ]
       },
-      "sampleSize": 42,
-      "hitRate": 0.952,
-      "confidence": 0.932,
+      "sampleSize": 43,
+      "hitRate": 0.953,
+      "confidence": 0.933,
       "tags": [
         "exit-rule",
         "timing"
@@ -7539,7 +7543,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-08-11",
-      "lastTested": "2026-12-01",
+      "lastTested": "2026-12-02",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -7694,13 +7698,17 @@
           {
             "date": "2026-12-01",
             "detail": "RPS>95%封顶规则再次过滤掉今日科技暴跌重灾区：海康威视95.81、海信视像95.14、福赛科技98.54、移远通信99.43全部被挡在场外，而这些恰是今日高位动量股领跌对象——验证h151拥挤动量均值回归风险。"
+          },
+          {
+            "date": "2026-12-02",
+            "detail": "强市(广度1.78:1+3/3指数红)但策略池内热点板块候选RPS120几乎全部>95%过热或被dist_ma超买拦截时，正确动作是持币等待而非勉强入场——RPS>95封顶再次过滤掉元件/通信设备/半导体全部头部候选"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 38,
+      "sampleSize": 39,
       "hitRate": 1.0,
-      "confidence": 0.975,
+      "confidence": 0.976,
       "tags": [
         "entry-filter"
       ],
@@ -9314,9 +9322,9 @@
       "id": "h203",
       "text": "招商轮船盘中一度跌超7%收盘-3.26%但未破保本止损、板块仅转冷1日即出榜——不因单日盘中波动机械卖出，'冷3日才卖'规则给赢家波动留出空间",
       "type": "rule",
-      "status": "validated",
+      "status": "rule",
       "created": "2026-09-23",
-      "lastTested": "2026-11-19",
+      "lastTested": "2026-12-02",
       "mechanism": "单日情绪波动与趋势转冷是两种信号，需连续确认而非单点触发",
       "evidence": {
         "supporting": [
@@ -9355,13 +9363,17 @@
           {
             "date": "2026-11-19",
             "detail": "青岛港持仓16日浮盈+3.63%越过时间止损3%门槛不卖，验证'15日<3%才卖'的阈值规则给赢家波动留空间"
+          },
+          {
+            "date": "2026-12-02",
+            "detail": "中国广核时间止损16日(阈值15日)PnL-0.21%机械触发SELL，验证Rule5无例外——12-01反弹+2.37%时的'延迟2日观察'宽限已用完，今日-1.89%回到入场价下方；不因'台山3号机组开工'等事件叙事延长亏损仓"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 9,
+      "sampleSize": 10,
       "hitRate": 1.0,
-      "confidence": 0.909,
+      "confidence": 0.917,
       "tags": [
         "exit-rule"
       ],
