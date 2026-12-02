@@ -4,8 +4,8 @@ Rule: Time decay — flag positions held >=15 trading days with <3% gain.
 Created: 2026-03-03
 Source: agents/ANALYST.md Rule 5 (the spec of record), LEARNINGS #1 (time_decay),
         #18 (catalyst exception), #19 (commodity 30d — RETIRED, see below),
-        #20 (rebound-day delay)
-Last modified: 2026-08-16
+        #20 (rebound-day delay — RETIRED 2026-12-02, see below)
+Last modified: 2026-12-02
 Track record: 3 fires, 2 correct, 1 incorrect
   - 600988 赤峰黄金: fired 02-27 (24d, +0.50%) → SOLD → 03-02 涨停+10% ❌ (missed +9.89pp)
   - 688002 睿创微纳: fired 03-04 (21d, -4.76%) → SOLD correctly ✅ (突破失败+动能逆转)
@@ -66,6 +66,15 @@ Evolution notes (2026-08-17) — 10d lasted one day; measured, then corrected to
   - Unaffected by the twice-daily execution problem: this rule triggers on a DATE,
     not a price, so it needs no intraday precision. The price-triggered rules
     (-5% hard, -3%/3d) do — see docs/audits/EXIT_ABLATION.md caveats.
+
+Evolution notes (2026-12-02) — rebound-day delay REMOVED (owner decision):
+  - The REVIEW severity told the model to delay 2 sessions when the stock was
+    rebounding on the trigger day (LEARNINGS #20). ANALYST.md Rule 5 allows no
+    exception, so the engine and the spec disagreed.
+  - It fired once after the epoch: 003816 中国广核 reached day 15 on 12-01 at
+    +1.71%, was held on REVIEW, and was sold on 12-02 at -0.21% (-1.9pp).
+    docs/audits/WEEKLY_2026-12-02.md Issue 4.
+  - At the threshold with <3% gain the rule now says SELL, at any PnL.
 """
 import json
 import sys
@@ -145,16 +154,6 @@ for p in data.get("activePositions", []):
     if pnl < 0:
         severity = "SELL"
         suggestion_extra = " PnL is negative — momentum has reversed, prioritize exit."
-
-    # Note about rebound-day exception (LEARNINGS #20)
-    # We can't check today's intraday change from positions.json alone,
-    # but we flag the rule so the human/tracker can check
-    if 0 < pnl < 2:
-        severity = "REVIEW"
-        suggestion_extra = (
-            " PnL slightly positive — check if today's stock is rebounding (>2% intraday gain). "
-            "If yes AND PnL just turned positive from negative, delay 2 trading days (LEARNINGS #20)."
-        )
 
     violations.append({
         "code": p["code"],

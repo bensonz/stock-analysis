@@ -89,9 +89,17 @@ def test_commodity_grace_is_gone():
     15-day spec means commodity names would be exempt for an extra fortnight.
     """
     v = only(run([pos(15, 1.0, sector="黄金")]))
-    assert v["severity"] in ("SELL", "REVIEW")
+    assert v["severity"] == "SELL"
     assert v["threshold"] == 15
     assert v["is_commodity"] is True     # still reported, no longer load-bearing
+
+
+def test_rebound_delay_is_gone():
+    """LEARNINGS #20 delayed the exit 2 sessions on a rebound day. Removed
+    2026-12-02: a small positive PnL at the threshold is a SELL, not a REVIEW."""
+    v = only(run([pos(15, 1.7)]))
+    assert v["severity"] == "SELL"
+    assert "delay" not in v["suggestion"]
 
 
 def test_exit_code_and_clean_book():
