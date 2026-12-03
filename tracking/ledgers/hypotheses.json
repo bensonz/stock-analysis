@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "hypotheses": [
     {
       "id": "h001",
@@ -7547,7 +7547,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-08-11",
-      "lastTested": "2026-12-02",
+      "lastTested": "2026-12-03",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -7710,13 +7710,17 @@
           {
             "date": "2026-12-02",
             "detail": "强市(89涨停、广度2.38:1)+科技主线下，cheesefortune_intersection池内hot行业候选几乎全部RPS120>95%(超声97.6/移远99.4/瑞芯微95.7/福赛98.8/中国移动95.3/海康95.4)，被RPS>95封顶规则集体过滤，可用甜点区仅宏发(89.82)一只——再次验证RPS封顶规则在动量极致拥挤期过滤约70%池子、只放过甜点区候选"
+          },
+          {
+            "date": "2026-12-03",
+            "detail": "热板块内大量个股RPS120>95%被Rule 2封顶过滤（半导体/通信设备/元件/计算机设备全线超热），唯一通过门槛的是92-95%扩展区且获板块top10%豁免的亿联网络——再次验证h151：RPS封顶规则在极端拥挤行情下过滤掉策略池约70%候选，不可移除"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 40,
+      "sampleSize": 41,
       "hitRate": 1.0,
-      "confidence": 0.976,
+      "confidence": 0.977,
       "tags": [
         "entry-filter"
       ],
@@ -10212,6 +10216,61 @@
       "tags": [
         "exit-rule",
         "timing"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h233",
+      "text": "亿联网络12-01随创业板整体回调-7.42%(成交1.77倍)后快速收复MA5/MA10——热板块龙头的单日放量下杀若由板块系统性回调引发（新易盛/中际旭创/华大九天同步跌5%+）而非个股基本面恶化，应视为震荡而非趋势破坏，但仍降档至moderate仓位入场",
+      "type": "heuristic",
+      "status": "observation",
+      "created": "2026-12-03",
+      "lastTested": "2026-12-03",
+      "mechanism": "区分'个股独立放量破位'与'板块整体回调带动'，后者在板块5日趋势未破坏时提供低吸窗口，但仓位需对回撤风险打折",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-03",
+            "detail": "亿联网络12-01随创业板整体回调-7.42%(成交1.77倍)后快速收复MA5/MA10——热板块龙头的单日放量下杀若由板块系统性回调引发（新易盛/中际旭创/华大九天同步跌5%+）而非个股基本面恶化，应视为震荡而非趋势破坏，但仍降档至moderate仓位入场"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "timing",
+        "entry-filter"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h234",
+      "text": "今日广度3.19:1(78涨停/0跌停)但上证+0.01%/深成+0.40%/创业板+0.03%几乎平盘、科创50-0.48%——冷门权重(银行cold_days=4)拖累指数，中小盘普涨；广度与指数背离时，动量机会集中在中小盘科技而非指数权重",
+      "type": "observation",
+      "status": "observation",
+      "created": "2026-12-03",
+      "lastTested": "2026-12-03",
+      "mechanism": "冷门权重板块拖累指数使指数读数失真，真实赚钱效应看涨跌家数与涨停数，板块内alpha>指数beta",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-03",
+            "detail": "今日广度3.19:1(78涨停/0跌停)但上证+0.01%/深成+0.40%/创业板+0.03%几乎平盘、科创50-0.48%——冷门权重(银行cold_days=4)拖累指数，中小盘普涨；广度与指数背离时，动量机会集中在中小盘科技而非指数权重"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "market-regime"
       ],
       "parentRule": null,
       "retiredDate": null,

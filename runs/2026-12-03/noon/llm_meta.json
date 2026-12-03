@@ -1,0 +1,57 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 215198,
+  "output_tokens": 25603,
+  "rounds": 2,
+  "duration_sec": 423.9,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "亿联网络"
+      },
+      "result_length": 2281
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "宏发股份"
+      },
+      "result_length": 2078
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 2026年12月3日 通信设备 半导体 电子化学品 板块 涨幅 原因"
+      },
+      "result_length": 3564
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "亿联网络 大跌 原因 业绩 环比 2026年12月"
+      },
+      "result_length": 3360
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 今日 上证指数 2026年12月3日 涨跌家数 复盘"
+      },
+      "result_length": 3803
+    }
+  ],
+  "fallback_used": false
+}

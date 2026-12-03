@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796268921.803597,
+      "errors": [],
+      "end": 1796268983.033,
+      "duration_sec": 61.2
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 7712,
+      "tokens": {
+        "input_tokens": 215198,
+        "output_tokens": 25603
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 423.9,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796269406.9927418,
+      "actions": [
+        "OPEN 300628 @ 42.18",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h151 (rule): +1 supporting evidence → hitRate=100%, n=41",
+        "Hypothesis: WARN coerced evidence_type='observation' → supporting",
+        "Hypothesis: Created h233 (observation): 亿联网络12-01随创业板整体回调-7.42%(成交1.77倍)后快速收复MA5/MA10——热板块龙头的单日放量下杀若由板块系统性回调引发（新易盛/中际旭创/...",
+        "Hypothesis: Created h234 (observation): 今日广度3.19:1(78涨停/0跌停)但上证+0.01%/深成+0.40%/创业板+0.03%几乎平盘、科创50-0.48%——冷门权重(银行cold_day...",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-03",
+        "status": "ok",
+        "checked": 1,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "end": 1796269408.027541,
+      "duration_sec": 1.0
+    }
+  ],
+  "validation_errors": [],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 486.09999999999997
+  }
+}

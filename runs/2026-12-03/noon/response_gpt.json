@@ -1,0 +1,174 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": 25.79,
+        "trend": "accelerating"
+      },
+      {
+        "name": "电子化学品Ⅱ",
+        "5d_pct": 23.99,
+        "trend": "accelerating"
+      },
+      {
+        "name": "半导体",
+        "5d_pct": 23.68,
+        "trend": "accelerating"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": 21.22,
+        "trend": "steady"
+      },
+      {
+        "name": "其他电子Ⅱ",
+        "5d_pct": 19.87,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": -2.74,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": -2.67,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "航空机场",
+        "5d_pct": -2.38,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "城商行Ⅱ",
+        "5d_pct": -0.56,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "乘用车",
+        "5d_pct": 0.26,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "1/1 持仓在热门板块（电网设备 rank32/128 hot）",
+    "regime": "科技/电子主线单边领涨（元件/半导体/通信设备/电子化学品5日+20%以上），银行/红利/煤炭持续轮出；热度集中导致板块内个股RPS普遍>95%"
+  },
+  "position_decisions": [
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备rank32/128(hot, ret5+11.34%, cold_days 0)板块趋势向上；现价34.55贴均线未超买(dist_ma20+1.0%)；浮盈+1.14%未触发任何卖出规则；境外投资者持股27.5%超24%线(证券时报网12-03)+33家机构调研+大宗交易9315万，机构筹码持续集中。持有让赢家奔跑",
+      "sector_rank": "top 25% (32/128)",
+      "new_stop": null,
+      "pnl_pct": 1.14,
+      "days_held": 1,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "entry_price": 42.18,
+      "allocation_pct": 5,
+      "stop": 40.07,
+      "target": 46.4,
+      "thesis": "通信设备rank4/128(hot, ret5+21.22%)主线强势；统一通信终端全球龙头，RPS120=94.51处92-95%扩展区获板块top10%豁免；股价42.18贴MA5未追高(dist_ma5+0.3%/ma10+2.7%/ma20+5.3%)；北向9.5%+融资5日+29.76%+股东户数-27%机构持续流入。风险：12-01随创业板系统性回调-7.42%(成交1.77倍)后已收复MA5，Q3单季净利环比-9~18%增速放缓，故降档至moderate仓位",
+      "sector": "通信设备",
+      "sector_rank": "top 3% (4/128)",
+      "catalyst": "通信设备/算力/国产替代主线（电子信息制造业'十五五'规划+半导体国产替代政策）5日+21.22%带动；筹码集中（股东户数11-20环比-7.79%，证券时报网）",
+      "catalyst_freshness": "ongoing",
+      "rps120": 94.51,
+      "conviction": "moderate"
+    }
+  ],
+  "skip_list": [
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "reason": "元件板块rank1/128(hot)但RPS120=97.62>95%封顶，且dist_ma10=9.9%/dist_ma20=18.5%严重超买(Rule 2b)，等回调",
+      "rps120": 97.62
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "通信设备rank4(hot)但RPS120=99.4>95%封顶，Rule 2上限不可移除",
+      "rps120": 99.4
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体rank3(hot)但RPS120=95.73>95%封顶",
+      "rps120": 95.73
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank11(hot)但RPS120=95.37>95%封顶",
+      "rps120": 95.37
+    },
+    {
+      "code": "600941",
+      "name": "中国移动",
+      "reason": "通信服务rank19(hot)但RPS120=95.29>95%封顶",
+      "rps120": 95.29
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank16/128(hot, ret5+15.01%)但RPS120=94.21处92-95%扩展区，板块top12.5%未进top10%、1个风险因子(调整)、业绩+21.8%<50%，三项豁免均不满足",
+      "rps120": 94.21
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "reason": "电力rank92/128(cold band, ret5+5.61%)未进top30%，Rule 1一票否决——虽RPS120=94.98、VCP QUALITY也不买(h019)",
+      "rps120": 94.98
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "汽车零部件rank35(hot)但RPS120=98.81>95%封顶，且dist_ma10=8.7%超买(Rule 2b)",
+      "rps120": 98.81
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "热板块内大量个股RPS120>95%被Rule 2封顶过滤（半导体/通信设备/元件/计算机设备全线超热），唯一通过门槛的是92-95%扩展区且获板块top10%豁免的亿联网络——再次验证h151：RPS封顶规则在极端拥挤行情下过滤掉策略池约70%候选，不可移除",
+      "type": "signal",
+      "tags": [
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "主线板块5日涨幅>20%时成分股RPS被推入98-99.9%极值区，rank-IC为负（顶部=最差前瞻收益），封顶强制放弃追高、只留扩展区豁免标的"
+    },
+    {
+      "text": "亿联网络12-01随创业板整体回调-7.42%(成交1.77倍)后快速收复MA5/MA10——热板块龙头的单日放量下杀若由板块系统性回调引发（新易盛/中际旭创/华大九天同步跌5%+）而非个股基本面恶化，应视为震荡而非趋势破坏，但仍降档至moderate仓位入场",
+      "type": "heuristic",
+      "tags": [
+        "timing",
+        "entry-filter"
+      ],
+      "evidence_type": "observation",
+      "mechanism": "区分'个股独立放量破位'与'板块整体回调带动'，后者在板块5日趋势未破坏时提供低吸窗口，但仓位需对回撤风险打折"
+    },
+    {
+      "text": "今日广度3.19:1(78涨停/0跌停)但上证+0.01%/深成+0.40%/创业板+0.03%几乎平盘、科创50-0.48%——冷门权重(银行cold_days=4)拖累指数，中小盘普涨；广度与指数背离时，动量机会集中在中小盘科技而非指数权重",
+      "type": "observation",
+      "tags": [
+        "market-regime"
+      ],
+      "evidence_type": "supporting",
+      "mechanism": "冷门权重板块拖累指数使指数读数失真，真实赚钱效应看涨跌家数与涨停数，板块内alpha>指数beta"
+    }
+  ],
+  "market_summary": "广度3.19:1(4124涨/1294跌)、78涨停/0跌停，三大指数全红但涨幅微弱(上证+0.01%/深成+0.40%/创业板+0.03%)、科创50-0.48%，中小盘普涨、权重被银行/煤炭拖累。entry_regime=strong，允许满格开新仓。IV情绪分化：50ETF/300ETF仅0.18/0.49，中证500/科创50/创业板0.64-0.74，小盘成长波动率溢价高需更挑剔。板块主线(据sector_rank 12-02)：元件/半导体/通信设备/电子化学品5日+20%以上，银行/红利/煤炭持续轮出；板块内个股RPS普遍>95%，仅亿联网络通过全部门槛。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}
