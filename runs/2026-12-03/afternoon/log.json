@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796281541.0294778,
+      "errors": [],
+      "end": 1796281614.961214,
+      "duration_sec": 73.9
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 7668,
+      "tokens": {
+        "input_tokens": 331820,
+        "output_tokens": 20422
+      },
+      "rounds": 3,
+      "tool_calls_count": 9,
+      "duration_sec": 256.2,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796281871.1770072,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h151 (rule): +1 supporting evidence → hitRate=100%, n=42",
+        "Hypothesis: Updated h156 (validated): +1 supporting evidence → hitRate=100%, n=7",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-03",
+        "status": "ok",
+        "checked": 2,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "end": 1796281872.966676,
+      "duration_sec": 1.8
+    }
+  ],
+  "validation_errors": [],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 331.9
+  }
+}
