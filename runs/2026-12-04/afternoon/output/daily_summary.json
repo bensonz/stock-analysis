@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 41.87,
+      "pnl_pct": -0.7,
+      "note": "通信设备板块rank5=7/128(hot, ret5+4.30%, cold_days=0)趋势未坏；PnL-0.7%未触发-3%/-5%/时间止损；止损40.07未触及(现价41.87距4.3%)。恐慌日按纪律持有，让止损线工作而非盘中恐慌离场"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.06,
+      "pnl_pct": -0.3,
+      "note": "电网设备板块rank5=24/128(hot, ret5+1.30%, cold_days=0)趋势未坏；PnL-0.3%未触发任何卖出规则；止损32.45未触及(现价34.06距4.7%)；外资持股27.5%(证券时报12-04)+33家机构调研筹码集中，继续持有"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 2,
+    "totalEquity": 959656.36,
+    "dayPnl": -614.0,
+    "dayReturnPct": -0.06,
+    "totalReturnPct": -4.03,
+    "unrealizedPnl": -470.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 89.96
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.0903,
+    "up": 460,
+    "down": 5096,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 39,
+    "limit_downs": 67,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.09:1, 0/3 major indices green, 39 limit-ups / 67 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌日：breadth 0.09:1(460涨/5096跌)、67家跌停/39家涨停，上证-1.24%/深成-3.03%/创业板-4.48%三指数全绿，entry_regime=panic硬阻断新开仓。外部诱因(据moomoo/凤凰网收评)：美30年期国债收益率5.32%创2007年新高、隔夜费城半导体指数-4.98%、AI资本开支可持续性遭质疑，通信设备单日-6.29%、元件-8.55%。IV：创业板ETF IV Rank 91.34%、500ETF 85.12%、科创50 81.40%处极高恐慌区间，50ETF仅19.01%。5日动量仍计算机设备/通信设备/半导体居前，但今日白酒/白色家电/银行防御吸金——进攻切防御。持仓2/2在hot板块、止损未触，现金89.96%观望。"
+  }
+}

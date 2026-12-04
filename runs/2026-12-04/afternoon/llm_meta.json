@@ -1,0 +1,50 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 199117,
+  "output_tokens": 10364,
+  "rounds": 2,
+  "duration_sec": 184.6,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 2026年12月4日 大跌 原因 创业板 恐慌",
+        "max_results": 5
+      },
+      "result_length": 3897
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "通信设备 板块 12月4日 下跌 算力 半导体",
+        "max_results": 5
+      },
+      "result_length": 3454
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "亿联网络"
+      },
+      "result_length": 2259
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "宏发股份"
+      },
+      "result_length": 2088
+    }
+  ],
+  "fallback_used": false
+}

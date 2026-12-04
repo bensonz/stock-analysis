@@ -5145,7 +5145,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-11-25",
+      "lastTested": "2026-12-04",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5404,11 +5404,15 @@
           {
             "date": "2026-11-25",
             "detail": "恐慌硬阻塞继续验证有效：天味食品等通过全部买入门槛(RPS甜点+hot行业+MA合规)的候选也被拦住，避免在0.12:1 breadth下接飞刀"
+          },
+          {
+            "date": "2026-12-04",
+            "detail": "今日breadth 0.09:1(460涨/5096跌)、67家跌停、0/3指数红，机械层panic硬阻断(entry_regime.allow_new_positions=false, sizing 0x)正确锁住现金——海康威视(计算机设备rank2 hot、0风险、RPS120=94.87、MA距离全部合规)通过全部个股门槛也只能跳过。恐慌日里『合格候选』与『可买入』是两回事，现金是最优持仓。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 64,
+      "sampleSize": 65,
       "hitRate": 1.0,
       "confidence": 0.985,
       "tags": [
@@ -7547,7 +7551,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-08-11",
-      "lastTested": "2026-12-03",
+      "lastTested": "2026-12-04",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -7718,13 +7722,17 @@
           {
             "date": "2026-12-03",
             "detail": "强板块(5日+20~27%)内部个股龙头RPS120普遍>95%(超声电子97.9/瑞芯微96.4/移远通信99.3/宁波东力99.7)，而RPS120落在80-92甜点区的标的全部位于cold/mid板块(电力/煤炭/白电/铁路公路/服装家纺)。两个买入条件交集为空时，正确动作是持有现有hot持仓+保留现金，不追扩展区龙头——RPS>95封顶规则再次拦截情绪驱动的追高冲动。"
+          },
+          {
+            "date": "2026-12-04",
+            "detail": "RPS封顶与扩展区豁免同时工作：瑞芯微RPS120=97.05(>95%)被跳过，海康威视RPS120=94.87处92-95扩展区因板块top10%豁免通过；策略池78只中大量RPS98-99.9(宁波东力99.67、移远通信99.38)被rule2_over_extended标记。动量极致拥挤时RPS上限规则过滤掉约70%候选。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 42,
+      "sampleSize": 43,
       "hitRate": 1.0,
-      "confidence": 0.977,
+      "confidence": 0.978,
       "tags": [
         "entry-filter"
       ],
@@ -9349,7 +9357,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-09-23",
-      "lastTested": "2026-12-02",
+      "lastTested": "2026-12-04",
       "mechanism": "单日情绪波动与趋势转冷是两种信号，需连续确认而非单点触发",
       "evidence": {
         "supporting": [
@@ -9392,13 +9400,17 @@
           {
             "date": "2026-12-02",
             "detail": "中国广核时间止损16日(阈值15日)PnL-0.21%机械触发SELL，验证Rule5无例外——12-01反弹+2.37%时的'延迟2日观察'宽限已用完，今日-1.89%回到入场价下方；不因'台山3号机组开工'等事件叙事延长亏损仓"
+          },
+          {
+            "date": "2026-12-04",
+            "detail": "通信设备5日+4.30%(rank7 hot)但今日单日-6.29%(居1日跌幅榜前列)——5日动量领先板块在恐慌日仍遭暴力抛售。持仓亿联网络cold_days=0未触发行业冷3日卖出、PnL仅-0.7%，正确动作是按止损线持有而非盘中恐慌离场。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 10,
+      "sampleSize": 11,
       "hitRate": 1.0,
-      "confidence": 0.917,
+      "confidence": 0.923,
       "tags": [
         "exit-rule"
       ],

@@ -14,7 +14,7 @@
 > `date`、`tz` (US=影响其后第一个A股交易日 / CN=当日)、`kind`、`note`。不要改 `ai:`、`src:` 和 `id:` 三行（🤖 可留可删）。
 > 标题日期 = A股影响日，由 date+tz 推算，重写时刷新。规则与局限: docs/EVENT_INBOX/DECISIONS.md
 
-_更新: 2026-12-04 · 共 22 条 · 待定 0 条_
+_更新: 2026-12-04 · 共 26 条 · 待定 0 条_
 
 ## 2026-12-04 (T-0) 美国 — 黄仁勋12月3日出席美国参议院听证会
 - [-] keep 🤖   impact: low   direction: risk
@@ -96,6 +96,14 @@ _更新: 2026-12-04 · 共 22 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-07 10:00 |
   id: wscn-20261207-eead275c
 
+## 2026-12-08 (T-4) 中国 — 中国中共中央政治局会议（预计12月上旬召开）
+- [x] keep 🤖   impact: high   direction: two_sided
+  date: 2026-12-08   tz: CN   kind: other
+  note:
+  ai: 保留 · high/two_sided · 中共中央政治局会议定调明年经济政策，对A股系统性影响重大（deepseek-v4-pro，2026-12-04）
+  src: wallstreetcn imp=4 北京 2026-12-08 12:02 |
+  id: wscn-20261208-95a1bce4
+
 ## 2026-12-08 (T-4) 中国 — 中国11月出口同比(按美元计)
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-08   tz: CN   kind: macro_release
@@ -128,6 +136,14 @@ _更新: 2026-12-04 · 共 22 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-09 09:30 | https://wallstreetcn.com/calendar/CN111291/overview
   id: wscn-20261209-CN111291
 
+## 2026-12-10 (T-6) 美国 — 美国美众院情报委员会拟12月9日举行涉密听证，致函要求黄仁勋出席
+- [-] keep 🤖   impact: low   direction: risk
+  date: 2026-12-09   tz: US   kind: other
+  note:
+  ai: 跳过 · low/risk · 单一公司涉密听证，非系统性事件，对A股整体影响有限（deepseek-v4-pro，2026-12-04）
+  src: wallstreetcn imp=4 北京 2026-12-09 23:00 |
+  id: wscn-20261209-6cb3b9d0
+
 ## 2026-12-10 (T-6) 美国 — 美国美联储主席沃什召开货币政策新闻发布会
 - [-] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-09   tz: US   kind: other
@@ -135,6 +151,14 @@ _更新: 2026-12-04 · 共 22 条 · 待定 0 条_
   ai: 跳过 · medium/two_sided · FOMC决议已列入日历，新闻发布会为决议组成部分，不重复记录（deepseek-v4-pro，2026-12-04）
   src: wallstreetcn imp=4 北京 2026-12-10 03:30 |
   id: wscn-20261210-d84ebcc1
+
+## 2026-12-10 (T-6) 美国 — 美国博通公布第四财季财报
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2026-12-09   tz: US   kind: other
+  note:
+  ai: 跳过 · low/two_sided · 单一公司财报，非系统性事件，不纳入市场级日历（deepseek-v4-pro，2026-12-04）
+  src: wallstreetcn imp=4 北京 2026-12-10 05:00 |
+  id: wscn-20261210-ffe8ba8e
 
 ## 2026-12-11 (T-7) 美国 — 美国11月CPI同比
 - [x] keep 🤖   impact: medium   direction: two_sided
@@ -167,6 +191,14 @@ _更新: 2026-12-04 · 共 22 条 · 待定 0 条_
   ai: 保留 · medium/two_sided · G20峰会涉及中美关系与贸易政策，可能释放系统性信号（deepseek-v4-pro，2026-11-25）
   src: wallstreetcn imp=4 北京 2026-12-14 00:00 |
   id: wscn-20261214-ea87ba7f
+
+## 2026-12-15 (T-11) 中国 — 中国中央经济工作会议（预计12月中旬召开）
+- [-] keep 🤖   impact: high   direction: two_sided
+  date: 2026-12-15   tz: CN   kind: other
+  note:
+  ai: 跳过 · high/two_sided · 与已收录的中央经济工作会议重复，日期为预计值（deepseek-v4-pro，2026-12-04）
+  src: wallstreetcn imp=4 北京 2026-12-15 12:02 |
+  id: wscn-20261215-f95f4e5f
 
 ## 2026-12-22 (T-18) 美国 — 美国Anthropic将于12月21日纳入纳斯达克100指数
 - [-] keep 🤖   impact: low   direction: two_sided
