@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-04",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 19,
+    "new": 9,
+    "pending": 9,
+    "expired": 0,
+    "ai_retired": 0,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 6,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 4,
+    "fetch_errors": 0,
+    "empty_days": 3,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 9,
+    "kept": 5,
+    "skipped": 4,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261207-CN191467",
+        "name": "中国11月外汇储备(亿美元)",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "外汇储备数据对A股影响有限，非系统性交易信号"
+      },
+      {
+        "id": "wscn-20261207-eead275c",
+        "name": "美国12月7日起美股进入每天23小时通宵交易时代",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "美股交易时间调整属制度性变化，对A股无直接冲击"
+      },
+      {
+        "id": "wscn-20261208-CN131320",
+        "name": "中国11月出口同比(按美元计)",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "出口数据反映外需与关税影响，对A股出口链和整体风险偏好有影响"
+      },
+      {
+        "id": "wscn-20261208-CN131321",
+        "name": "中国11月进口同比(按美元计)",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "进口数据反映内需强度，与出口数据共同影响市场对经济判断"
+      },
+      {
+        "id": "wscn-20261209-CN111275",
+        "name": "中国11月CPI同比",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "CPI是核心通胀指标，影响政策预期与消费板块"
+      },
+      {
+        "id": "wscn-20261209-CN111291",
+        "name": "中国11月PPI同比",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "PPI反映工业品价格与企业盈利，对周期股有直接影响"
+      },
+      {
+        "id": "wscn-20261210-d84ebcc1",
+        "name": "美国美联储主席沃什召开货币政策新闻发布会",
+        "decision": "skip",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "FOMC决议已列入日历，新闻发布会为决议组成部分，不重复记录"
+      },
+      {
+        "id": "wscn-20261210-US111017",
+        "name": "美国11月CPI同比",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "美国CPI影响美联储路径与全球风险偏好，对A股有传导效应"
+      },
+      {
+        "id": "wscn-20261221-d7f4f0be",
+        "name": "美国Anthropic将于12月21日纳入纳斯达克100指数",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "单一公司纳入指数属个股事件，非系统性事件"
+      }
+    ],
+    "provider": "openai",
+    "model": "deepseek-v4-pro",
+    "tokens_in": 1814,
+    "tokens_out": 565
+  },
+  "pending_items": []
+}

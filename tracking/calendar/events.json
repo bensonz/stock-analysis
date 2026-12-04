@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "手动维护的前瞻事件日历（scripts/event_calendar.py 读取；到期/失效条目请及时清理）。tz=US 的事件影响其后第一个A股交易日。direction: risk(默认)|supportive|two_sided。 【数字纪律】notes 中禁止出现未经复测的数字或\"历史规律\"——任何统计口径的断言必须先用真实数据复测并标注 n 与口径（教训: 2026-08-04 政治局+2%小盘占优系模型folklore, 实测≈0, 见 git log）。 每条必须带 source（URL或可重算的脚本/口径说明）。",
   "events": [
     {
@@ -150,6 +150,76 @@
       "inbox_id": "wscn-20261214-ea87ba7f",
       "decided_by": "ai",
       "reason": "G20峰会涉及中美关系与贸易政策，可能释放系统性信号"
+    },
+    {
+      "date": "2026-12-08",
+      "tz": "CN",
+      "name": "中国11月出口同比(按美元计)",
+      "kind": "macro_release",
+      "certainty": "scheduled",
+      "impact": "medium",
+      "direction": "two_sided",
+      "notes": "北京时间 2026-12-08 12:02（华尔街见闻财经日历）",
+      "source": "https://wallstreetcn.com/calendar/CN131320/overview",
+      "inbox_id": "wscn-20261208-CN131320",
+      "decided_by": "ai",
+      "reason": "出口数据反映外需与关税影响，对A股出口链和整体风险偏好有影响"
+    },
+    {
+      "date": "2026-12-08",
+      "tz": "CN",
+      "name": "中国11月进口同比(按美元计)",
+      "kind": "macro_release",
+      "certainty": "scheduled",
+      "impact": "medium",
+      "direction": "two_sided",
+      "notes": "北京时间 2026-12-08 12:02（华尔街见闻财经日历）",
+      "source": "https://wallstreetcn.com/calendar/CN131321/overview",
+      "inbox_id": "wscn-20261208-CN131321",
+      "decided_by": "ai",
+      "reason": "进口数据反映内需强度，与出口数据共同影响市场对经济判断"
+    },
+    {
+      "date": "2026-12-09",
+      "tz": "CN",
+      "name": "中国11月CPI同比",
+      "kind": "macro_release",
+      "certainty": "scheduled",
+      "impact": "medium",
+      "direction": "two_sided",
+      "notes": "北京时间 2026-12-09 09:30（华尔街见闻财经日历）",
+      "source": "https://wallstreetcn.com/calendar/CN111275/overview",
+      "inbox_id": "wscn-20261209-CN111275",
+      "decided_by": "ai",
+      "reason": "CPI是核心通胀指标，影响政策预期与消费板块"
+    },
+    {
+      "date": "2026-12-09",
+      "tz": "CN",
+      "name": "中国11月PPI同比",
+      "kind": "macro_release",
+      "certainty": "scheduled",
+      "impact": "medium",
+      "direction": "two_sided",
+      "notes": "北京时间 2026-12-09 09:30（华尔街见闻财经日历）",
+      "source": "https://wallstreetcn.com/calendar/CN111291/overview",
+      "inbox_id": "wscn-20261209-CN111291",
+      "decided_by": "ai",
+      "reason": "PPI反映工业品价格与企业盈利，对周期股有直接影响"
+    },
+    {
+      "date": "2026-12-10",
+      "tz": "US",
+      "name": "美国11月CPI同比",
+      "kind": "macro_release",
+      "certainty": "scheduled",
+      "impact": "medium",
+      "direction": "two_sided",
+      "notes": "北京时间 2026-12-10 21:30（华尔街见闻财经日历）",
+      "source": "https://wallstreetcn.com/calendar/US111017/overview",
+      "inbox_id": "wscn-20261210-US111017",
+      "decided_by": "ai",
+      "reason": "美国CPI影响美联储路径与全球风险偏好，对A股有传导效应"
     }
   ]
 }

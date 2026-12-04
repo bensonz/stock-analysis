@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "hypotheses": [
     {
       "id": "h001",
@@ -10176,22 +10176,26 @@
       "id": "h231",
       "text": "5日动量hot的板块在当日弱市中可能成为领跌方——通信设备rank3/128(5日+14.21%)今日-3.43%领跌，唯一通过全部技术门槛的亿联网络(通信设备)个股跌超5%。新建仓除查5日板块动量外，必须交叉验证板块当日1日表现，板块当日领跌即放弃。",
       "type": "rule",
-      "status": "observation",
+      "status": "hypothesis",
       "created": "2026-12-01",
-      "lastTested": "2026-12-01",
+      "lastTested": "2026-12-04",
       "mechanism": "5日领涨板块往往是短线获利盘最集中处，风险偏好骤降日被优先抛售，追入等于接盘",
       "evidence": {
         "supporting": [
           {
             "date": "2026-12-01",
             "detail": "5日动量hot的板块在当日弱市中可能成为领跌方——通信设备rank3/128(5日+14.21%)今日-3.43%领跌，唯一通过全部技术门槛的亿联网络(通信设备)个股跌超5%。新建仓除查5日板块动量外，必须交叉验证板块当日1日表现，板块当日领跌即放弃。"
+          },
+          {
+            "date": "2026-12-04",
+            "detail": "5日动量rank1的电子化学品Ⅱ(+27.0%)今日单日-3.68%领跌、化学制品-3.8%同步杀跌——板块热区在恐慌带(breadth0.13:1)里无法对冲单日清算。板块热是必要条件但绝非保护，breadth门必须保持权威，恐慌带一律new_positions=[]"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 1,
+      "sampleSize": 2,
       "hitRate": 1.0,
-      "confidence": 0.6,
+      "confidence": 0.75,
       "tags": [
         "entry-filter",
         "sector",
@@ -10279,6 +10283,34 @@
       "confidence": 0.6,
       "tags": [
         "market-regime"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h235",
+      "text": "sector_rank(5日等权)与market.sectors(1日)出现方向背离：5日top5多为科技，1日bottom5同样有电子化学品/化学制品。判断行业趋势时应以sector_rank的ret5与cold_days为准，但盘中需用1日跌幅交叉验证是否正发生获利了结式轮动",
+      "type": "observation",
+      "status": "observation",
+      "created": "2026-12-04",
+      "lastTested": "2026-12-04",
+      "mechanism": "5日动量是慢变量，1日跌幅是快变量，两者背离=高动量板块正在被快速减仓",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-04",
+            "detail": "sector_rank(5日等权)与market.sectors(1日)出现方向背离：5日top5多为科技，1日bottom5同样有电子化学品/化学制品。判断行业趋势时应以sector_rank的ret5与cold_days为准，但盘中需用1日跌幅交叉验证是否正发生获利了结式轮动"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "sector",
+        "timing"
       ],
       "parentRule": null,
       "retiredDate": null,

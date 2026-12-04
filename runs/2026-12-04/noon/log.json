@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-04",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796355330.279836,
+      "errors": [],
+      "end": 1796355466.608626,
+      "duration_sec": 136.3
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 6087,
+      "tokens": {
+        "input_tokens": 305060,
+        "output_tokens": 8441
+      },
+      "rounds": 3,
+      "tool_calls_count": 7,
+      "duration_sec": 147.2,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796355613.80773,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h231 (hypothesis): +1 supporting evidence → hitRate=100%, n=2",
+        "Hypothesis: Created h235 (observation): sector_rank(5日等权)与market.sectors(1日)出现方向背离：5日top5多为科技，1日bottom5同样有电子化学品/化学制品。判断行...",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-04",
+        "status": "ok",
+        "checked": 2,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 2,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "300628",
+                "name": "亿联网络",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 41.9,
+                "stopLoss": 40.07,
+                "distance_pct": 4.37,
+                "suggestion": "🟠 WATCH — 4.4% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "600885",
+                "name": "宏发股份",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 34.15,
+                "stopLoss": 32.45,
+                "distance_pct": 4.98,
+                "suggestion": "🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1796355615.239957,
+      "duration_sec": 1.4
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 300628 — 🟠 WATCH — 4.4% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 600885 — 🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 284.9
+  }
+}

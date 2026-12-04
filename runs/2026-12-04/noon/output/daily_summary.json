@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 41.9,
+      "pnl_pct": -0.66,
+      "note": "通信设备rank4/128(hot, ret5+21.47%, cold_days0)板块趋势未坏；PnL-0.66%未触发-3%/-5%/时间止损；止损40.07未触及(距4.37%)；恐慌市按纪律持有，让止损线工作而非恐慌提前离场"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.15,
+      "pnl_pct": -0.03,
+      "note": "电网设备rank31/128(hot, ret5+13.05%, cold_days0)板块趋势未坏；PnL-0.03%未触发任何卖出规则；止损32.45未触及(距4.98%)；外资持股27.5%超24%线(证券时报网12-04)+33家机构调研筹码集中，继续持有"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 2,
+    "totalEquity": 959830.36,
+    "dayPnl": -440.0,
+    "dayReturnPct": -0.05,
+    "totalReturnPct": -4.02,
+    "unrealizedPnl": -296.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 89.94
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.1285,
+    "up": 630,
+    "down": 4902,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 30,
+    "limit_downs": 12,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.13:1, 0/3 major indices green, 30 limit-ups / 12 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌市：涨跌家数630/4902(0.13:1)，三大指数全绿(上证-0.62/深成-1.27/创业板-1.72)，跌停12家，机械硬阻断激活禁新开仓。IV整体偏悲观(avg_iv_rank0.66)，创业板/科创50/中证500的IV rank>0.8。5日动量仍集中于科技(电子化学品/半导体/通信设备)，但今日电子化学品(-3.68%)、化学制品(-3.8%)领跌——动量主线内部正遭恐慌性获利了结。持仓2/2在hot板块(cold_days均0)，继续持有、盯紧40.07/32.45止损线。"
+  }
+}
