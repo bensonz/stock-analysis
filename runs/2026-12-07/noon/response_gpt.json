@@ -1,0 +1,154 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "软件开发",
+        "5d_pct": 6.68,
+        "trend": "persisting"
+      },
+      {
+        "name": "计算机设备",
+        "5d_pct": 6.68,
+        "trend": "persisting"
+      },
+      {
+        "name": "白酒Ⅱ",
+        "5d_pct": 6.4,
+        "trend": "rotating_in"
+      },
+      {
+        "name": "黑色家电",
+        "5d_pct": 6.31,
+        "trend": "steady"
+      },
+      {
+        "name": "军工电子Ⅱ",
+        "5d_pct": 5.13,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "出版",
+        "5d_pct": -5.65,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "游戏Ⅱ",
+        "5d_pct": -4.91,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "影视院线",
+        "5d_pct": -4.69,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "医疗服务",
+        "5d_pct": -4.09,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "电视广播Ⅱ",
+        "5d_pct": -3.51,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "2/2持仓在hot行业（通信设备7/128、电网设备24/128）",
+    "regime": "5日动量科技(软件开发/计算机设备/通信设备)领先，但今日资金转向白酒/贵金属/饮料乳品等防御消费，元件/通信设备/航天装备遭卖出，科技→防御轮动加速"
+  },
+  "position_decisions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "reason": "通信设备rank5=7/128(hot, ret5+4.30%, cold_days=0)板块趋势未坏；现价42.86 vs 入场42.18 浮盈+1.61%（持有3日）未触发-3%/-5%/时间止损，止损40.07未触及。今日+2.36%，MiniMax自研MSA机制带动通信/算力网络情绪（每日经济新闻12-07），融资5日+7.01%仍adding",
+      "sector_rank": "7/128 (top 6%, hot)",
+      "new_stop": null,
+      "pnl_pct": 1.61,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备rank5=24/128(hot, ret5+1.30%, cold_days=0)板块趋势未坏；现价34.27 vs 入场34.16 浮盈+0.32%（持有4日）未触发任何卖出规则，止损32.45未触及。外资持股27.51%超24%线（证券时报12-07）筹码持续流入，壹评级订单饱满+提价逻辑未变",
+      "sector_rank": "24/128 (top 19%, hot)",
+      "new_stop": null,
+      "pnl_pct": 0.32,
+      "days_held": 4,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank5=2/128(hot, ret5+6.68%)、RPS120=94.87扩展区(top10%豁免)、0风险、dist_ma5+1.8%未追高——个股全过关；但今日广度0.48:1+三指全绿(weak tape)，弱市默认空仓，待广度回暖再进",
+      "rps120": 94.87
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank5=4/128(hot, ret5+6.31%)、RPS120=93.63扩展区(top10%+0风险豁免)、dist_ma5+4.1%合规；但weak tape+margin deleveraging(chg5-1.58%)叠加，观望",
+      "rps120": 93.63
+    },
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "reason": "白色家电rank5=21/128(hot, ret5+1.47%)但RPS120=93.68处92-95扩展区，板块未进top10%(21/128)且1风险(质押100%)、无>50%业绩催化，扩展区豁免条件不满足",
+      "rps120": 93.68
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "reason": "航运港口rank5=100/128(cold, ret5-1.83%)，行业不满足top30%买入门槛",
+      "rps120": 94.91
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "reason": "电力rank5=90/128(cold, ret5-1.36%, cold_days=3)行业冷；且为12-02刚时间止损离场标的，重入举证不足",
+      "rps120": 93.98
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "5日hot的科技板块今日1日被卖出（通信设备-3.82%进入bottom5），资金转白酒/贵金属/饮料乳品——5日动量hot≠今日资金方向，轮动日开科技新仓是接飞刀",
+      "type": "signal",
+      "tags": [
+        "sector",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "5日等权涨幅滞后于当日资金流向，轮动首日追入动量板块等于在高位接盘"
+    },
+    {
+      "text": "弱市广度0.48:1+三指全绿时，连海康威视（行业rank2/128、0风险、dist_ma5+1.8%不追高）这类全过关候选也选择持币——弱市默认空仓规则再次兑现",
+      "type": "rule",
+      "tags": [
+        "entry-filter",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h013",
+      "mechanism": "个股质量无法对冲系统性下行的广度环境，弱市入场即使选对个股也承受高额回撤"
+    },
+    {
+      "text": "RPS>95封顶过滤掉策略池大量96-99.9%候选，今日真正通过RPS门槛的仅海康/海信等少数扩展区个股，验证h151",
+      "type": "observation",
+      "tags": [
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "极致拥挤的高RPS区间（98-99.9%）均值回归风险高，封顶规则把买入池压缩到少数有板块豁免的扩展区标的"
+    }
+  ],
+  "market_summary": "弱市：广度0.48:1（1746涨/3666跌），上证-0.46%/深成-0.52%/创业板-1.53%三指全绿，50涨停/27跌停。IV整体偏悲观（avg IV rank 0.64；创业板ETF 0.91、科创50 0.78恐慌区）。今日1日资金流入白酒/贵金属/饮料乳品等防御消费，流出元件/通信设备/航天装备等科技硬件——5日hot的科技板块今日被卖出。持币观望，不新开仓。",
+  "market_sentiment": "bearish",
+  "market_call": "观望"
+}

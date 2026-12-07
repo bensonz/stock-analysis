@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-07",
+  "source": "期权实验室 http://47.94.238.128:8080/api/history/gex (自建后端, 每标的可复查)",
+  "etf_gex_data": [
+    {
+      "underlying": "510050",
+      "spot": 2.889,
+      "flip_point": 2.88,
+      "dist_to_flip_pct": 0.31,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴上方(call-gamma主导区)",
+      "total_net_gex": 339751750.1358594,
+      "call_wall": 2.898,
+      "put_wall": 2.849,
+      "expiry_month": "2612",
+      "captured_at": "2026-12-07T03:30:00.024108+00:00",
+      "name": "50ETF"
+    },
+    {
+      "underlying": "510300",
+      "spot": 4.068,
+      "flip_point": null,
+      "dist_to_flip_pct": null,
+      "regime": "净负gamma(放大倾向)",
+      "spot_vs_flip": null,
+      "total_net_gex": -13684558.359022975,
+      "call_wall": 4.1,
+      "put_wall": 4.1,
+      "expiry_month": "2612",
+      "captured_at": "2026-12-07T03:30:00.343189+00:00",
+      "name": "300ETF"
+    },
+    {
+      "underlying": "510500",
+      "spot": 6.438,
+      "flip_point": null,
+      "dist_to_flip_pct": null,
+      "regime": "净负gamma(放大倾向)",
+      "spot_vs_flip": null,
+      "total_net_gex": -23070974.741958022,
+      "call_wall": 6.5,
+      "put_wall": 6.25,
+      "expiry_month": "2612",
+      "captured_at": "2026-12-07T03:30:00.647955+00:00",
+      "name": "500ETF"
+    },
+    {
+      "underlying": "588000",
+      "spot": 1.432,
+      "flip_point": 1.662,
+      "dist_to_flip_pct": -13.85,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴下方(put-gamma主导区)",
+      "total_net_gex": 18870632.861097515,
+      "call_wall": 1.5,
+      "put_wall": 1.35,
+      "expiry_month": "2612",
+      "captured_at": "2026-12-07T03:30:02.510746+00:00",
+      "name": "科创50ETF"
+    },
+    {
+      "underlying": "159915",
+      "spot": 2.335,
+      "flip_point": 2.585,
+      "dist_to_flip_pct": -9.67,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴下方(put-gamma主导区)",
+      "total_net_gex": 82165396.57685041,
+      "call_wall": 2.5,
+      "put_wall": 2.35,
+      "expiry_month": "2612",
+      "captured_at": "2026-12-07T03:30:01.462742+00:00",
+      "name": "创业板ETF"
+    }
+  ],
+  "coverage": {
+    "expected": 5,
+    "fetched": 5,
+    "missing": [],
+    "partial": false
+  },
+  "overall": {
+    "signal": "偏净正gamma",
+    "net_negative": "2/5",
+    "below_flip": "2/3",
+    "implication": "多数标的净正gamma，波动趋于收敛。"
+  }
+}

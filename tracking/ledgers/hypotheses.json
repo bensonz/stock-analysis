@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-07",
   "hypotheses": [
     {
       "id": "h001",
@@ -332,7 +332,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-03-27",
-      "lastTested": "2026-11-23",
+      "lastTested": "2026-12-07",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -1007,6 +1007,10 @@
           {
             "date": "2026-11-23",
             "detail": "弱市(涨跌比0.46:1)+IV恐慌(avg 0.79)下，即使中炬高新(RPS89甜点+Q3净利+60.72%+0风险+MA全合规)通过全部个股门槛，仍默认持币new_positions:[]——机械层允许0.5x不等于必须出手"
+          },
+          {
+            "date": "2026-12-07",
+            "detail": "弱市广度0.48:1+三指全绿时，连海康威视（行业rank2/128、0风险、dist_ma5+1.8%不追高）这类全过关候选也选择持币——弱市默认空仓规则再次兑现"
           }
         ],
         "contradicting": [
@@ -1016,7 +1020,7 @@
           }
         ]
       },
-      "sampleSize": 169,
+      "sampleSize": 170,
       "hitRate": 0.994,
       "confidence": 0.988,
       "tags": [],
@@ -4852,7 +4856,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-01",
+      "lastTested": "2026-12-07",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5119,6 +5123,10 @@
           {
             "date": "2026-12-01",
             "detail": "5日动量排名领涨的硬科技(半导体/通信设备/元件)恰是12-01当日被集中抛售对象(半导体均跌5.46%、通信设备净流出约200亿、六大科技方向净流出超1000亿，来源:新浪财经)。5日排名领先≠当日可买，入场前必须验证当日资金是否仍在场。"
+          },
+          {
+            "date": "2026-12-07",
+            "detail": "5日hot的科技板块今日1日被卖出（通信设备-3.82%进入bottom5），资金转白酒/贵金属/饮料乳品——5日动量hot≠今日资金方向，轮动日开科技新仓是接飞刀"
           }
         ],
         "contradicting": [
@@ -5128,7 +5136,7 @@
           }
         ]
       },
-      "sampleSize": 67,
+      "sampleSize": 68,
       "hitRate": 0.985,
       "confidence": 0.971,
       "tags": [
@@ -7551,7 +7559,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-08-11",
-      "lastTested": "2026-12-04",
+      "lastTested": "2026-12-07",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -7726,11 +7734,15 @@
           {
             "date": "2026-12-04",
             "detail": "RPS封顶与扩展区豁免同时工作：瑞芯微RPS120=97.05(>95%)被跳过，海康威视RPS120=94.87处92-95扩展区因板块top10%豁免通过；策略池78只中大量RPS98-99.9(宁波东力99.67、移远通信99.38)被rule2_over_extended标记。动量极致拥挤时RPS上限规则过滤掉约70%候选。"
+          },
+          {
+            "date": "2026-12-07",
+            "detail": "RPS>95封顶过滤掉策略池大量96-99.9%候选，今日真正通过RPS门槛的仅海康/海信等少数扩展区个股，验证h151"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 43,
+      "sampleSize": 44,
       "hitRate": 1.0,
       "confidence": 0.978,
       "tags": [

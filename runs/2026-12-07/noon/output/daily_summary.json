@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 42.86,
+      "pnl_pct": 1.61,
+      "note": "通信设备rank5=7/128(hot, ret5+4.30%, cold_days=0)板块趋势未坏；现价42.86 vs 入场42.18 浮盈+1.61%（持有3日）未触发-3%/-5%/时间止损，止损40.07未触及。今日+2.36%，MiniMax自研MSA机制带动通信/算力网络情绪（每日经济新闻12-07），融资5日+7.01%仍adding"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.27,
+      "pnl_pct": 0.32,
+      "note": "电网设备rank5=24/128(hot, ret5+1.30%, cold_days=0)板块趋势未坏；现价34.27 vs 入场34.16 浮盈+0.32%（持有4日）未触发任何卖出规则，止损32.45未触及。外资持股27.51%超24%线（证券时报12-07）筹码持续流入，壹评级订单饱满+提价逻辑未变"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 2,
+    "totalEquity": 960982.36,
+    "dayPnl": 1326.0,
+    "dayReturnPct": 0.14,
+    "totalReturnPct": -3.9,
+    "unrealizedPnl": 856.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 89.83
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "weak",
+    "breadth_ratio": 0.4763,
+    "up": 1746,
+    "down": 3666,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 50,
+    "limit_downs": 27,
+    "sizing_multiplier": 0.5,
+    "hard_block": false,
+    "reason": "Entry regime weak: breadth 0.48:1, 0/3 major indices green, 50 limit-ups / 27 limit-downs. Allow entries only with 50% sizing."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "弱市：广度0.48:1（1746涨/3666跌），上证-0.46%/深成-0.52%/创业板-1.53%三指全绿，50涨停/27跌停。IV整体偏悲观（avg IV rank 0.64；创业板ETF 0.91、科创50 0.78恐慌区）。今日1日资金流入白酒/贵金属/饮料乳品等防御消费，流出元件/通信设备/航天装备等科技硬件——5日hot的科技板块今日被卖出。持币观望，不新开仓。"
+  }
+}
