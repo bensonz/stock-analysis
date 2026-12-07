@@ -1,0 +1,161 @@
+# 研究备忘录（Research Memo）— 2026-12-07
+
+## 1. Market Regime（市场状态）
+恐慌磁带第二日，机械层硬阻断成立。三大指数全绿（上证 -0.50% / 深成 -0.95% / 创业板 -2.25% / 科创50 -2.40%），breadth 0.40:1（1556 涨 / 3887 跌），跌停 49 家 vs 涨停 53 家。`entry_regime = panic`，`allow_new_positions = false`，`sizing_multiplier = 0.0`。这是 12-04 大阴线（创业板 -4.48%，近 5000 股下跌，据搜狐/财联社口径）后的延续杀跌，风格切换"砍成长、躲消费/红利"仍在加速（国金证券：年底机构知行不一导致的统一调仓；上证报 12-05：资金抱团银行/白酒/家电）。
+
+IV 整体偏悲观（avg iv_rank 0.67）：创业板ETF 0.96、科创50 0.80 处极度恐慌区；50ETF 0.19 偏低。恐慌集中在成长/科技，防御蓝筹波动率已很低。
+
+## 2. Sector Analysis（板块）
+- **Hot top5（申万二级，5日等权）**：白酒Ⅱ +10.02%（rank1）、非白酒 +3.77%、黑色家电 +3.68%、白色家电 +2.93%、饮料乳品 +2.77% —— 清一色防御消费/红利，茅台重回 1500 元（上证报 12-05）。
+- **Cold bottom5**：影视院线 -13.46%、数字媒体 -10.47%、元件 -9.84%、游戏Ⅱ -9.83%、电子化学品Ⅱ -9.54%。
+- **关键变化**：通信设备已从早前 hot 转冷（rank 91/128，ret5 -4.85%，cold_days 1）——GTC/CPO 落地节奏保守触发"卖事实"（搜狐/天弘基金张戈）。电网设备也从 hot 滑至 mid（rank 80/128，ret5 -4.05%）。
+- **仓位对齐**：**0/2 在 hot 区**。两只持仓的板块都在一周内滑出 hot 区，这是本日最重要的风险信号。
+
+## 3. Position Review（持仓）
+| 代码 | 名称 | PnL | 持有 | 板块 | 决策 |
+|---|---|---|---|---|---|
+| 300628 | 亿联网络 | +3.27% | 3日 | 通信设备 cold rank91（cold_days1） | HOLD（冷 3 日卖出未触发） |
+| 600885 | 宏发股份 | +0.35% | 4日 | 电网设备 mid rank80（cold_days0） | HOLD |
+
+- 亿联网络：今日 +4.04% 反弹（MiniMax 自研 MSA 机制，每日经济新闻 12-07），且为红利质量指数权重股（界面新闻），个股相对强度好于板块。但板块已转冷、cold_days=1，未达 `cold_days>=3` 机械卖出线，让止损线工作。
+- 宏发股份：外资持股 27.506% 超 24% 线（证券时报 12-07），订单饱满+提价逻辑未变（第一财经 10-30），板块仅 mid 未冷，HOLD。
+
+## 4. New Entry Candidates（新开仓候选）
+**无。** 恐慌磁带硬阻断（breadth 0.40:1 + 0/3 指数绿 + 49 跌停），`new_positions: []`。即使个别标的（宁波银行城商行Ⅱ rank11 ret5+0.24%）通过 Rule 1，机械层也不放行——不抄底、不抢反弹（h077）。
+
+## 5. Skip List（跳过）
+见 JSON `skip_list`。主要两类：① 板块 5 日收益 ≤0（青岛港航运港口 -0.23%、招商公路铁路公路 -2.0%、海康威视计算机设备 -0.33%）；② RPS>95% 封顶（伊利股份 97.89）。叠加 panic 硬阻断，全部跳过。
+
+## 6. Learnings
+见 JSON `new_learnings`（结构化）。
+
+## 7. Uncertainty Flags（不确定点）
+- 亿联网络的板块通信设备 cold_days 今日刚到 1。若明后两日板块续弱，第 3 日将机械触发行业卖出；但个股今日逆板块 +4.04%，存在"个股先于板块企稳"的可能——我选择严格按纪律：冷 3 日一到即卖，不因单日个股强势豁免。
+- 12-04 与 12-07 两日盘中均有"资金未一窝蜂离场、只是换方向"的迹象（搜狐），防御风格能否在接下来 1-2 日延续存在不确定性；但当前无任何买入信号，现金 89.77% 是正确的状态。
+
+---
+
+## Fallback JSON Decision
+
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "白酒Ⅱ", "5d_pct": 10.02, "trend": "accelerating"},
+      {"name": "非白酒", "5d_pct": 3.77, "trend": "steady"},
+      {"name": "黑色家电", "5d_pct": 3.68, "trend": "steady"},
+      {"name": "白色家电", "5d_pct": 2.93, "trend": "steady"},
+      {"name": "饮料乳品", "5d_pct": 2.77, "trend": "steady"}
+    ],
+    "cold_sectors": [
+      {"name": "影视院线", "5d_pct": -13.46, "trend": "deteriorating"},
+      {"name": "数字媒体", "5d_pct": -10.47, "trend": "deteriorating"},
+      {"name": "元件", "5d_pct": -9.84, "trend": "deteriorating"},
+      {"name": "游戏Ⅱ", "5d_pct": -9.83, "trend": "deteriorating"},
+      {"name": "电子化学品Ⅱ", "5d_pct": -9.54, "trend": "deteriorating"}
+    ],
+    "position_alignment": "0/2 positions in hot sectors（亿联网络·通信设备转cold rank91，宏发股份·电网设备滑至mid rank80）",
+    "regime": "防御消费/红利占优（白酒/家电/银行），成长算力硬件与通信设备遭砍仓，风格切换延续"
+  },
+  "position_decisions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "reason": "通信设备板块已转冷(rank91/128, ret5 -4.85%, cold_days1)但未达cold≥3日机械卖出线；PnL+3.27%未触发-3%/-5%/时间止损；止损40.07未触及(现价43.56距8.7%)。今日+4.04%受MiniMax自研MSA机制提振(每日经济新闻12-07)，但板块引力转弱，明后两日若cold_days升至3则机械卖出，不因单日个股强势豁免",
+      "sector_rank": "通信设备 rank91/128 (cold, ret5 -4.85%, cold_days1)",
+      "new_stop": null,
+      "pnl_pct": 3.27,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备板块由hot滑至mid(rank80/128, ret5 -4.05%, cold_days0)，未触发冷3日卖出线；PnL+0.35%持有4日未触发任何止损；止损32.45未触及(现价34.28距5.6%)。外资持股27.506%超24%线(证券时报12-07)、订单饱满+提价逻辑未变(第一财经10-30)，持有",
+      "sector_rank": "电网设备 rank80/128 (mid, ret5 -4.05%, cold_days0)",
+      "new_stop": null,
+      "pnl_pct": 0.35,
+      "days_held": 4,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "reason": "航运港口band hot(rank15/128)但板块自身5日ret5=-0.23%≤0，不满足Rule 1正收益要求；且为11-25时间止损平仓的重入标的，举证责任在重入方；今日panic硬阻断更不进场",
+      "rps120": 94.58
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备band hot(rank16/128)但ret5=-0.33%≤0，板块5日收益为负，不符合Rule 1；另有RPS120=94.54处92-95%扩展区但无top10%豁免条件",
+      "rps120": 94.54
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "reason": "铁路公路band hot(rank38/128)但ret5=-2.0%≤0，板块自身5日收益为负，不满足Rule 1正收益门槛",
+      "rps120": 94.86
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "reason": "饮料乳品rank5 hot ret5+2.77%合格，但RPS120=97.89>95%封顶（相对强度过热，等回调至90%区间）；且今日panic硬阻断",
+      "rps120": 97.89
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "汽车零部件板块cold(rank105/128, ret5 -6.17%)，bottom 30%硬不买区，无论个股RPS多高",
+      "rps120": 99.12
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "亿联网络今日+4.04%强势反弹，但其板块通信设备已从早前hot(rank7)转冷(rank91/128, cold_days1)——个股单日强势不能豁免'冷3日卖出'纪律，板块引力优先，明后两日cold_days升至3则机械卖出",
+      "type": "signal",
+      "tags": ["sector", "exit-rule"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "AI硬件'卖事实'(GTC/CPO落地不及激进预期)引发风格切换，个股相对强度滞后于板块beta"
+    },
+    {
+      "text": "恐慌磁带硬阻断再次生效：12-04创业板-4.48%后12-07继续-2.25%、breadth 0.40:1、49跌停、0/3指数绿——不抄底不抢反弹，持有现金等breadth回到1.0以上再评估新开仓",
+      "type": "rule",
+      "tags": ["entry-filter", "timing"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h077",
+      "mechanism": "恐慌日次日往往继续下杀，硬阻断防止FOMO式抄底"
+    },
+    {
+      "text": "防御轮动延续：白酒Ⅱ5日+10.02%全市场第一 vs 通信设备转冷——12-04以来'砍成长、躲消费/红利'风格切换第2日仍在加速，成长仓位即使个股基本面完好也面临风格逆风",
+      "type": "observation",
+      "tags": ["sector"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h028",
+      "mechanism": "年底机构调仓+险资风险偏好收缩，高估值成长板块首当其冲"
+    },
+    {
+      "text": "两个持仓板块(通信设备、电网设备)在一周内从hot滑向cold/mid——必须每日重读sector_rank，不要被开仓时的'hot'标签锚定，板块排名是快变量",
+      "type": "heuristic",
+      "tags": ["sector", "exit-rule"],
+      "evidence_type": "observation",
+      "mechanism": "申万二级等权5日动量排名轮动速度远快于个股基本面变化"
+    },
+    {
+      "text": "IV分化信号：创业板ETF iv_rank 0.96/科创50 0.80极恐慌 vs 50ETF 0.19偏低——恐慌集中在成长/科技，防御蓝筹波动率已很低，50ETF类标的(银行/家电)的宽止损风险反而小",
+      "type": "signal",
+      "tags": ["position-sizing"],
+      "evidence_type": "observation",
+      "mechanism": "不同指数IV rank分化反映风格切换的期权市场定价"
+    }
+  ],
+  "market_summary": "2026-12-07恐慌磁带延续：上证-0.50%/深成-0.95%/创业板-2.25%，三大指数全绿，breadth 0.40:1(1556涨/3887跌)，49跌停/53涨停，entry_regime=panic硬阻断新开仓。12-04以来'砍成长、躲消费/红利'风格切换加速：白酒Ⅱ5日+10.02%领涨全市场(茅台重回1500元,上证报12-05)，通信设备/元件/电子化学品等算力硬件链杀跌(通信设备转冷rank91)。IV整体偏悲观(avg iv_rank 0.67)，创业板ETF iv_rank 0.96/科创50 0.80处极度恐慌区，50ETF 0.19防御端偏低——高波动未出清，不抢反弹。持仓2只板块均滑出hot区(0/2在hot)，但均未触发机械卖出线，持有让止损线工作。",
+  "market_sentiment": "bearish",
+  "market_call": "防御观望"
+}
+```

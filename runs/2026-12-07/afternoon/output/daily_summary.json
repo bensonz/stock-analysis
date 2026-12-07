@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 43.56,
+      "pnl_pct": 3.27,
+      "note": "通信设备板块已转冷(rank91/128, ret5 -4.85%, cold_days1)但未达cold≥3日机械卖出线；PnL+3.27%未触发-3%/-5%/时间止损；止损40.07未触及(现价43.56距8.7%)。今日+4.04%受MiniMax自研MSA机制提振(每日经济新闻12-07)，但板块引力转弱，明后两日若cold_days升至3则机械卖出，不因单日个股强势豁免"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.28,
+      "pnl_pct": 0.35,
+      "note": "电网设备板块由hot滑至mid(rank80/128, ret5 -4.05%, cold_days0)，未触发冷3日卖出线；PnL+0.35%持有4日未触发任何止损；止损32.45未触及(现价34.28距5.6%)。外资持股27.506%超24%线(证券时报12-07)、订单饱满+提价逻辑未变(第一财经10-30)，持有"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 2,
+    "totalEquity": 961698.36,
+    "dayPnl": 2042.0,
+    "dayReturnPct": 0.21,
+    "totalReturnPct": -3.83,
+    "unrealizedPnl": 1572.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 89.77
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.4003,
+    "up": 1556,
+    "down": 3887,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 53,
+    "limit_downs": 49,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.40:1, 0/3 major indices green, 53 limit-ups / 49 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "2026-12-07恐慌磁带延续：上证-0.50%/深成-0.95%/创业板-2.25%，三大指数全绿，breadth 0.40:1(1556涨/3887跌)，49跌停/53涨停，entry_regime=panic硬阻断新开仓。12-04以来'砍成长、躲消费/红利'风格切换加速：白酒Ⅱ5日+10.02%领涨全市场(茅台重回1500元,上证报12-05)，通信设备/元件/电子化学品等算力硬件链杀跌(通信设备转冷rank91)。IV整体偏悲观(avg iv_rank 0.67)，创业板ETF iv_rank 0.96/科创50 0.80处极度恐慌区，50ETF 0.19防御端偏低——高波动未出清，不抢反弹。持仓2只板块均滑出hot区(0/2在hot)，但均未触发机械卖出线，持有让止损线工作。"
+  }
+}

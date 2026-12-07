@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-07",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796627144.787713,
+      "errors": [],
+      "end": 1796627201.212677,
+      "duration_sec": 56.4
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 6748,
+      "tokens": {
+        "input_tokens": 212617,
+        "output_tokens": 11833
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 203.9,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796627405.099148,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=69",
+        "Hypothesis: Updated h077 (rule): +1 supporting evidence → hitRate=100%, n=66",
+        "Hypothesis: Updated h028 (rule): +1 supporting evidence → hitRate=99%, n=73",
+        "Hypothesis: WARN coerced evidence_type='observation' → supporting",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=70",
+        "Hypothesis: WARN coerced evidence_type='observation' → supporting",
+        "Hypothesis: Updated h219 (hypothesis): +1 supporting evidence → hitRate=100%, n=2",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-07",
+        "status": "ok",
+        "checked": 2,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "end": 1796627406.13921,
+      "duration_sec": 1.0
+    }
+  ],
+  "validation_errors": [],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 261.3
+  }
+}

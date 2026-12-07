@@ -1,0 +1,57 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 212617,
+  "output_tokens": 11833,
+  "rounds": 2,
+  "duration_sec": 203.9,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "亿联网络"
+      },
+      "result_length": 2230
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "宏发股份"
+      },
+      "result_length": 2019
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 大跌 2026年12月7日 创业板 原因"
+      },
+      "result_length": 3479
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "通信设备板块 下跌 2026年12月 算力"
+      },
+      "result_length": 3727
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "白酒 家电 板块 上涨 2026年12月 防御资金"
+      },
+      "result_length": 3706
+    }
+  ],
+  "fallback_used": false
+}
