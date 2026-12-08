@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-08",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 18,
+    "new": 1,
+    "pending": 1,
+    "expired": 0,
+    "ai_retired": 5,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 13,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 4,
+    "fetch_errors": 0,
+    "empty_days": 3,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 1,
+    "kept": 0,
+    "skipped": 1,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261209-bad10577",
+        "name": "美国英伟达财务团队预计将于周三提交季度财报文件（Form 10-Q）",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "单一公司财报文件提交，非系统性事件，不纳入A股宏观事件日历"
+      }
+    ],
+    "provider": "openai",
+    "model": "deepseek-v4-pro",
+    "tokens_in": 1513,
+    "tokens_out": 77
+  },
+  "pending_items": []
+}

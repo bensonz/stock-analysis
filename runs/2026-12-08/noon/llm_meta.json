@@ -1,0 +1,61 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 227184,
+  "output_tokens": 36378,
+  "rounds": 2,
+  "duration_sec": 409.6,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "美联储 12月 FOMC 议息会议 2026年12月 加息 决议时间",
+        "max_results": 5
+      },
+      "result_length": 3314,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 贵金属 航天装备 上涨原因 2026年12月8日 板块",
+        "max_results": 5
+      },
+      "result_length": 2906,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "格力电器"
+      },
+      "result_length": 2073
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "亿联网络"
+      },
+      "result_length": 2129
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "宏发股份"
+      },
+      "result_length": 2029
+    }
+  ],
+  "fallback_used": false
+}

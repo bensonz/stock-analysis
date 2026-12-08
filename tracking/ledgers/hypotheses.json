@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "hypotheses": [
     {
       "id": "h001",
@@ -1302,7 +1302,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-12-01",
+      "lastTested": "2026-12-08",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1773,11 +1773,19 @@
           {
             "date": "2026-12-01",
             "detail": "行业冷3日卖出纪律今日双触发(铁路公路rank119/城商行Ⅱrank122, cold_days=3)：南京银行虽+5.6%浮盈且大股东增持，仍机械卖出。行业引力优先于个股盈亏与催化。"
+          },
+          {
+            "date": "2026-12-08",
+            "detail": "今日广度13.56:1、87涨停的强多头日，但sector_rank前11名(ret5>0)全是防御板块(白酒/家电/银行/航空/油气)，今日1日资金却流出防御(国有大行-2.31%/白酒-1.32%/城商行-0.92%)、涌入5日冷门(贵金属+6.27%/航天装备+5.11%/金属新材料+5.38%)——轮动日Rule 1的'板块5日动量正'与'今日强势'错位，合规可买名单只剩防御且正被卖出，应空仓等待新领导板块建立5日上升趋势"
+          },
+          {
+            "date": "2026-12-08",
+            "detail": "高RPS不等于可买：宁波银行RPS120=94.98/杭州银行94.71(城商行rank11 hot)但板块ret5仅+0.24%几乎走平、今日城商行1日-0.92%被卖出、margin均deleveraging——板块5日动量不足+轮动流出时，个股RPS再高也是stale strength"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 117,
+      "sampleSize": 119,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -2880,7 +2888,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-06",
-      "lastTested": "2026-12-02",
+      "lastTested": "2026-12-08",
       "mechanism": "In weak regimes, extended names have less room for upside expansion and much higher snapback risk, so buying pullbacks is superior to buying spikes.",
       "evidence": {
         "supporting": [
@@ -3179,11 +3187,15 @@
           {
             "date": "2026-12-02",
             "detail": "亿联网络教训：hot行业(通信设备rank4 top3%)+扩展区豁免(92-95%且sector top10%)+MA全合规仍应跳过，因个股12-01放量-7.42%破位+Q3单季净利增速放缓至4.74%——行业豁免可放宽RPS上限，但不能覆盖个股刚破位的下跌惯性；'买强势'≠接下跌中的刀"
+          },
+          {
+            "date": "2026-12-08",
+            "detail": "海信视像(黑色家电rank3/128, ret5+3.68)因dist_ma5+7.4%>6%被Rule 2b拦截——再次验证h027：hot sector不豁免追高红线"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 74,
+      "sampleSize": 75,
       "hitRate": 1.0,
       "confidence": 0.987,
       "tags": [
@@ -7774,7 +7786,7 @@
       "type": "observation",
       "status": "validated",
       "created": "2026-08-11",
-      "lastTested": "2026-12-02",
+      "lastTested": "2026-12-08",
       "mechanism": "当优质基本面无法推动股价上涨时，往往意味着资金在别处或有未知风险被定价，止损纪律保护资本。",
       "evidence": {
         "supporting": [
@@ -7801,6 +7813,10 @@
           {
             "date": "2026-11-26",
             "detail": "中炬高新案例：hot板块+新鲜催化(Q3+59.61%)的新仓3日-2.5%且跌破全部均线——催化新鲜但股价不认账=价格是真理，明日跳空破18.4直接止损，不因thesis有效找例外"
+          },
+          {
+            "date": "2026-12-08",
+            "detail": "宏发股份电网设备板块自入场rank32(hot,ret5+11.34%)滑至rank80(mid,ret5-4.05%)，5个交易日价格持平(-0.03%)——价格与基本面(外资持股27.39%、订单饱满，证券时报12-08)持续背离，h152继续验证；但无硬触发(cold<3日/未破止损)故持有而非主观离场"
           }
         ],
         "contradicting": [
@@ -7810,9 +7826,9 @@
           }
         ]
       },
-      "sampleSize": 7,
-      "hitRate": 0.857,
-      "confidence": 0.778,
+      "sampleSize": 8,
+      "hitRate": 0.875,
+      "confidence": 0.8,
       "tags": [
         "exit-rule",
         "timing"
@@ -8121,7 +8137,7 @@
       "type": "signal",
       "status": "hypothesis",
       "created": "2026-08-17",
-      "lastTested": "2026-10-28",
+      "lastTested": "2026-12-08",
       "mechanism": "财报结果方向不可预知，披露日前夜建仓等于承担不对称的隔夜跳空风险",
       "evidence": {
         "supporting": [
@@ -8136,13 +8152,17 @@
           {
             "date": "2026-10-28",
             "detail": "FOMC 10/29凌晨2点出结果(≤2交易日)，按Rule 2c应为event_imminent状态：不建满仓新仓。与板块错配叠加，今日新建仓被双重压制，空仓是正确选择。"
+          },
+          {
+            "date": "2026-12-08",
+            "detail": "FOMC 2026年12月议息决议北京时间12-10 03:00公布(市场预期加息25bp至4.00-4.25%，东方财富网/券商中国12-06)，今日12-08距决议仅2个交易日，属Rule 2c event_imminent——不开满仓新仓，等决议后首个交易日(12-10)再评估"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 3,
+      "sampleSize": 4,
       "hitRate": 1.0,
-      "confidence": 0.8,
+      "confidence": 0.833,
       "tags": [
         "timing",
         "entry-filter"
