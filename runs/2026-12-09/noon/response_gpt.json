@@ -1,0 +1,133 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "黑色家电",
+        "5d_pct": 10.49,
+        "trend": "accelerating"
+      },
+      {
+        "name": "渔业",
+        "5d_pct": 8.39,
+        "trend": "steady"
+      },
+      {
+        "name": "白酒Ⅱ",
+        "5d_pct": 7.91,
+        "trend": "steady"
+      },
+      {
+        "name": "酒店餐饮",
+        "5d_pct": 7.58,
+        "trend": "steady"
+      },
+      {
+        "name": "非白酒",
+        "5d_pct": 6.7,
+        "trend": "steady"
+      },
+      {
+        "name": "白色家电",
+        "5d_pct": 6.37,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "影视院线",
+        "5d_pct": -6.86,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "元件",
+        "5d_pct": -6.2,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "电子化学品Ⅱ",
+        "5d_pct": -5.42,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "焦炭Ⅱ",
+        "5d_pct": -3.95,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "出版",
+        "5d_pct": -3.19,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "0/2 持仓在热区（亿联网络通信设备74/128、宏发股份电网设备59/128均mid）",
+    "regime": "恐慌普杀，资金向防御消费（黑色家电/白酒/白色家电/渔业）抱团避险，科技（元件/电子化学品/影视院线）领跌"
+  },
+  "position_decisions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "reason": "通信设备rank74/128(mid, ret5 -0.42, cold_days 0)已从cold回升，未触发任何卖出规则；现价43.28 vs 入场42.18浮盈+2.61%（持有5日），止损40.07未触及(距7.4%)；社保基金投资办法通过+国产算力生态催化仍在(每日经济新闻12-08)",
+      "sector_rank": "74/128 (mid)",
+      "new_stop": null,
+      "pnl_pct": 2.61,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备rank59/128(mid, ret5 +0.04, cold_days 0)未cold无需机械卖出；现价33.73 vs 入场34.16浮亏-1.26%（持有6日），止损32.45未触及但距3.79%触发stop_proximity WATCH需盯；外资持股27.25%仍超24%线(证券时报12-09)，价格与基本面背离(h152)但纪律要求让止损工作",
+      "sector_rank": "59/128 (mid)",
+      "new_stop": null,
+      "pnl_pct": -1.26,
+      "days_held": 6,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank1/128(hot)但dist_ma5_pct +6.3%>6%触发Rule 2b追高违规；RPS120=93.15处92-95扩展区；且今日entry_regime hard block新仓禁开",
+      "rps120": 93.15
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "reason": "白色家电rank7/128(hot)但RPS120=95.62>95%超买封顶，跳过等回调至90%区；且hard block新仓禁开",
+      "rps120": 95.62
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "reason": "城商行Ⅱrank55/128(mid)非top30%，板块不合Rule 1；且hard block新仓禁开",
+      "rps120": 94.71
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "reason": "电力rank86/128(mid)非top30%，板块不合Rule 1；且hard block新仓禁开",
+      "rps120": 94.98
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "恐慌普杀日(breadth 0.14:1, 686涨/4843跌, 三大指数全绿)hard block正确拦截全部新仓；资金抱团黑色家电/白酒/白色家电/渔业等防御消费，科技(元件/电子化学品/影视院线)领跌。两只持仓均在mid(通信设备74/128、电网设备59/128)非hot非cold，若未来2-3日滑入bottom30%则触发冷3日卖出，需逐日盯cold_days。",
+      "type": "signal",
+      "tags": [
+        "sector",
+        "entry-filter",
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "恐慌市资金系统性撤离高波动成长、涌入低波防御消费，持仓所处的mid板块缺乏资金保护，处于'既无攻击性也无避险性'的中间地带，是轮动中最易滑向cold的脆弱区间。"
+    }
+  ],
+  "market_summary": "恐慌普杀：breadth 0.14:1(686涨/4843跌)，上证-0.57%/深成-1.39%/创业板-1.81%全绿，涨停32/跌停8，entry_regime判定panic硬封锁新仓。驱动为通胀数据回落(CPI 0.6%/PPI 5.3%)、中东扰动+美联储加息路径分歧、前期科技获利盘集中兑现(tradingeconomics/新浪财经/界面新闻12-09)。资金向防御消费抱团(黑色家电+10.49%/白酒+7.91%/白色家电+6.37%领涨)，科技元件/电子化学品/影视院线领跌。IV整体偏悲观(avg iv_rank 0.62)，500/科创50/创业板IV极高(0.75-0.93)。持仓0/2在热区，两只均在mid待观察，持币为主。",
+  "market_sentiment": "bearish",
+  "market_call": "防守"
+}

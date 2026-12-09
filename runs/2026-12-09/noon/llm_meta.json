@@ -1,0 +1,52 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 210158,
+  "output_tokens": 9372,
+  "rounds": 2,
+  "duration_sec": 116.6,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 2026年12月9日 大跌 原因 市场",
+        "max_results": 6
+      },
+      "result_length": 3771,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 白酒 家电 黑色家电 防御板块 轮动 2026年12月",
+        "max_results": 6
+      },
+      "result_length": 3770,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "亿联网络"
+      },
+      "result_length": 2129
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "宏发股份"
+      },
+      "result_length": 2029
+    }
+  ],
+  "fallback_used": false
+}

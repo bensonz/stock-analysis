@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-09",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 43.28,
+      "pnl_pct": 2.61,
+      "note": "通信设备rank74/128(mid, ret5 -0.42, cold_days 0)已从cold回升，未触发任何卖出规则；现价43.28 vs 入场42.18浮盈+2.61%（持有5日），止损40.07未触及(距7.4%)；社保基金投资办法通过+国产算力生态催化仍在(每日经济新闻12-08)"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 33.73,
+      "pnl_pct": -1.26,
+      "note": "电网设备rank59/128(mid, ret5 +0.04, cold_days 0)未cold无需机械卖出；现价33.73 vs 入场34.16浮亏-1.26%（持有6日），止损32.45未触及但距3.79%触发stop_proximity WATCH需盯；外资持股27.25%仍超24%线(证券时报12-09)，价格与基本面背离(h152)但纪律要求让止损工作"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 2,
+    "totalEquity": 960538.36,
+    "dayPnl": 450.0,
+    "dayReturnPct": 0.05,
+    "totalReturnPct": -3.95,
+    "unrealizedPnl": 412.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 89.88
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.1416,
+    "up": 686,
+    "down": 4843,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 32,
+    "limit_downs": 8,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.14:1, 0/3 major indices green, 32 limit-ups / 8 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌普杀：breadth 0.14:1(686涨/4843跌)，上证-0.57%/深成-1.39%/创业板-1.81%全绿，涨停32/跌停8，entry_regime判定panic硬封锁新仓。驱动为通胀数据回落(CPI 0.6%/PPI 5.3%)、中东扰动+美联储加息路径分歧、前期科技获利盘集中兑现(tradingeconomics/新浪财经/界面新闻12-09)。资金向防御消费抱团(黑色家电+10.49%/白酒+7.91%/白色家电+6.37%领涨)，科技元件/电子化学品/影视院线领跌。IV整体偏悲观(avg iv_rank 0.62)，500/科创50/创业板IV极高(0.75-0.93)。持仓0/2在热区，两只均在mid待观察，持币为主。"
+  }
+}

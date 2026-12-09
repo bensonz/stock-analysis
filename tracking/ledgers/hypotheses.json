@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "hypotheses": [
     {
       "id": "h001",
@@ -4872,7 +4872,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-07",
+      "lastTested": "2026-12-09",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5151,6 +5151,10 @@
           {
             "date": "2026-12-07",
             "detail": "两个持仓板块(通信设备、电网设备)在一周内从hot滑向cold/mid——必须每日重读sector_rank，不要被开仓时的'hot'标签锚定，板块排名是快变量"
+          },
+          {
+            "date": "2026-12-09",
+            "detail": "恐慌普杀日(breadth 0.14:1, 686涨/4843跌, 三大指数全绿)hard block正确拦截全部新仓；资金抱团黑色家电/白酒/白色家电/渔业等防御消费，科技(元件/电子化学品/影视院线)领跌。两只持仓均在mid(通信设备74/128、电网设备59/128)非hot非cold，若未来2-3日滑入bottom30%则触发冷3日卖出，需逐日盯cold_days。"
           }
         ],
         "contradicting": [
@@ -5160,9 +5164,9 @@
           }
         ]
       },
-      "sampleSize": 70,
+      "sampleSize": 71,
       "hitRate": 0.986,
-      "confidence": 0.972,
+      "confidence": 0.973,
       "tags": [
         "sector",
         "exit-rule"

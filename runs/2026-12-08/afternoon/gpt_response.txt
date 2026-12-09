@@ -1,0 +1,158 @@
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "黑色家电", "5d_pct": 10.49, "trend": "accelerating"},
+      {"name": "渔业", "5d_pct": 8.39, "trend": "steady"},
+      {"name": "白酒Ⅱ", "5d_pct": 7.91, "trend": "accelerating"},
+      {"name": "酒店餐饮", "5d_pct": 7.58, "trend": "steady"},
+      {"name": "白色家电", "5d_pct": 6.37, "trend": "steady"}
+    ],
+    "cold_sectors": [
+      {"name": "影视院线", "5d_pct": -6.86, "trend": "deteriorating"},
+      {"name": "元件", "5d_pct": -6.20, "trend": "deteriorating"},
+      {"name": "电子化学品Ⅱ", "5d_pct": -5.42, "trend": "deteriorating"},
+      {"name": "焦炭Ⅱ", "5d_pct": -3.95, "trend": "deteriorating"},
+      {"name": "能源金属", "5d_pct": -3.78, "trend": "deteriorating"}
+    ],
+    "position_alignment": "0/2 positions in hot sectors（亿联网络-通信设备 rank74 mid；宏发股份-电网设备 rank59 mid）",
+    "regime": "消费/家电防御性轮动领涨，科技（元件/电子化学品/游戏）与周期（焦炭/能源金属）持续流出"
+  },
+  "position_decisions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "reason": "通信设备rank74/128(mid, ret5 -0.42%, cold_days=0)未触发冷3日卖出线；现价42.75 vs 入场42.18浮盈+1.35%，止损40.07未触及(距6.3%)；持有4日无-3%/-5%/时间止损触发。今日-1.86%逆势走弱但无卖出信号，margin deleveraging(chg5 -9.02%)需盯紧",
+      "sector_rank": "mid (rank 74/128, ret5 -0.42%)",
+      "new_stop": null,
+      "pnl_pct": 1.35,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备rank59/128(mid, ret5 +0.04%, cold_days=0)未cold无需机械卖出；现价33.78 vs 入场34.16浮亏-1.11%，止损32.45未触及但仅距3.94%→stop_proximity WATCH；持有5日无硬触发，价格与基本面持续背离(h152)但纪律要求让止损工作",
+      "sector_rank": "mid (rank 59/128, ret5 +0.04%)",
+      "new_stop": null,
+      "pnl_pct": -1.11,
+      "days_held": 5,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "entry_price": 40.56,
+      "allocation_pct": 3.5,
+      "stop": 38.53,
+      "target": null,
+      "thesis": "白色家电rank7/128(top5.5%)热点主线；空调龙头，RPS120=93.04处92-95扩展区获板块top10%豁免；股价40.56贴MA20未追高(dist_ma5+0.4%/ma10+0.4%/ma20+0.7%)；家电出口10月+20.9%量价齐升+累计回购6440万股(24.16亿)+公募消费重仓比例止跌；FOMC临近(12/10凌晨决议)按Rule 2c减半至0.5×",
+      "sector": "白色家电",
+      "sector_rank": "hot (rank 7/128, ret5 +6.37%)",
+      "catalyst": "家电出口10月+20.9%量价齐升(每日经济新闻12-07)；累计回购6440万股/24.16亿元(证券日报12-01)",
+      "catalyst_freshness": "ongoing",
+      "rps120": 93.04,
+      "conviction": "moderate"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "entry_price": 15.0,
+      "allocation_pct": 2.5,
+      "stop": 14.25,
+      "target": null,
+      "thesis": "调味发酵品Ⅱrank21/128(top16%)热点；复合调味料龙头，RPS120=89.54甜点区；dist_ma5+4.3%/ma10+4.5%/ma20+4.9%未超买；前三季净利5.86亿+49.41%业绩催化+发改委扩大内需方案；IV normal(300ETF 46%)；FOMC临近按Rule 2c减半至0.5×",
+      "sector": "调味发酵品Ⅱ",
+      "sector_rank": "hot (rank 21/128, ret5 +2.60%)",
+      "catalyst": "前三季净利5.86亿元+49.41%(上证报10-29)；发改委扩大内需方案(东财事件)",
+      "catalyst_freshness": "ongoing",
+      "rps120": 89.54,
+      "conviction": "small"
+    }
+  ],
+  "skip_list": [
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank1(top1, ret5+10.49%)但dist_ma5+6.1%>6%，Rule 2b追高拦截，不买",
+      "rps120": 93.15
+    },
+    {
+      "code": "603198",
+      "name": "迎驾贡酒",
+      "reason": "白酒Ⅱrank3(hot, ret5+7.91%)但RPS120=97.8>95%封顶，过热",
+      "rps120": 97.8
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "reason": "饮料乳品rank8(hot)但RPS120=97.82>95%封顶",
+      "rps120": 97.82
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "reason": "白色家电rank7(hot)但RPS120=95.62>95%封顶（同板块格力93.04可通过，故选格力）",
+      "rps120": 95.62
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "reason": "调味发酵品hot、RPS甜点91.92、0风险、Q3净利+60.72%催化，但11-27刚止损离场(重入)，同日已有非重入候选格力/天味，举证不足放弃",
+      "rps120": 91.92
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "reason": "航运港口rank37(hot)、0风险，但11-25时间止损离场(横盘20日)，现突破新高属重入FOMO，放弃",
+      "rps120": 94.52
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank13(top10.2%)、0风险，但IV tight(0.81)+margin deleveraging+score_trend 6.9偏弱，等确认",
+      "rps120": 94.19
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "强广度(16.78:1)叠加FOMC临近时(北京时间12/10凌晨决议，华泰证券/新浪12-06)，正确动作不是冻结也不是满仓，而是按Rule 2c减半开新仓——格力/天味均以0.5×执行",
+      "type": "rule",
+      "tags": ["timing", "position-sizing"],
+      "evidence_type": "supporting",
+      "mechanism": "事件风险窗口内，力度让位于时机；同日r4_7+r7_10+r10=2177>500属亢奋区，减半是双重保险"
+    },
+    {
+      "text": "本轮领涨是消费/家电防御轮动(黑色家电+10.49%、白酒+7.91%、白色家电+6.37%居5日榜前)，而通信设备(rank74)、元件(rank127)、游戏(rank122)等科技板块转冷——两只持仓均不在热点，验证轮动规律",
+      "type": "observation",
+      "tags": ["sector"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "资金从高位科技板块流向低位消费防御，持仓板块需警惕滑入bottom 30%触发冷3日卖出"
+    },
+    {
+      "text": "白色家电/白酒/乳品多个领涨龙头RPS120已>95%(美的95.62、迎驾97.8、伊利97.82)，RPS>95封顶拦截了约一半热门候选——但格力(93.04)仍在扩展区且获板块top10%豁免，封顶不等于热点板块内无票可买",
+      "type": "observation",
+      "tags": ["entry-filter"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "RPS封顶只挡过热个股，不挡整个热点板块；板块内相对低RPS的龙头反而是可执行标的"
+    },
+    {
+      "text": "中炬高新(Q3净利+60.72%)与青岛港(创新高)今日都重新通过全部买入门槛，但均为近2周内刚离场标的(11-27止损/11-25时间止损)，按重入纪律举证不足放弃；重入不是禁令，但同日有非重入候选时优先后者",
+      "type": "rule",
+      "tags": ["entry-filter"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h165",
+      "mechanism": "重入样本n=7均值-1.86%、胜率29%，默认不重入；除非出现明确的价位/形态/催化差异"
+    }
+  ],
+  "market_summary": "Breadth 16.78:1 极强(5235涨/312跌/111涨停/10跌停)，三大指数全红(上证+1.08%/深成+1.59%/创业板+1.51%/科创50+2.85%)；但r4_7+r7_10+r10=2177>500属亢奋区，追高需谨慎。领涨为消费/家电防御轮动：黑色家电(+10.49%)、渔业(+8.39%)、白酒(+7.91%)、白色家电(+6.37%)居5日前列；科技(元件-6.20%、电子化学品-5.42%、游戏-2.97%)与周期(焦炭、能源金属)转冷。IV仍偏高(50ETF 14.25%/300ETF 46%/500ETF 77%/创业板ETF 86.66%)，整体signal偏悲观，与强广度背离=超跌反弹特征。持仓2只均处mid板块(通信设备rank74、电网设备rank59)，0/2在热点。FOMC决议北京时间12/10凌晨公布(华泰证券/新浪12-06)，按Rule 2c新仓减半。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}
+```

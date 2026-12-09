@@ -43,24 +43,6 @@
         · 2026-08-26 afternoon 快照写入 0 行
         · 2026-09-25 afternoon 快照写入 0 行
 
-  ▸ phase_failed  [env]
-      14 次 / 14 天   2026-05-28 … 2026-10-13
-      执行:   python3 scripts/run_daily.py --slot afternoon --run
-        · 2026-09-03 afternoon 阶段 llm_analysis 失败
-        · 2026-09-07 afternoon 阶段 llm_analysis 失败
-        · 2026-09-08 noon      阶段 collect 失败
-        · 2026-10-13 afternoon 阶段 llm_analysis 失败
-        · … 另有 10 次更早的
-
-  ▸ gate_hard_fail  [env]
-      37 次 / 14 天   2026-05-28 … 2026-10-13
-      执行:   python3 scripts/pricedb.py repair
-        · 2026-09-08 noon      phase1_to_phase2 硬闸门拦截
-        · 2026-09-08 noon      phase1_to_phase2 硬闸门拦截
-        · 2026-09-08 noon      phase1_to_phase2 硬闸门拦截
-        · 2026-10-13 afternoon phase2_to_phase3 硬闸门拦截
-        · … 另有 33 次更早的
-
   ▸ event_inbox_triage  [env]
       1 次 / 1 天   2026-10-15
       改这里: scripts/event_triage.py call_model / agents/EVENT_TRIAGE.md
@@ -76,11 +58,30 @@
         · 2026-11-03 afternoon 抽查 20 只、实际核对 0 只
         · … 另有 36 次更早的
 
+  ▸ phase_failed  [env]
+      15 次 / 15 天   2026-05-28 … 2026-12-08
+      执行:   python3 scripts/run_daily.py --slot afternoon --run
+        · 2026-09-07 afternoon 阶段 llm_analysis 失败
+        · 2026-09-08 noon      阶段 collect 失败
+        · 2026-10-13 afternoon 阶段 llm_analysis 失败
+        · 2026-12-08 afternoon 阶段 llm_analysis 失败
+        · … 另有 11 次更早的
+
+  ▸ gate_hard_fail  [env]
+      39 次 / 15 天   2026-05-28 … 2026-12-08
+      执行:   python3 scripts/pricedb.py repair
+        · 2026-09-08 noon      phase1_to_phase2 硬闸门拦截
+        · 2026-10-13 afternoon phase2_to_phase3 硬闸门拦截
+        · 2026-12-08 afternoon phase2_to_phase3 硬闸门拦截
+        · 2026-12-08 afternoon phase2_to_phase3 硬闸门拦截
+        · … 另有 35 次更早的
+
   ▸ stock_list_fresh  [env]
-      1 次 / 1 天   2026-11-10
+      2 次 / 2 天   2026-11-10 … 2026-12-08
       改这里: scripts/pricedb refresh_stock_list
       执行:   python3 scripts/pricedb.py stocks && python3 scripts/pricedb.py update
         · 2026-11-10 noon      股票列表未在当日刷新（最后 2026-11-09）
+        · 2026-12-08 noon      股票列表未在当日刷新（最后 2026-12-07）
 
 
 ## 已知并接受 (1)

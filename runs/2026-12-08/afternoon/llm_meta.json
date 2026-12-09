@@ -1,0 +1,50 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 223873,
+  "output_tokens": 25735,
+  "rounds": 2,
+  "duration_sec": 349.4,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "格力电器"
+      },
+      "result_length": 2073
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "天味食品"
+      },
+      "result_length": 2114
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "美联储 2026年12月 FOMC 议息会议 决策"
+      },
+      "result_length": 3308,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 家电 消费 板块轮动 白色家电 2026年12月"
+      },
+      "result_length": 3167,
+      "fallback": "exa"
+    }
+  ],
+  "fallback_used": false
+}

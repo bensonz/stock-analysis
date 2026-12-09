@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "slot": "noon",
+  "verdict": "action_needed",
+  "checks_run": 17,
+  "checks_total": 18,
+  "skipped": [
+    {
+      "check": "check_snapshot_wrote_rows",
+      "reason": "no snapshot note in preflight (run predates the writer)"
+    }
+  ],
+  "findings": [
+    {
+      "id": "stock-list-stale",
+      "check": "stock_list_fresh",
+      "kind": "env",
+      "title": "股票列表未在当日刷新（最后 2026-12-07）",
+      "detail": "新上市股票不会进入价格库，也不会进入 RPS 与候选池。",
+      "suspect": "scripts/pricedb refresh_stock_list",
+      "fix_cmd": "python3 scripts/pricedb.py stocks && python3 scripts/pricedb.py update",
+      "occurrences": 1,
+      "first_seen": "",
+      "accepted": ""
+    }
+  ]
+}
