@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-09",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 42.75,
+      "pnl_pct": 1.35,
+      "note": "通信设备已转冷(rank111/128, cold_days=1)但未达cold≥3日机械卖出线；现价42.75 vs 入场42.18浮盈+1.35%，止损40.07未触及；持有5日无-3%/-5%/时间止损触发。板块日内由mid滑至cold是警讯，若再冷2日cold_days升至3则机械卖出"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.01,
+      "pnl_pct": -0.44,
+      "note": "电网设备rank51/128(mid, cold_days=0)未触发冷3日卖出；现价34.01 vs 入场34.16浮亏-0.44%，止损32.45未触及但距4.59%触发stop_proximity WATCH需盯；持有6日无硬触发，让止损工作"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 2,
+    "totalEquity": 960456.36,
+    "dayPnl": 368.0,
+    "dayReturnPct": 0.04,
+    "totalReturnPct": -3.95,
+    "unrealizedPnl": 330.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 89.88
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.2294,
+    "up": 1024,
+    "down": 4463,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 55,
+    "limit_downs": 12,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.23:1, 0/3 major indices green, 55 limit-ups / 12 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "2026-12-09 恐慌市：涨跌家数1024/4463(0.23:1)，上证-0.12%/深成-0.94%/创业板-1.35%，0/3主要指数翻红，55涨停/12跌停；entry_regime=panic机械硬阻断新开仓。5日动量领涨：酒店餐饮+6.92%、贵金属+6.44%、白色家电+6.17%；领跌：元件-11.97%、影视院线-8.10%、电子化学品Ⅱ-7.57%。AI硬件链因OpenAI营收不及预期+英伟达10-Q推迟被'回报验证'重定价(格隆汇/银河证券12-07)。IV整体偏悲观(avg rank 0.62)，创业板ETF IV rank 0.92/中证500 0.84恐慌未消；本周FOMC议息窗口临近(华龙证券/南华期货12-08)。持仓0/2在hot板块，2/2持有不触发卖出线，保留现金。"
+  }
+}

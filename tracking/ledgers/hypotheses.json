@@ -5155,6 +5155,10 @@
           {
             "date": "2026-12-09",
             "detail": "恐慌普杀日(breadth 0.14:1, 686涨/4843跌, 三大指数全绿)hard block正确拦截全部新仓；资金抱团黑色家电/白酒/白色家电/渔业等防御消费，科技(元件/电子化学品/影视院线)领跌。两只持仓均在mid(通信设备74/128、电网设备59/128)非hot非cold，若未来2-3日滑入bottom30%则触发冷3日卖出，需逐日盯cold_days。"
+          },
+          {
+            "date": "2026-12-09",
+            "detail": "通信设备持仓(300628)板块日内由mid(rank74)滑至cold(rank111, cold_days=1)：AI硬件链(OpenAI营收不及预期+英伟达10-Q推迟/内控缺陷)触发'回报验证'重定价，光模块/PCB/元件集体杀跌。持仓浮盈+1.35%但板块已转冷，若再冷2日cold_days≥3即机械卖出，不因个股韧性豁免。"
           }
         ],
         "contradicting": [
@@ -5164,7 +5168,7 @@
           }
         ]
       },
-      "sampleSize": 71,
+      "sampleSize": 72,
       "hitRate": 0.986,
       "confidence": 0.973,
       "tags": [
@@ -10379,6 +10383,34 @@
       "tags": [
         "sector",
         "timing"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h236",
+      "text": "再次验证'hot band不=趋势向上'：农商行Ⅱ(rank30/hot)与服装家纺(rank34/hot)今日5日ret5均为负(-0.25%/-0.5%)，按2026-12-02新增规则此类'hot band但ret5≤0'一律不买。",
+      "type": "rule",
+      "status": "observation",
+      "created": "2026-12-09",
+      "lastTested": "2026-12-09",
+      "mechanism": "下跌市里top30%只代表'跌得少'，不是'在涨'；以ret5>0作为入场硬门槛，避免把抗跌误当趋势",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-09",
+            "detail": "再次验证'hot band不=趋势向上'：农商行Ⅱ(rank30/hot)与服装家纺(rank34/hot)今日5日ret5均为负(-0.25%/-0.5%)，按2026-12-02新增规则此类'hot band但ret5≤0'一律不买。"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "sector",
+        "entry-filter"
       ],
       "parentRule": null,
       "retiredDate": null,

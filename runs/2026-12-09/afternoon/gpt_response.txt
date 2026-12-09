@@ -1,0 +1,174 @@
+# Research Memo — 2026-12-09（A股动量框架 V2）
+
+## 1. Market Regime（市场状态）
+
+**结论：恐慌市（Panic），机械层硬阻断新开仓。** `entry_regime` 已给出权威判定：`regime=panic`，`breadth_ratio=0.2294`，`allow_new_positions=false`，`hard_block=true`，`sizing_multiplier=0.0`。我**不再自行推导**仓位倍数，直接执行空仓/持有。
+
+- 涨跌家数 **1024 : 4463（0.23:1）**，远低于 0.35:1 的恐慌硬阻断线；
+- 三大指数 **0/3 翻红**（上证 −0.12%、深成 −0.94%、创业板 −1.35%；仅科创50 +1.09% 独红）；
+- 涨停 55 / 跌停 12（`limit_ups`=55，`limit_downs`=12）；
+- IV 情绪整体偏悲观：`avg_iv_rank=0.6162`，其中创业板ETF IV rank **0.919**、中证500/500深 **0.84/0.83** 极高——恐慌未消退。
+
+**背景驱动**（来源：格隆汇/银河证券 12-07、财联社 12-09、每经 12-09）：OpenAI 四季度营收不及内部目标、英伟达推迟 10-Q 并披露内控重大缺陷，全球 AI 定价锚从「资本开支叙事」切回「回报验证」，光模块/PCB/元件/通信设备集体杀跌；昨日(12-08)的缩量普涨（162涨停）今日被完全反噬。叠加本周 FOMC 议息窗口（华龙证券/南华期货 12-08 提及），事件风险与恐慌共振。**正确动作：保留现金，持仓让止损/冷板块纪律工作。**
+
+## 2. Sector Analysis（板块分析）
+
+5日动量（申万二级等权，`sector_rank` 口径，n=128）：
+
+| Hot（领涨） | 5d% | Cold（领跌） | 5d% |
+|---|---|---|---|
+| 酒店餐饮 | +6.92 | 元件 | −11.97 |
+| 贵金属 | +6.44 | 影视院线 | −8.10 |
+| 白色家电 | +6.17 | 电子化学品Ⅱ | −7.57 |
+| 非白酒 | +4.33 | 数字媒体 | −6.22 |
+| 白酒Ⅱ | +3.72 | 能源金属 | −5.51 |
+
+**轮动信号**：资金从 AI 硬件/科技（通信设备、元件、电子化学品）→ 防御/避险（贵金属、白色家电、白酒、酒店餐饮）。这是**杀跌型轮动**，不是普涨轮动——领涨板块多为低 beta 抗跌，领跌板块是主线崩塌。
+
+**持仓板块对齐**：**0/2 在 hot 板块**。亿联网络（通信设备）已转 cold，宏发股份（电网设备）滑至 mid。
+
+⚠️ 特别提醒：`market.sectors.top5/bottom5`（今日1日涨跌）是**另一个数据源**，本决策未采用；全部以 `sector_rank`（5日等权）为准。
+
+## 3. Position Review（持仓复盘）
+
+**① 300628 亿联网络（HOLD）** — 通信设备，rank **111/128 (cold)**，ret5 −4.38%，cold_days=1
+- 现价 42.75 vs 入场 42.18，PnL **+1.35%**，持有 **5** 个交易日（<15 时间止损）。
+- 止损 40.07 未触及（距 6.3%）。
+- 关键变化：**午盘时板块还是 mid(rank74, cold_days=0)，收盘已滑至 cold(rank111, cold_days=1)**——通信设备日内被系统性卖出。未到 cold≥3 日的机械卖出线，**HOLD**，但明确预警：若再冷 2 个交易日（cold_days 升至 3）即无条件卖出，不因个股浮盈豁免。
+- 新闻面：板块逆势吸金（通信ETF国泰近20日净流入 3690万，每经 12-09），但这是左侧资金，不是趋势修复信号。
+
+**② 600885 宏发股份（HOLD）** — 电网设备，rank **51/128 (mid)**，ret5 −1.35%，cold_days=0
+- 现价 34.01 vs 入场 34.16，PnL **−0.44%**，持有 **6** 个交易日。
+- 止损 32.45 未触及，但 **距 4.59% → `stop_proximity` 已亮 🟠 WATCH**（rule_violations 确认），需盯盘。
+- 板块未 cold，无机械卖出线。价格与基本面持续背离（外资持股 27.253% 超 24% 线，证券时报 12-09；继电器龙头 + 新能源车/储能/AIDC 需求），但「价格是真理」，纪律要求**让止损工作**，不主动干预。
+
+## 4. New Entry Candidates（新开仓候选）
+
+**无。** 市场处于 panic 硬阻断（`hard_block=true`），`new_positions: []`。即使个别候选（如海信视像、宁波银行）板块/RPS/MA 距离全部合规，机械层也不允许开新仓——这正是 V2 对 V1「FOMO 入场」的修正（对应 active learning h077）。候选只做登记，等 breadth 修复再评估。
+
+## 5. Skip List（跳过清单）
+
+| 代码 | 名称 | 跳过理由（仅引用输入数据） |
+|---|---|---|
+| 600060 | 海信视像 | 黑色家电 rank7(hot, ret5 +3.38%)、RPS120 92.82、dist_ma10 7.4% 均合规，但**市场 panic 硬阻断**，无法开新仓 |
+| 000333 | 美的集团 | RPS120 **95.35 > 95%** 触发 Rule 2 封顶（白色家电 rank3 hot 但 RPS 过热），且市场 panic |
+| 601825 | 沪农商行 | 农商行Ⅱ rank30 属 hot band 但 **ret5 −0.25% ≤ 0**——hot band 不=趋势向上（12-02 教训），RPS120 94.84 扩展区，不买 |
+| 002142 | 宁波银行 | 城商行Ⅱ rank20(hot, ret5 +0.64%)、RPS120 94.1 扩展区，但市场 panic 硬阻断 |
+| 600900 | 长江电力 | 电力 rank61(mid，**非 top30%**)、ret5 −1.83% 板块不向上，Rule 1 直接跳过 |
+
+（注：上述 RPS/MA/板块数据均来自输入 `strategy_pool`/`enriched_candidates`/`sector_rank`，未引用任何非输入价格。）
+
+## 6. Learnings（新增教训）
+
+1. **通信设备持仓板块日内由 mid(rank74) 滑至 cold(rank111, cold_days=1)**：AI 硬件链「回报验证」重定价杀跌，个股浮盈扛不住板块 beta。机制：板块等权5日涨幅日内重算导致 rank 跳变，当叙事锚从「资本开支」切回「回报验证」，硬件链整体被系统性卖出。→ 强化 h076：板块转冷加速时，「冷3日→卖」可能很快触发，不因个股韧性豁免。
+2. **再次验证「hot band ≠ 趋势向上」**：农商行Ⅱ(rank30/hot) 与服装家纺(rank34/hot) 今日 ret5 均为负（−0.25%/−0.5%），按 12-02 新增规则一律不买。机制：下跌市里 top30% 只代表「跌得少」，不是「在涨」；以 ret5>0 作为入场硬门槛，避免把抗跌误当趋势。
+
+## 7. Uncertainty Flags（不确定性）
+
+- **FOMC 时点存疑**：华龙证券表述为「12月8日至9日召开议息会议」，南华期货表述为「本周四 FOMC」——两来源日期不一致。我按「本周 FOMC 窗口临近」笼统处理，不作为决策依据（反正 panic 已硬阻断）。
+- **300628 板块 cold_days 日内不一致**：午盘快照 cold_days=0，收盘数据 cold_days=1。我以收盘 `sector_rank`（cold_days=1）为准，但提示该值可能在下一交易日继续跳变，需每日复核。
+- **宏发股份 stop_proximity 处于 🟠 WATCH（4.59%）**：未到 CRITICAL 阈值，暂不主动止损，但若明日继续下探至 3% 以内，将按 h024 提前离场。
+
+---
+
+## Fallback JSON Decision
+
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "酒店餐饮", "5d_pct": 6.92, "trend": "steady"},
+      {"name": "贵金属", "5d_pct": 6.44, "trend": "steady"},
+      {"name": "白色家电", "5d_pct": 6.17, "trend": "accelerating"},
+      {"name": "非白酒", "5d_pct": 4.33, "trend": "steady"},
+      {"name": "白酒Ⅱ", "5d_pct": 3.72, "trend": "steady"}
+    ],
+    "cold_sectors": [
+      {"name": "元件", "5d_pct": -11.97, "trend": "deteriorating"},
+      {"name": "影视院线", "5d_pct": -8.10, "trend": "deteriorating"},
+      {"name": "电子化学品Ⅱ", "5d_pct": -7.57, "trend": "deteriorating"},
+      {"name": "数字媒体", "5d_pct": -6.22, "trend": "deteriorating"},
+      {"name": "能源金属", "5d_pct": -5.51, "trend": "deteriorating"}
+    ],
+    "position_alignment": "0/2 positions in hot sectors",
+    "regime": "AI硬件链回报验证重定价杀跌，资金切向贵金属/白电/白酒等防御，通信设备转冷"
+  },
+  "position_decisions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "reason": "通信设备已转冷(rank111/128, cold_days=1)但未达cold≥3日机械卖出线；现价42.75 vs 入场42.18浮盈+1.35%，止损40.07未触及；持有5日无-3%/-5%/时间止损触发。板块日内由mid滑至cold是警讯，若再冷2日cold_days升至3则机械卖出",
+      "sector_rank": "111/128 (cold)",
+      "new_stop": null,
+      "pnl_pct": 1.35,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备rank51/128(mid, cold_days=0)未触发冷3日卖出；现价34.01 vs 入场34.16浮亏-0.44%，止损32.45未触及但距4.59%触发stop_proximity WATCH需盯；持有6日无硬触发，让止损工作",
+      "sector_rank": "51/128 (mid)",
+      "new_stop": null,
+      "pnl_pct": -0.44,
+      "days_held": 6,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank7(hot, ret5+3.38%)、RPS120 92.82、dist_ma10 7.4%均合规，但市场panic硬阻断(hard_block)，无法开新仓",
+      "rps120": 92.82
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "reason": "RPS120 95.35>95%触发Rule 2封顶(白色家电rank3 hot但RPS过热)，且市场panic",
+      "rps120": 95.35
+    },
+    {
+      "code": "601825",
+      "name": "沪农商行",
+      "reason": "农商行Ⅱrank30属hot band但ret5 -0.25%≤0，hot band不=趋势向上(12-02教训)；RPS120 94.84扩展区，不买",
+      "rps120": 94.84
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "reason": "城商行Ⅱrank20(hot, ret5+0.64%)、RPS120 94.1扩展区，但市场panic硬阻断",
+      "rps120": 94.1
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "reason": "电力rank61(mid，非top30%)、ret5 -1.83%板块不向上，Rule 1直接跳过",
+      "rps120": 94.47
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "通信设备持仓(300628)板块日内由mid(rank74)滑至cold(rank111, cold_days=1)：AI硬件链(OpenAI营收不及预期+英伟达10-Q推迟/内控缺陷)触发'回报验证'重定价，光模块/PCB/元件集体杀跌。持仓浮盈+1.35%但板块已转冷，若再冷2日cold_days≥3即机械卖出，不因个股韧性豁免。",
+      "type": "signal",
+      "tags": ["sector", "exit-rule"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "板块等权5日涨幅日内重算导致rank跳变；AI叙事从'资本开支'切回'回报验证'时，硬件链估值锚下移，个股beta随板块被系统性卖出"
+    },
+    {
+      "text": "再次验证'hot band不=趋势向上'：农商行Ⅱ(rank30/hot)与服装家纺(rank34/hot)今日5日ret5均为负(-0.25%/-0.5%)，按2026-12-02新增规则此类'hot band但ret5≤0'一律不买。",
+      "type": "rule",
+      "tags": ["sector", "entry-filter"],
+      "evidence_type": "supporting",
+      "mechanism": "下跌市里top30%只代表'跌得少'，不是'在涨'；以ret5>0作为入场硬门槛，避免把抗跌误当趋势"
+    }
+  ],
+  "market_summary": "2026-12-09 恐慌市：涨跌家数1024/4463(0.23:1)，上证-0.12%/深成-0.94%/创业板-1.35%，0/3主要指数翻红，55涨停/12跌停；entry_regime=panic机械硬阻断新开仓。5日动量领涨：酒店餐饮+6.92%、贵金属+6.44%、白色家电+6.17%；领跌：元件-11.97%、影视院线-8.10%、电子化学品Ⅱ-7.57%。AI硬件链因OpenAI营收不及预期+英伟达10-Q推迟被'回报验证'重定价(格隆汇/银河证券12-07)。IV整体偏悲观(avg rank 0.62)，创业板ETF IV rank 0.92/中证500 0.84恐慌未消；本周FOMC议息窗口临近(华龙证券/南华期货12-08)。持仓0/2在hot板块，2/2持有不触发卖出线，保留现金。",
+  "market_sentiment": "bearish",
+  "market_call": "防守观望"
+}
+```
