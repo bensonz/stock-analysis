@@ -1,0 +1,88 @@
+{
+  "as_of": "2026-12-10",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 17,
+    "new": 5,
+    "pending": 5,
+    "expired": 0,
+    "ai_retired": 2,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 8,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 4,
+    "fetch_errors": 0,
+    "empty_days": 4,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 5,
+    "kept": 1,
+    "skipped": 4,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261210-bad10577",
+        "name": "美国英伟达财务团队预计将于周三提交季度财报文件（Form 10-Q）",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "单一公司财报文件提交，非系统性事件，对A股整体影响有限"
+      },
+      {
+        "id": "wscn-20261210-2c9c297a",
+        "name": "美国美众院情报委员会12月10日举行涉密听证，黄仁勋出席",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "单一公司高管出席听证会，非系统性政策事件"
+      },
+      {
+        "id": "wscn-20261215-7f38066b",
+        "name": "中国光合组织人工智能创新大会举行，海光DCU-4G同场发布",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "产品发布与行业大会，非系统性政策或宏观事件"
+      },
+      {
+        "id": "wscn-20261218-14dbb420",
+        "name": "美国参议院12月18日休会，MATCH芯片法案表决窗口关闭",
+        "decision": "skip",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "芯片法案表决窗口关闭，影响半导体板块但非全市场系统性事件"
+      },
+      {
+        "id": "wscn-20261229-16043344",
+        "name": "中国商务部对部分腿式机器人相关物项实施出口管制",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "risk",
+        "reason": "中国对腿式机器人相关物项实施出口管制，影响相关板块及中美科技博弈情绪"
+      }
+    ],
+    "provider": "openai",
+    "model": "deepseek-v4-pro",
+    "tokens_in": 1644,
+    "tokens_out": 322
+  },
+  "pending_items": []
+}

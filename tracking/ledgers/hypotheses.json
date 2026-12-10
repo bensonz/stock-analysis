@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "hypotheses": [
     {
       "id": "h001",
@@ -1302,7 +1302,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-12-08",
+      "lastTested": "2026-12-10",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1781,11 +1781,15 @@
           {
             "date": "2026-12-08",
             "detail": "高RPS不等于可买：宁波银行RPS120=94.98/杭州银行94.71(城商行rank11 hot)但板块ret5仅+0.24%几乎走平、今日城商行1日-0.92%被卖出、margin均deleveraging——板块5日动量不足+轮动流出时，个股RPS再高也是stale strength"
+          },
+          {
+            "date": "2026-12-10",
+            "detail": "今日1日涨幅榜(半导体+4.96%/电子化学品+4.68%)与5日动量主线背离：半导体rank99(cold, ret5-3.6)、电子化学品rank126(cold, ret5-7.57)均为冷区超跌反弹。Rule 1只能看sector_rank的5日动量，不能因单日大涨追冷区反弹——今日真正的5日主线是酒店餐饮/白色家电/黑色家电/白酒。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 119,
+      "sampleSize": 120,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -2888,7 +2892,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-06",
-      "lastTested": "2026-12-08",
+      "lastTested": "2026-12-10",
       "mechanism": "In weak regimes, extended names have less room for upside expansion and much higher snapback risk, so buying pullbacks is superior to buying spikes.",
       "evidence": {
         "supporting": [
@@ -3191,11 +3195,15 @@
           {
             "date": "2026-12-08",
             "detail": "海信视像(黑色家电rank3/128, ret5+3.68)因dist_ma5+7.4%>6%被Rule 2b拦截——再次验证h027：hot sector不豁免追高红线"
+          },
+          {
+            "date": "2026-12-10",
+            "detail": "强市场广度(13.2:1)下仍应优先选未远离均线的候选：青岛港(dist_ma5-1.9%)贴MA10下方不追高，而天味食品当日+5.3%离MA5、海信视像dist_ma10+7.1%接近8%追高线。热络警戒(r4_7+r7_10+r10=733>500)下追当日大涨的均值回归风险更高，应降档仓位。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 75,
+      "sampleSize": 76,
       "hitRate": 1.0,
       "confidence": 0.987,
       "tags": [
@@ -7595,7 +7603,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-08-11",
-      "lastTested": "2026-12-07",
+      "lastTested": "2026-12-10",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -7774,13 +7782,17 @@
           {
             "date": "2026-12-07",
             "detail": "RPS>95封顶过滤掉策略池大量96-99.9%候选，今日真正通过RPS门槛的仅海康/海信等少数扩展区个股，验证h151"
+          },
+          {
+            "date": "2026-12-10",
+            "detail": "今日pool中hot板块候选仅天味食品(RPS120=89.36)落在80-92甜点区，其余hot候选多已进92-95扩展区或>95封顶区——RPS>95封顶继续过滤约70%候选(美的95.35/迎驾97.91/伊利97.71均被拦)。扩展区入场只能靠板块top10%或0风险豁免。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 44,
+      "sampleSize": 45,
       "hitRate": 1.0,
-      "confidence": 0.978,
+      "confidence": 0.979,
       "tags": [
         "entry-filter"
       ],

@@ -1,0 +1,39 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 229600,
+  "output_tokens": 27305,
+  "rounds": 2,
+  "duration_sec": 313.3,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "天味食品"
+      },
+      "result_length": 2114
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "青岛港"
+      },
+      "result_length": 1915
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "海信视像"
+      },
+      "result_length": 2045
+    }
+  ],
+  "fallback_used": false
+}

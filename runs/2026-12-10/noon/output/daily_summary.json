@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 42.86,
+      "pnl_pct": 1.6,
+      "note": "通信设备rank111/128(cold, ret5-4.38, cold_days=1)未达cold≥3日机械卖出线；现价42.86 vs 入场42.18浮盈+1.6%（持有6日），止损40.07未触及(距6.5%)；无-3%/-5%/时间止损触发。板块已转冷为警讯，cold_days升至3则无条件卖"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.14,
+      "pnl_pct": -0.1,
+      "note": "电网设备rank51/128(mid, cold_days=0)未触发冷3日卖出；现价34.14 vs 入场34.16基本持平-0.1%（持有7日），止损32.45距4.95%触发stop_proximity WATCH需盯；h152价格与基本面持续背离，纪律要求让止损工作，跌破32.45即出"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "OPEN",
+      "price": 15.38,
+      "note": "调味发酵品Ⅱrank13/128(hot, ret5+1.22%)内需消费主线；RPS120=89.36处80-92甜点区；催化：Q3前三季度净利+49.41%、Q3单季收入+22.5%超预期(招商证券点评,东方财富10-29)+今日发改委扩大内需触发大涨。风险：商誉占净资产14%、当日已+5.3%离MA5属催化日追涨边缘，降档moderate"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "OPEN",
+      "price": 10.18,
+      "note": "航运港口rank19/128(hot, ret5+0.65%)；RPS120=94.62处92-95扩展区获0风险因子豁免；股价10.18贴MA10下方(dist_ma5-1.9%)未追高；融资5日+20.38%+主动ETF增持(12-03,南方财经网)+拟收购董矿公司70%股权(12-08,海报新闻)资产注入催化"
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "OPEN",
+      "price": 29.52,
+      "note": "黑色家电rank7/128(hot, ret5+3.38%)主线；RPS120=92.82处92-95扩展区获板块top10%豁免；彩电龙头+家电出口连续7个月增长(财通证券)+RGB-MiniLED智能工厂入选国家级名单(11-19)。风险：dist_ma10+7.1%接近8%追高线、12-09创历史新高(证券时报)，故降档至small"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 5,
+    "totalEquity": 960774.36,
+    "dayPnl": 318.0,
+    "dayReturnPct": 0.03,
+    "totalReturnPct": -3.92,
+    "unrealizedPnl": 648.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 78.06
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 13.183,
+    "up": 5115,
+    "down": 388,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 58,
+    "limit_downs": 6,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 13.18:1, 3/3 major indices green, 58 limit-ups / 6 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [
+    {
+      "code": "603317",
+      "name": "天味食品"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港"
+    },
+    {
+      "code": "600060",
+      "name": "海信视像"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "强市场普涨：Breadth 13.2:1(5115涨/388跌)、三大指数全绿(上证+1.05%/深成+2.34%/创业板+3.28%)、58涨停/6跌停，entry_regime=strong可全仓标准开新仓。热络警戒：r4_7+r7_10+r10=733>500，避免追超买价。IV整体偏悲观(均值0.61)，中盘/创业板/科创IV Rank>0.75高企，属'忧虑之墙上的反弹'。Hot sectors(top5): 酒店餐饮+6.92%/贵金属+6.44%/白色家电+6.17%/非白酒+4.33%/白酒+3.72%；Cold(bottom5): 元件-11.97%/影视院线-8.10%/电子化学品-7.57%/数字媒体-6.22%/能源金属-5.51%。Position alignment: 0/2持仓在hot区。注意今日半导体/电子化学品领涨是冷区反弹而非5日主线。新开仓选hot板块中未追高的候选(天味/青岛港/海信视像)，单票moderate/small。"
+  }
+}
