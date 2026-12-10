@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-10",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796886348.559598,
+      "errors": [],
+      "end": 1796886420.479937,
+      "duration_sec": 71.9
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8105,
+      "tokens": {
+        "input_tokens": 103135,
+        "output_tokens": 21219
+      },
+      "rounds": 1,
+      "tool_calls_count": 0,
+      "duration_sec": 434.0,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796886854.513139,
+      "actions": [
+        "OPEN 000001 @ 12.09",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h156 (validated): +1 supporting evidence → hitRate=100%, n=8",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=73",
+        "Hypothesis: WARN coerced evidence_type='observation' → supporting",
+        "Hypothesis: Created h237 (observation): 银行中期分红窗口(12-11大行红利到账)是日期型催化，驱动股份制/城商行hot但ret5仅+0.7~0.9%——属分红轮动非盈利驱动，仓位不宜重...",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=121",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-10",
+        "status": "ok",
+        "checked": 5,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 4,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000001",
+                "name": "平安银行",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 12.09,
+                "stopLoss": 11.49,
+                "distance_pct": 4.96,
+                "suggestion": "🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "300628",
+                "name": "亿联网络",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 41.77,
+                "stopLoss": 40.07,
+                "distance_pct": 4.07,
+                "suggestion": "🟠 WATCH — 4.1% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "600060",
+                "name": "海信视像",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 29.5,
+                "stopLoss": 28.04,
+                "distance_pct": 4.95,
+                "suggestion": "🟠 WATCH — 4.9% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "600885",
+                "name": "宏发股份",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 33.79,
+                "stopLoss": 32.45,
+                "distance_pct": 3.97,
+                "suggestion": "🟠 WATCH — 4.0% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1796886856.774106,
+      "duration_sec": 2.3
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 000001 — 🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 300628 — 🟠 WATCH — 4.1% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 600060 — 🟠 WATCH — 4.9% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 600885 — 🟠 WATCH — 4.0% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 508.2
+  }
+}

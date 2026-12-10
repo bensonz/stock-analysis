@@ -1785,11 +1785,15 @@
           {
             "date": "2026-12-10",
             "detail": "今日1日涨幅榜(半导体+4.96%/电子化学品+4.68%)与5日动量主线背离：半导体rank99(cold, ret5-3.6)、电子化学品rank126(cold, ret5-7.57)均为冷区超跌反弹。Rule 1只能看sector_rank的5日动量，不能因单日大涨追冷区反弹——今日真正的5日主线是酒店餐饮/白色家电/黑色家电/白酒。"
+          },
+          {
+            "date": "2026-12-10",
+            "detail": "亿联网络通信设备cold_days=2未触发机械卖线但已连续2日转冷——纪律是明日cold_days=3才卖，既不提前抢跑也不因拖延而错过卖点"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 120,
+      "sampleSize": 121,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -4880,7 +4884,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-09",
+      "lastTested": "2026-12-10",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5167,6 +5171,10 @@
           {
             "date": "2026-12-09",
             "detail": "通信设备持仓(300628)板块日内由mid(rank74)滑至cold(rank111, cold_days=1)：AI硬件链(OpenAI营收不及预期+英伟达10-Q推迟/内控缺陷)触发'回报验证'重定价，光模块/PCB/元件集体杀跌。持仓浮盈+1.35%但板块已转冷，若再冷2日cold_days≥3即机械卖出，不因个股韧性豁免。"
+          },
+          {
+            "date": "2026-12-10",
+            "detail": "防御/消费轮动延续：酒店餐饮ret5+11.77% vs 元件-9.66%(cold_days=4)，电子化学品/光伏/影视连续4-6日cold——持仓若属cold板块需紧盯cold_days≥3机械卖线"
           }
         ],
         "contradicting": [
@@ -5176,7 +5184,7 @@
           }
         ]
       },
-      "sampleSize": 72,
+      "sampleSize": 73,
       "hitRate": 0.986,
       "confidence": 0.973,
       "tags": [
@@ -7951,7 +7959,7 @@
       "type": "signal",
       "status": "validated",
       "created": "2026-08-13",
-      "lastTested": "2026-12-03",
+      "lastTested": "2026-12-10",
       "mechanism": "指数由大盘权重贡献，breadth为负说明资金高度集中少数板块，此时分散性新开仓胜率低，且易被权重股补跌带崩。",
       "evidence": {
         "supporting": [
@@ -7982,13 +7990,17 @@
           {
             "date": "2026-12-03",
             "detail": "指数全绿(上证-0.10%/深成-0.25%/创业板-0.80%)但涨跌比1.89:1、92涨停/16跌停——典型的'防御权重(银行)被抛、中小科技普涨'分化日。三大指数绿盘不等于风险off，判断风险偏好应看广度与涨停数，不看指数红绿。"
+          },
+          {
+            "date": "2026-12-10",
+            "detail": "强广度(5.94:1)+三指全红但r0_2占2962家(约53%)的窄幅普涨=可开仓但只挑最干净setup，不追平庸票、不强行满仓"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 7,
+      "sampleSize": 8,
       "hitRate": 1.0,
-      "confidence": 0.889,
+      "confidence": 0.9,
       "tags": [
         "entry-filter",
         "timing"
@@ -10423,6 +10435,34 @@
       "tags": [
         "sector",
         "entry-filter"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h237",
+      "text": "银行中期分红窗口(12-11大行红利到账)是日期型催化，驱动股份制/城商行hot但ret5仅+0.7~0.9%——属分红轮动非盈利驱动，仓位不宜重",
+      "type": "signal",
+      "status": "observation",
+      "created": "2026-12-10",
+      "lastTested": "2026-12-10",
+      "mechanism": "分红到账属一次性事件催化，窗口过后动能衰减风险高，故取5%而非8-10%",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-10",
+            "detail": "银行中期分红窗口(12-11大行红利到账)是日期型催化，驱动股份制/城商行hot但ret5仅+0.7~0.9%——属分红轮动非盈利驱动，仓位不宜重"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "catalyst",
+        "position-sizing"
       ],
       "parentRule": null,
       "retiredDate": null,

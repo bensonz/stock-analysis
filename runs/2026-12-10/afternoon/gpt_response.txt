@@ -1,0 +1,215 @@
+# 研究备忘录 (Research Memo)
+
+## 1. Market Regime
+12-10 市场呈**强势广度、窄幅普涨**格局：涨跌比 5.94:1（4671涨/786跌）、62涨停/6跌停、三大指数全红（上证+0.49%/深成+1.20%/创业板+1.52%）。`entry_regime=strong`、`sizing_multiplier=1.0`、`allow_new_positions=true`，无机械阻塞。但两点需警惕：① distribution 高度集中于 r0_2（2962家涨0-2%，占53%），多数个股涨幅有限，属"窄幅普涨"而非全面进攻；② IV 严重分化——50ETF iv_rank 仅 0.14（大盘乐观），而 500ETF 0.81 / 创业板 0.81 / 科创50 0.75（中小盘仍处恐慌级）。综合：可开仓但只挑最干净 setup，不追平庸票。
+
+## 2. Sector Analysis
+轮动主线清晰：**消费复苏 + 高股息防御领涨**，**科技硬件转冷**。5日 top：酒店餐饮+11.77%、旅游及景区+9.89%、白酒Ⅱ+8.58%、白色家电+7.18%、调味发酵品Ⅱ+4.64%。5日 bottom：元件-9.66%（cold_days=4）、电子化学品Ⅱ-8.56%（cold_days=4）、影视院线-5.21%（cold_days=6）、光伏设备-4.71%（cold_days=5）、化学制品-4.60%（cold_days=4）。银行（股份制/城商行）处于 hot 带但 ret5 仅 +0.7~0.9%，属分红轮动而非盈利驱动。持仓对齐：3/5 在 hot 板块。
+
+## 3. Position Review
+- **300628 亿联网络**（通信设备 rank115/128 cold，cold_days=2）：未达 cold≥3 机械卖线，浮亏-0.97%（6日），距止损4.07% WATCH。**HOLD**，明日 cold_days=3 则无条件卖。
+- **600060 海信视像**（黑色家电 rank14 hot）：今日开仓，浮亏-0.07%。**HOLD**。
+- **600885 宏发股份**（电网设备 rank60 mid，已从hot滑至mid）：浮亏-1.08%（7日），距止损3.97% WATCH，h152 价格/基本面持续背离。**HOLD**（无硬触发，跌破32.45即出）。
+- **601298 青岛港**（航运港口 rank26 hot）：今日开仓，浮盈+0.20%。**HOLD**。
+- **603317 天味食品**（调味发酵品Ⅱ rank9 hot）：今日开仓，当日+3.55%，浮盈+0.59%。**HOLD**。
+
+## 4. New Entry Candidates
+- **000001 平安银行**：股份制银行 rank28 hot（ret5+0.92%），RPS120=93.81 处扩展区但 **0 风险因子**豁免成立；股价 12.09 在 MA5/10/20 下方（回踩未追高）；催化为银行中期分红集中兑付（12-11 大行红利到账，Wind）+ 净息差回升至 1.8%。IV proxy 深100ETF 0.66（selective，非>75）。**建议 5% 仓位，moderate 信念。** 这是当前候选池里最干净的 setup，且不与现有持仓同板块。
+
+## 5. Skip List
+- 中炬高新（调味 rank9，0风险，Q3单季+59.61%新鲜催化）：与已持仓天味食品同板块 + 11-27 刚止损离场的重入举证负担 → 放弃同板块加倍。
+- 迎驾贡酒（白酒 rank3）：RPS120=98.02 > 95 过热封顶。
+- 成都银行（城商行 rank32 hot）：RPS 94.69 扩展区但 1 风险因子（周超买）+ 板块非 top10% + 无>50%盈利催化，三项豁免均不满足。
+- 宁波银行（0风险豁免成立）：11-27 反洗钱罚 1745.4万负面 + 融资 5日-4.57% 去杠杆 + IV tight(0.75)，不如平安银行干净。
+- 陕西煤业（煤炭 rank35，RPS 91.71 甜点区，0风险）：煤炭 ret5 仅+0.57% 动能弱 + IV proxy 50ETF 0.1425（<15%→减半）+ 融资去杠杆。
+- 沪农商行：农商行Ⅱ rank42 未进 top30%，板块不满足 Rule 1。
+- 中国神华：H股配售折价 7.7% 稀释 + 11-27 -4.04% 抛压风险。
+
+## 6. Learnings
+见 JSON `new_learnings`。
+
+## 7. Uncertainty Flags
+- IV 极端分化（大盘 0.14 vs 中小盘 0.81）——不确定当前强广度是可持续反转还是恐慌中的脆弱反弹。
+- 银行板块 hot 但 5日动能仅 0.7~0.9%，依赖分红窗口驱动，窗口过后动能可能衰减。
+- 亿联网络 cold_days=2，明日是机械卖线的决定性一天。
+
+---
+
+## Fallback JSON Decision
+
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "酒店餐饮", "5d_pct": 11.77, "trend": "accelerating"},
+      {"name": "旅游及景区", "5d_pct": 9.89, "trend": "steady"},
+      {"name": "白酒Ⅱ", "5d_pct": 8.58, "trend": "steady"},
+      {"name": "白色家电", "5d_pct": 7.18, "trend": "steady"},
+      {"name": "调味发酵品Ⅱ", "5d_pct": 4.64, "trend": "steady"}
+    ],
+    "cold_sectors": [
+      {"name": "元件", "5d_pct": -9.66, "trend": "deteriorating"},
+      {"name": "电子化学品Ⅱ", "5d_pct": -8.56, "trend": "deteriorating"},
+      {"name": "影视院线", "5d_pct": -5.21, "trend": "deteriorating"},
+      {"name": "光伏设备", "5d_pct": -4.71, "trend": "deteriorating"},
+      {"name": "化学制品", "5d_pct": -4.60, "trend": "deteriorating"}
+    ],
+    "position_alignment": "3/5 positions in hot sectors",
+    "regime": "消费/高股息防御轮动领涨，科技(元件/电子化学品/光伏)持续转冷"
+  },
+  "position_decisions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "reason": "通信设备rank115/128(cold, ret5-3.97%)已转冷2日，未达cold_days≥3机械卖线；现价41.77 vs 入场42.18浮亏-0.97%(持有6日)，止损40.07未触及(距4.07% WATCH)。明日cold_days升至3则无条件卖出，今日不抢跑。",
+      "sector_rank": "bottom 10% (rank115/128)",
+      "new_stop": null,
+      "pnl_pct": -0.97,
+      "days_held": 6,
+      "exit_price": null
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "reason": "黑色家电rank14/128(hot, ret5+3.14%)主线未变；今日开仓，现价29.5浮亏-0.07%，止损28.04未触及(距4.95%)。",
+      "sector_rank": "top 11% (rank14/128)",
+      "new_stop": null,
+      "pnl_pct": -0.07,
+      "days_held": 0,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备rank60/128(mid, ret5-0.95%)已从hot滑至mid未cold；浮亏-1.08%(持有7日)，止损32.45未触及(距3.97% WATCH)。h152价格与基本面持续背离，让止损工作，跌破32.45即出。",
+      "sector_rank": "mid (rank60/128)",
+      "new_stop": null,
+      "pnl_pct": -1.08,
+      "days_held": 7,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank26/128(hot, ret5+1.4%)；今日开仓浮盈+0.20%，止损9.67未触及。",
+      "sector_rank": "top 20% (rank26/128)",
+      "new_stop": null,
+      "pnl_pct": 0.20,
+      "days_held": 0,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank9/128(hot, ret5+4.64%)；今日开仓浮盈+0.59%(当日+3.55%)，止损14.61未触及。",
+      "sector_rank": "top 7% (rank9/128)",
+      "new_stop": null,
+      "pnl_pct": 0.59,
+      "days_held": 0,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "entry_price": 12.09,
+      "allocation_pct": 5,
+      "stop": 11.49,
+      "target": 13.30,
+      "thesis": "股份制银行Ⅱrank28/128(hot, ret5+0.92%)；RPS120=93.81处92-95扩展区获0风险因子豁免；股价12.09处MA5/10/20下方(回踩未追高, dist_ma20-1.0%)；北向6.2%+12-09创24个月新高12.37。",
+      "sector": "股份制银行Ⅱ",
+      "sector_rank": "top 22% (rank28/128)",
+      "catalyst": "银行中期分红集中兑付窗口(平安拟派48.32亿, 大行红利12-11到账, 来源Wind/输入events)+净息差回升至1.8%(金融监管总局)",
+      "catalyst_freshness": "upcoming",
+      "rps120": 93.81,
+      "conviction": "moderate"
+    }
+  ],
+  "skip_list": [
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "reason": "调味发酵品Ⅱrank9(hot)+Q3单季净利+59.61%新鲜催化+0风险，但与已持仓天味食品同板块，且11-27刚止损离场(-3.87%)构成重入举证负担，放弃同板块加倍+重入。",
+      "rps120": 92.66
+    },
+    {
+      "code": "603198",
+      "name": "迎驾贡酒",
+      "reason": "白酒Ⅱrank3(hot)但RPS120=98.02>95过热封顶，跳过等回撤。",
+      "rps120": 98.02
+    },
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "reason": "城商行rank32(hot)但RPS120=94.69扩展区且1风险因子(周超买)、板块非top10%、无>50%盈利催化，三项豁免均不满足。",
+      "rps120": 94.69
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "reason": "0风险豁免成立但11-27反洗钱罚1745.4万负面(输入events)+融资5日-4.57%去杠杆+IV proxy 500ETF深0.75(tight)，选平安银行更干净。",
+      "rps120": 93.78
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "reason": "煤炭开采rank35(hot)但ret5仅+0.57%动能弱，IV proxy 50ETF iv_rank=0.1425(<15%需减半)+融资去杠杆，放弃。",
+      "rps120": 91.71
+    },
+    {
+      "code": "601825",
+      "name": "沪农商行",
+      "reason": "农商行Ⅱrank42(mid)未进top30%，板块不满足Rule 1入场门槛。",
+      "rps120": 94.71
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "reason": "煤炭hot但H股配售折价7.7%稀释(输入events)+11-27 -4.04%抛压风险(输入risks)，放弃。",
+      "rps120": 91.96
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "强广度(5.94:1)+三指全红但r0_2占2962家(约53%)的窄幅普涨=可开仓但只挑最干净setup，不追平庸票、不强行满仓",
+      "type": "signal",
+      "tags": ["breadth", "timing", "position-sizing"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h156",
+      "mechanism": "普涨分布集中于0-2%区间说明多数个股缺乏进攻性，指数涨幅由权重贡献，此时追高平庸标的中性回报差"
+    },
+    {
+      "text": "防御/消费轮动延续：酒店餐饮ret5+11.77% vs 元件-9.66%(cold_days=4)，电子化学品/光伏/影视连续4-6日cold——持仓若属cold板块需紧盯cold_days≥3机械卖线",
+      "type": "observation",
+      "tags": ["sector"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "轮动通常持续3-5个交易日，科技板块已连续转冷超3日，cold_days计数是机械卖出触发器"
+    },
+    {
+      "text": "银行中期分红窗口(12-11大行红利到账)是日期型催化，驱动股份制/城商行hot但ret5仅+0.7~0.9%——属分红轮动非盈利驱动，仓位不宜重",
+      "type": "signal",
+      "tags": ["catalyst", "position-sizing"],
+      "evidence_type": "observation",
+      "mechanism": "分红到账属一次性事件催化，窗口过后动能衰减风险高，故取5%而非8-10%"
+    },
+    {
+      "text": "亿联网络通信设备cold_days=2未触发机械卖线但已连续2日转冷——纪律是明日cold_days=3才卖，既不提前抢跑也不因拖延而错过卖点",
+      "type": "rule",
+      "tags": ["exit-rule", "sector"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h019",
+      "mechanism": "cold_days是连续计数阈值，机械规则避免主观提前离场或恋战"
+    }
+  ],
+  "market_summary": "12-10强势广度(涨跌比5.94:1,62涨停/6跌停,上证+0.49%/深成+1.20%/创业板+1.52%三指全红)但呈窄幅普涨——r0_2占2962家约53%,多数个股涨幅有限。IV整体偏悲观(均iv_rank 0.59):50ETF仅0.14(大盘乐观)而500ETF 0.81/创业板0.81/科创50 0.75(中小盘恐慌)。板块防御/消费轮动领涨(酒店餐饮+11.8%/白酒+8.6%/白色家电+7.2%),科技转冷(元件-9.7%/电子化学品-8.6%)。持仓3/5在热门板块,今日已开3仓,再开1仓平安银行(银行分红催化)保持克制。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}
+```

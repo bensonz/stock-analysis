@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-10",
+  "actions": [
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "HOLD",
+      "price": 41.77,
+      "pnl_pct": -0.97,
+      "note": "通信设备rank115/128(cold, ret5-3.97%)已转冷2日，未达cold_days≥3机械卖线；现价41.77 vs 入场42.18浮亏-0.97%(持有6日)，止损40.07未触及(距4.07% WATCH)。明日cold_days升至3则无条件卖出，今日不抢跑。"
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "price": 29.5,
+      "pnl_pct": -0.07,
+      "note": "黑色家电rank14/128(hot, ret5+3.14%)主线未变；今日开仓，现价29.5浮亏-0.07%，止损28.04未触及(距4.95%)。"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 33.79,
+      "pnl_pct": -1.08,
+      "note": "电网设备rank60/128(mid, ret5-0.95%)已从hot滑至mid未cold；浮亏-1.08%(持有7日)，止损32.45未触及(距3.97% WATCH)。h152价格与基本面持续背离，让止损工作，跌破32.45即出。"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.2,
+      "pnl_pct": 0.2,
+      "note": "航运港口rank26/128(hot, ret5+1.4%)；今日开仓浮盈+0.20%，止损9.67未触及。"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.47,
+      "pnl_pct": 0.59,
+      "note": "调味发酵品Ⅱrank9/128(hot, ret5+4.64%)；今日开仓浮盈+0.59%(当日+3.55%)，止损14.61未触及。"
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "OPEN",
+      "price": 12.09,
+      "note": "股份制银行Ⅱrank28/128(hot, ret5+0.92%)；RPS120=93.81处92-95扩展区获0风险因子豁免；股价12.09处MA5/10/20下方(回踩未追高, dist_ma20-1.0%)；北向6.2%+12-09创24个月新高12.37。"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 959436.36,
+    "dayPnl": -478.0,
+    "dayReturnPct": -0.05,
+    "totalReturnPct": -4.06,
+    "unrealizedPnl": -690.0,
+    "realizedPnl": -39873.64,
+    "cashPct": 74.26
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 5.9427,
+    "up": 4671,
+    "down": 786,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 62,
+    "limit_downs": 6,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 5.94:1, 3/3 major indices green, 62 limit-ups / 6 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [
+    {
+      "code": "000001",
+      "name": "平安银行"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "12-10强势广度(涨跌比5.94:1,62涨停/6跌停,上证+0.49%/深成+1.20%/创业板+1.52%三指全红)但呈窄幅普涨——r0_2占2962家约53%,多数个股涨幅有限。IV整体偏悲观(均iv_rank 0.59):50ETF仅0.14(大盘乐观)而500ETF 0.81/创业板0.81/科创50 0.75(中小盘恐慌)。板块防御/消费轮动领涨(酒店餐饮+11.8%/白酒+8.6%/白色家电+7.2%),科技转冷(元件-9.7%/电子化学品-8.6%)。持仓3/5在热门板块,今日已开3仓,再开1仓平安银行(银行分红催化)保持克制。"
+  }
+}
