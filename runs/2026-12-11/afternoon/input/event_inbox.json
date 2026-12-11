@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-11",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 19,
+    "new": 9,
+    "pending": 9,
+    "expired": 0,
+    "ai_retired": 0,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 8,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 2,
+    "fetch_errors": 0,
+    "empty_days": 4,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 9,
+    "kept": 4,
+    "skipped": 5,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261215-CN141330",
+        "name": "中国11月规模以上工业增加值同比",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "中国11月工业增加值反映实体经济动能，对A股周期板块有直接影响"
+      },
+      {
+        "id": "wscn-20261215-CN161376",
+        "name": "中国1至11月全国房地产开发投资",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "房地产开发投资数据影响地产链及稳增长预期，对A股有系统性影响"
+      },
+      {
+        "id": "wscn-20261215-CN171405",
+        "name": "中国11月社会消费品零售总额同比",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "社零数据反映消费复苏力度，影响消费板块及整体市场情绪"
+      },
+      {
+        "id": "wscn-20261215-ce655c20",
+        "name": "中国光合组织AI创新大会举行，海光或发布新一代国产高端GPU深算四号（DCU-4G）",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "产品发布与行业大会，非系统性政策事件，仅影响单一赛道"
+      },
+      {
+        "id": "wscn-20261215-dc47b6ee",
+        "name": "美国甲骨文发布2027财年第二财季业绩",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "单一公司财报，非系统性重要公司，对A股整体无影响"
+      },
+      {
+        "id": "wscn-20261216-600bdaaf",
+        "name": "中国2026火山引擎FORCE原动力大会",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "行业技术大会，非系统性政策或宏观事件"
+      },
+      {
+        "id": "wscn-20261217-EA192060",
+        "name": "欧元区欧洲央行存款便利利率",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "欧央行利率决议影响全球流动性与风险偏好，对A股有间接但系统性影响"
+      },
+      {
+        "id": "wscn-20261217-UK191670",
+        "name": "英国央行政策利率",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "英国央行决议对A股传导有限，非系统性重要经济体"
+      },
+      {
+        "id": "wscn-20261218-1396bcd8",
+        "name": "美国美光发布2027财年第一财季业绩",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "单一公司财报，非系统性重要公司，对A股整体无影响"
+      }
+    ],
+    "provider": "openai",
+    "model": "deepseek-v4-pro",
+    "tokens_in": 1841,
+    "tokens_out": 505
+  },
+  "pending_items": []
+}

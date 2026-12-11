@@ -1,0 +1,157 @@
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "酒店餐饮", "5d_pct": 19.63, "trend": "accelerating"},
+      {"name": "旅游及景区", "5d_pct": 17.22, "trend": "accelerating"},
+      {"name": "白色家电", "5d_pct": 10.06, "trend": "steady"},
+      {"name": "化妆品", "5d_pct": 9.69, "trend": "steady"},
+      {"name": "调味发酵品Ⅱ", "5d_pct": 9.12, "trend": "steady"}
+    ],
+    "cold_sectors": [
+      {"name": "元件", "5d_pct": -4.72, "trend": "deteriorating"},
+      {"name": "电子化学品Ⅱ", "5d_pct": -3.68, "trend": "deteriorating"},
+      {"name": "国有大型银行Ⅱ", "5d_pct": -2.49, "trend": "deteriorating"},
+      {"name": "军工电子Ⅱ", "5d_pct": -1.93, "trend": "deteriorating"},
+      {"name": "地面兵装Ⅱ", "5d_pct": -1.44, "trend": "deteriorating"}
+    ],
+    "position_alignment": "1/6 仓位在热门板块（天味食品-调味发酵品Ⅱ rank5/128）；3只在中间区（海信视像-黑色家电 rank48、宏发股份-电网设备 rank47、青岛港-航运港口 rank56）；2只在冷区（亿联网络-通信设备 rank121 cold_days=3 今日卖出、平安银行-股份制银行 rank116 cold_days=1 需紧盯）",
+    "regime": "防御轮动：食品饮料/旅游/白电等大消费领涨，半导体/通信设备/元件等科技重挫，风险偏好收缩"
+  },
+  "position_decisions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "HOLD",
+      "reason": "股份制银行Ⅱ rank116/128 cold、ret5 -0.17%为负，但cold_days=1未达≥3机械卖线；持有2日浮盈+0.1%未触止损11.49；银行高股息防御属性在科技回调中相对抗跌，盯紧cold_days。",
+      "sector_rank": "股份制银行Ⅱ rank116/128 (cold, cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": 0.1,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "SELL",
+      "reason": "通信设备 rank121/128 连续3日处bottom 30%(cold_days=3)，机械触发行业冷3日卖出纪律——行业引力优先于个股（+0.5%浮盈不改变卖出）。今日科技全线重挫、通信设备跌幅居前（中国基金报12-11）。",
+      "sector_rank": "通信设备 rank121/128 (cold, cold_days=3)",
+      "new_stop": null,
+      "pnl_pct": 0.5,
+      "days_held": 7,
+      "exit_price": 42.4
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "reason": "黑色家电 rank48/128 mid、ret5 +3.82%为正未cold；持有2日浮盈+0.9%未触止损28.04；家电外销连续7个月增长(财通证券)+内需政策主线未变，持有。",
+      "sector_rank": "黑色家电 rank48/128 (mid, ret5 +3.82%)",
+      "new_stop": null,
+      "pnl_pct": 0.9,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备 rank47/128 mid(自hot滑落)、ret5 +3.82%为正未cold；持有8日浮盈+0.3%未触止损32.45；价格与基本面持续背离(h152)，纪律上让止损工作，跌破32.45即出。",
+      "sector_rank": "电网设备 rank47/128 (mid, ret5 +3.82%)",
+      "new_stop": null,
+      "pnl_pct": 0.3,
+      "days_held": 8,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口 rank56/128 mid、ret5 +3.43%为正；持有2日浮盈+1.1%未触止损9.67；收购董矿公司股权+主动ETF增持催化未变，持有。",
+      "sector_rank": "航运港口 rank56/128 (mid, ret5 +3.43%)",
+      "new_stop": null,
+      "pnl_pct": 1.1,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱ rank5/128 hot、ret5 +9.12%领涨；持有2日浮盈+0.8%未触止损14.61；扩内需政策(政治局会议)+春节备货+高端酱油/复合调味料结构升级主线持续(中财网12-09)，持有。",
+      "sector_rank": "调味发酵品Ⅱ rank5/128 (hot, ret5 +9.12%)",
+      "new_stop": null,
+      "pnl_pct": 0.8,
+      "days_held": 2,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "reason": "调味发酵品Ⅱ rank5/128 hot但三重顾虑：①重入——11-27刚以-3.87%止损离场(跌破全部均线)，重入需明确差价，而报告期净利同比-40%(net_profit_yoy -0.40)基本面走弱，板块动量是唯一支撑；②已持有同板块天味食品，避免过度集中；③今日0/3指数绿、广度1.18:1软盘中追买热点偏晚。rps120=92.91、dist_ma5+2.2%/ma10+5.3%虽合规，但举证责任未满足，跳过。",
+      "rps120": 92.91
+    },
+    {
+      "code": "600998",
+      "name": "九州通",
+      "reason": "医药商业 rank33/128 hot，但RPS120=92.45处92-95扩展区，板块非top10%(rank33>12)、1个风险因子、净利+17.3%<50%，三项豁免均不满足，跳过。",
+      "rps120": 92.45
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "reason": "白色家电 rank3/128 hot，但RPS120=95.02>95%过热，均值回归风险高，等回调至90%区。",
+      "rps120": 95.02
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "reason": "饮料乳品 rank6/128 hot，但RPS120=97.75>95%过热且rule2_over_extended=true，跳过。",
+      "rps120": 97.75
+    },
+    {
+      "code": "603129",
+      "name": "春风动力",
+      "reason": "摩托车及其他 rank39/128 hot，但RPS120=98.3>95%过热，跳过。",
+      "rps120": 98.3
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "reason": "城商行Ⅱ rank106/128 cold(ret5+0.5%)，行业处bottom 30%冷区，无论个股多强都不进场。",
+      "rps120": 93.66
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "行业cold_days≥3机械卖出再次兑现：亿联网络通信设备rank121/128连冷3日，即使个股浮盈+0.5%也无条件卖出——行业引力优先于个股，验证h019(冷区=hard sell zone)。",
+      "type": "rule",
+      "tags": ["sector", "exit-rule"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h019",
+      "mechanism": "行业资金系统性流出时，个股相对强度无法对抗板块Beta，冷3日是足够确认信号"
+    },
+    {
+      "text": "防御轮动软盘(0/3指数红、广度1.18:1)中，热门板块几乎全由RPS>95%过热股构成(美的95.02/伊利97.75/春风动力98.3/服装家纺多只97+)，唯一RPS≤95候选(中炬高新92.91)却是重入+净利-40%。此环境正确动作是持有赢家+保留现金，不强行开新仓(呼应h156窄幅分化行情)。",
+      "type": "observation",
+      "tags": ["sector", "entry-filter", "timing"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h156",
+      "mechanism": "防御性轮动把消费板块短期打满，甜点区RPS标的被抽空，追入即为接盘过热筹码"
+    },
+    {
+      "text": "调味发酵品板块强势由扩内需政策(政治局会议12-07)+春节备货+高端酱油(增速18%)/复合调味料(+23%)结构升级驱动(中财网12-09、川观新闻12-10)——属板块级催化而非个股业绩；本板块候选公司(中炬高新净利-40%、天味食品-7%)净利均同比下滑，动量交易看板块强度与资金流而非个股盈利。",
+      "type": "signal",
+      "tags": ["sector", "position-sizing"],
+      "evidence_type": "supporting",
+      "mechanism": "必选消费成本端大豆/包材低位修复毛利率，板块Beta驱动，个股Alpha缺失时仍可持有但不加码"
+    }
+  ],
+  "market_summary": "三大指数全绿(上证-0.65%/深成-1.03%/创业板-0.96%/科创50-2.82%)，涨跌2924:2479(1.18:1)平衡偏弱，涨停61/跌停12。大消费逆势走强，食品饮料/零售/旅游领涨(财联社收评)，半导体/通信设备/电子元器件跌幅居前(中国基金报)。调味发酵品受扩内需政策+春节备货+高端酱油结构升级驱动(中财网/川观新闻)。IV整体偏悲观(avg iv_rank 0.57，中证500/创业板/科创50 IV rank 0.68-0.77)。防御轮动、波动率偏高，新开仓谨慎——今日只执行亿联网络的行业冷3日卖出，不加新仓。",
+  "market_sentiment": "bearish",
+  "market_call": "谨慎"
+}
+```

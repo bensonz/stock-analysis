@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-11",
+  "slot": "afternoon",
+  "run_started_at": "2026-12-11T15:05:07.274876+08:00",
+  "status": "success",
+  "exit_code": 0,
+  "total_duration_sec": 430.5,
+  "phases": {
+    "health_check": {
+      "status": "ok",
+      "duration_sec": 0.0,
+      "sources": {
+        "sina": {
+          "status": "ok",
+          "latency_ms": 99.3
+        },
+        "cheesefortune": {
+          "status": "ok",
+          "latency_ms": 679.3
+        },
+        "pricedb": {
+          "status": "ok",
+          "latest_date": "2026-12-10",
+          "stale": false
+        }
+      }
+    },
+    "preflight_pricedb": {
+      "status": "ok",
+      "duration_sec": 0.0,
+      "latest_date": "2026-12-11",
+      "target": "2026-12-11",
+      "snapshot": "  2026-12-11: 0 → 5579 rows (5579 inserted)",
+      "stock_list": "stock list: 5583 listed, 0 new"
+    },
+    "collect": {
+      "status": "ok",
+      "duration_sec": 151.7,
+      "errors": []
+    },
+    "llm_analysis": {
+      "status": "ok",
+      "duration_sec": 275.2
+    },
+    "apply": {
+      "status": "ok",
+      "duration_sec": 3.6
+    },
+    "validate": {
+      "status": "ok",
+      "duration_sec": 0.0,
+      "errors": []
+    }
+  },
+  "gates": {
+    "phase1_to_phase2": {
+      "passed": true,
+      "hard_fails": [],
+      "soft_warns": [],
+      "notes": []
+    },
+    "phase2_to_phase3": {
+      "passed": true,
+      "hard_fails": [],
+      "soft_warns": [],
+      "notes": []
+    },
+    "phase3_to_phase4": {
+      "passed": true,
+      "hard_fails": [],
+      "soft_warns": [],
+      "notes": []
+    }
+  }
+}

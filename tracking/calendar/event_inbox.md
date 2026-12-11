@@ -14,7 +14,7 @@
 > `date`、`tz` (US=影响其后第一个A股交易日 / CN=当日)、`kind`、`note`。不要改 `ai:`、`src:` 和 `id:` 三行（🤖 可留可删）。
 > 标题日期 = A股影响日，由 date+tz 推算，重写时刷新。规则与局限: docs/EVENT_INBOX/DECISIONS.md
 
-_更新: 2026-12-11 · 共 14 条 · 待定 0 条_
+_更新: 2026-12-11 · 共 23 条 · 待定 0 条_
 
 ## 2026-12-11 (T-0) 美国 — 美国美众院情报委员会12月10日举行涉密听证，黄仁勋出席
 - [-] keep 🤖   impact: low   direction: two_sided
@@ -64,6 +64,46 @@ _更新: 2026-12-11 · 共 14 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 09:30 |
   id: wscn-20261215-7f38066b
 
+## 2026-12-15 (T-4) 中国 — 中国11月规模以上工业增加值同比
+- [x] keep 🤖   impact: medium   direction: two_sided
+  date: 2026-12-15   tz: CN   kind: macro_release
+  note:
+  ai: 保留 · medium/two_sided · 中国11月工业增加值反映实体经济动能，对A股周期板块有直接影响（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-15 10:00 | https://wallstreetcn.com/calendar/CN141330/overview
+  id: wscn-20261215-CN141330
+
+## 2026-12-15 (T-4) 中国 — 中国1至11月全国房地产开发投资
+- [x] keep 🤖   impact: medium   direction: two_sided
+  date: 2026-12-15   tz: CN   kind: macro_release
+  note:
+  ai: 保留 · medium/two_sided · 房地产开发投资数据影响地产链及稳增长预期，对A股有系统性影响（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-15 10:00 | https://wallstreetcn.com/calendar/CN161376/overview
+  id: wscn-20261215-CN161376
+
+## 2026-12-15 (T-4) 中国 — 中国11月社会消费品零售总额同比
+- [x] keep 🤖   impact: medium   direction: two_sided
+  date: 2026-12-15   tz: CN   kind: macro_release
+  note:
+  ai: 保留 · medium/two_sided · 社零数据反映消费复苏力度，影响消费板块及整体市场情绪（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-15 10:00 | https://wallstreetcn.com/calendar/CN171405/overview
+  id: wscn-20261215-CN171405
+
+## 2026-12-15 (T-4) 中国 — 中国光合组织AI创新大会举行，海光或发布新一代国产高端GPU深算四号（DCU-4G）
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2026-12-15   tz: CN   kind: other
+  note:
+  ai: 跳过 · low/two_sided · 产品发布与行业大会，非系统性政策事件，仅影响单一赛道（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-15 10:00 |
+  id: wscn-20261215-ce655c20
+
+## 2026-12-15 (T-4) 美国 — 美国甲骨文发布2027财年第二财季业绩
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2026-12-14   tz: US   kind: other
+  note:
+  ai: 跳过 · low/two_sided · 单一公司财报，非系统性重要公司，对A股整体无影响（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-15 05:00 |
+  id: wscn-20261215-dc47b6ee
+
 ## 2026-12-15 (T-4) 中国 — 中国中央经济工作会议（预计12月中旬召开）
 - [-] keep 🤖   impact: high   direction: two_sided
   date: 2026-12-15   tz: CN   kind: other
@@ -71,6 +111,38 @@ _更新: 2026-12-11 · 共 14 条 · 待定 0 条_
   ai: 跳过 · high/two_sided · 与已收录的中央经济工作会议重复，日期为预计值（deepseek-v4-pro，2026-12-04）
   src: wallstreetcn imp=4 北京 2026-12-15 12:02 |
   id: wscn-20261215-f95f4e5f
+
+## 2026-12-16 (T-5) 中国 — 中国2026火山引擎FORCE原动力大会
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2026-12-16   tz: CN   kind: other
+  note:
+  ai: 跳过 · low/two_sided · 行业技术大会，非系统性政策或宏观事件（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-16 10:00 |
+  id: wscn-20261216-600bdaaf
+
+## 2026-12-17 (T-6) 欧元区 — 欧元区欧洲央行存款便利利率
+- [x] keep 🤖   impact: medium   direction: two_sided
+  date: 2026-12-17   tz: CN   kind: macro_release
+  note:
+  ai: 保留 · medium/two_sided · 欧央行利率决议影响全球流动性与风险偏好，对A股有间接但系统性影响（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-17 21:15 | https://wallstreetcn.com/calendar/EA192060/overview
+  id: wscn-20261217-EA192060
+
+## 2026-12-17 (T-6) 英国 — 英国央行政策利率
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2026-12-17   tz: CN   kind: macro_release
+  note:
+  ai: 跳过 · low/two_sided · 英国央行决议对A股传导有限，非系统性重要经济体（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-17 20:00 | https://wallstreetcn.com/calendar/UK191670/overview
+  id: wscn-20261217-UK191670
+
+## 2026-12-18 (T-7) 美国 — 美国美光发布2027财年第一财季业绩
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2026-12-17   tz: US   kind: other
+  note:
+  ai: 跳过 · low/two_sided · 单一公司财报，非系统性重要公司，对A股整体无影响（deepseek-v4-pro，2026-12-11）
+  src: wallstreetcn imp=4 北京 2026-12-18 05:00 |
+  id: wscn-20261218-1396bcd8
 
 ## 2026-12-18 (T-7) 日本 — 日本央行行长植田和男召开货币政策新闻发布会
 - [-] keep 🤖   impact: low   direction: two_sided

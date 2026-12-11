@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796972748.7866151,
+      "errors": [],
+      "end": 1796972900.5154839,
+      "duration_sec": 151.7
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 5826,
+      "tokens": {
+        "input_tokens": 229728,
+        "output_tokens": 20708
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 275.2,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796973175.707349,
+      "actions": [
+        "SELL 300628",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=122",
+        "Hypothesis: Updated h156 (validated): +1 supporting evidence → hitRate=100%, n=9",
+        "Hypothesis: Created h238 (observation): 调味发酵品板块强势由扩内需政策(政治局会议12-07)+春节备货+高端酱油(增速18%)/复合调味料(+23%)结构升级驱动(中财网12-09、川观新闻12-1...",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-11",
+        "status": "ok",
+        "checked": 6,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "end": 1796973179.3286011,
+      "duration_sec": 3.6
+    }
+  ],
+  "validation_errors": [],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 430.5
+  }
+}

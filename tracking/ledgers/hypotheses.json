@@ -1302,7 +1302,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-12-10",
+      "lastTested": "2026-12-11",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1789,11 +1789,15 @@
           {
             "date": "2026-12-10",
             "detail": "亿联网络通信设备cold_days=2未触发机械卖线但已连续2日转冷——纪律是明日cold_days=3才卖，既不提前抢跑也不因拖延而错过卖点"
+          },
+          {
+            "date": "2026-12-11",
+            "detail": "行业cold_days≥3机械卖出再次兑现：亿联网络通信设备rank121/128连冷3日，即使个股浮盈+0.5%也无条件卖出——行业引力优先于个股，验证h019(冷区=hard sell zone)。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 121,
+      "sampleSize": 122,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -7963,7 +7967,7 @@
       "type": "signal",
       "status": "validated",
       "created": "2026-08-13",
-      "lastTested": "2026-12-10",
+      "lastTested": "2026-12-11",
       "mechanism": "指数由大盘权重贡献，breadth为负说明资金高度集中少数板块，此时分散性新开仓胜率低，且易被权重股补跌带崩。",
       "evidence": {
         "supporting": [
@@ -7998,13 +8002,17 @@
           {
             "date": "2026-12-10",
             "detail": "强广度(5.94:1)+三指全红但r0_2占2962家(约53%)的窄幅普涨=可开仓但只挑最干净setup，不追平庸票、不强行满仓"
+          },
+          {
+            "date": "2026-12-11",
+            "detail": "防御轮动软盘(0/3指数红、广度1.18:1)中，热门板块几乎全由RPS>95%过热股构成(美的95.02/伊利97.75/春风动力98.3/服装家纺多只97+)，唯一RPS≤95候选(中炬高新92.91)却是重入+净利-40%。此环境正确动作是持有赢家+保留现金，不强行开新仓(呼应h156窄幅分化行情)。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 8,
+      "sampleSize": 9,
       "hitRate": 1.0,
-      "confidence": 0.9,
+      "confidence": 0.909,
       "tags": [
         "entry-filter",
         "timing"
@@ -10474,6 +10482,34 @@
       "confidence": 0.6,
       "tags": [
         "catalyst",
+        "position-sizing"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h238",
+      "text": "调味发酵品板块强势由扩内需政策(政治局会议12-07)+春节备货+高端酱油(增速18%)/复合调味料(+23%)结构升级驱动(中财网12-09、川观新闻12-10)——属板块级催化而非个股业绩；本板块候选公司(中炬高新净利-40%、天味食品-7%)净利均同比下滑，动量交易看板块强度与资金流而非个股盈利。",
+      "type": "signal",
+      "status": "observation",
+      "created": "2026-12-11",
+      "lastTested": "2026-12-11",
+      "mechanism": "必选消费成本端大豆/包材低位修复毛利率，板块Beta驱动，个股Alpha缺失时仍可持有但不加码",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-11",
+            "detail": "调味发酵品板块强势由扩内需政策(政治局会议12-07)+春节备货+高端酱油(增速18%)/复合调味料(+23%)结构升级驱动(中财网12-09、川观新闻12-10)——属板块级催化而非个股业绩；本板块候选公司(中炬高新净利-40%、天味食品-7%)净利均同比下滑，动量交易看板块强度与资金流而非个股盈利。"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "sector",
         "position-sizing"
       ],
       "parentRule": null,

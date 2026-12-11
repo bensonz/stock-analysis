@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11",
+  "actions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "HOLD",
+      "price": 12.1,
+      "pnl_pct": 0.1,
+      "note": "股份制银行Ⅱ rank116/128 cold、ret5 -0.17%为负，但cold_days=1未达≥3机械卖线；持有2日浮盈+0.1%未触止损11.49；银行高股息防御属性在科技回调中相对抗跌，盯紧cold_days。"
+    },
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "action": "SELL",
+      "price": 42.4,
+      "pnl_pct": 0.5,
+      "note": "通信设备 rank121/128 连续3日处bottom 30%(cold_days=3)，机械触发行业冷3日卖出纪律——行业引力优先于个股（+0.5%浮盈不改变卖出）。今日科技全线重挫、通信设备跌幅居前（中国基金报12-11）。"
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "price": 29.78,
+      "pnl_pct": 0.9,
+      "note": "黑色家电 rank48/128 mid、ret5 +3.82%为正未cold；持有2日浮盈+0.9%未触止损28.04；家电外销连续7个月增长(财通证券)+内需政策主线未变，持有。"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.27,
+      "pnl_pct": 0.3,
+      "note": "电网设备 rank47/128 mid(自hot滑落)、ret5 +3.82%为正未cold；持有8日浮盈+0.3%未触止损32.45；价格与基本面持续背离(h152)，纪律上让止损工作，跌破32.45即出。"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.29,
+      "pnl_pct": 1.1,
+      "note": "航运港口 rank56/128 mid、ret5 +3.43%为正；持有2日浮盈+1.1%未触止损9.67；收购董矿公司股权+主动ETF增持催化未变，持有。"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.51,
+      "pnl_pct": 0.8,
+      "note": "调味发酵品Ⅱ rank5/128 hot、ret5 +9.12%领涨；持有2日浮盈+0.8%未触止损14.61；扩内需政策(政治局会议)+春节备货+高端酱油/复合调味料结构升级主线持续(中财网12-09)，持有。"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 5,
+    "totalEquity": 961617.36,
+    "dayPnl": 1551.0,
+    "dayReturnPct": 0.16,
+    "totalReturnPct": -3.84,
+    "unrealizedPnl": 1271.0,
+    "realizedPnl": -39653.64,
+    "cashPct": 78.5
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "balanced",
+    "breadth_ratio": 1.1795,
+    "up": 2924,
+    "down": 2479,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 61,
+    "limit_downs": 12,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime balanced: breadth 1.18:1, 0/3 major indices green, 61 limit-ups / 12 limit-downs. Allow normal sizing."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "三大指数全绿(上证-0.65%/深成-1.03%/创业板-0.96%/科创50-2.82%)，涨跌2924:2479(1.18:1)平衡偏弱，涨停61/跌停12。大消费逆势走强，食品饮料/零售/旅游领涨(财联社收评)，半导体/通信设备/电子元器件跌幅居前(中国基金报)。调味发酵品受扩内需政策+春节备货+高端酱油结构升级驱动(中财网/川观新闻)。IV整体偏悲观(avg iv_rank 0.57，中证500/创业板/科创50 IV rank 0.68-0.77)。防御轮动、波动率偏高，新开仓谨慎——今日只执行亿联网络的行业冷3日卖出，不加新仓。"
+  }
+}
