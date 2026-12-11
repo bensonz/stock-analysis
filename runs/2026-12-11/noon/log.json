@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-11",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1796960125.407368,
+      "errors": [],
+      "end": 1796960190.614999,
+      "duration_sec": 65.2
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 7029,
+      "tokens": {
+        "input_tokens": 355797,
+        "output_tokens": 24849
+      },
+      "rounds": 3,
+      "tool_calls_count": 6,
+      "duration_sec": 260.9,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1796960451.564634,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h077 (rule): +1 supporting evidence → hitRate=100%, n=67",
+        "Hypothesis: Updated h203 (rule): +1 supporting evidence → hitRate=100%, n=12",
+        "Hypothesis: Updated h165 (rule): +1 supporting evidence → hitRate=100%, n=12",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-11",
+        "status": "ok",
+        "checked": 6,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 2,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000001",
+                "name": "平安银行",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 12.07,
+                "stopLoss": 11.49,
+                "distance_pct": 4.81,
+                "suggestion": "🟠 WATCH — 4.8% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "300628",
+                "name": "亿联网络",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 41.87,
+                "stopLoss": 40.07,
+                "distance_pct": 4.3,
+                "suggestion": "🟠 WATCH — 4.3% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1796960453.378011,
+      "duration_sec": 1.8
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 000001 — 🟠 WATCH — 4.8% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 300628 — 🟠 WATCH — 4.3% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 327.9
+  }
+}

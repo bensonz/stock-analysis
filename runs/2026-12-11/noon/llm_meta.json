@@ -1,0 +1,71 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 355797,
+  "output_tokens": 24849,
+  "rounds": 3,
+  "duration_sec": 260.9,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 2026年12月11日 大跌 半导体 原因",
+        "max_results": 6
+      },
+      "result_length": 3140,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "白酒 旅游 酒店餐饮 板块 上涨 原因 2026年12月 内需",
+        "max_results": 6
+      },
+      "result_length": 3579,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "中炬高新"
+      },
+      "result_length": 1973
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "亿联网络"
+      },
+      "result_length": 2217
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "天味食品"
+      },
+      "result_length": 2142
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://news.10jqka.com.cn/20261209/c11741203758.shtml",
+        "maxChars": 4000
+      },
+      "result_length": 640
+    }
+  ],
+  "fallback_used": false
+}

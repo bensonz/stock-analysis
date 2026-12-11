@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "hypotheses": [
     {
       "id": "h001",
@@ -5201,7 +5201,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-12-07",
+      "lastTested": "2026-12-11",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5468,13 +5468,17 @@
           {
             "date": "2026-12-07",
             "detail": "恐慌磁带硬阻断再次生效：12-04创业板-4.48%后12-07继续-2.25%、breadth 0.40:1、49跌停、0/3指数绿——不抄底不抢反弹，持有现金等breadth回到1.0以上再评估新开仓"
+          },
+          {
+            "date": "2026-12-11",
+            "detail": "弱市(0.38:1、0/3指数红)+IV极度恐慌时，机械层允许半仓开新仓，但判断层应默认空仓——今日全部可买候选要么RPS在92-95扩展区无豁免、要么带融资去杠杆/供给压力(神华H股配售折让7.7%)，空仓是对的。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 66,
+      "sampleSize": 67,
       "hitRate": 1.0,
-      "confidence": 0.985,
+      "confidence": 0.986,
       "tags": [
         "entry-filter",
         "position-sizing"
@@ -8296,7 +8300,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-08-18",
-      "lastTested": "2026-11-18",
+      "lastTested": "2026-12-11",
       "mechanism": "重入标的往往是已被市场证明弱势的名字，首次离场即是对thesis的否定信号，除非出现新的突破结构，否则大概率延续弱势",
       "evidence": {
         "supporting": [
@@ -8343,13 +8347,17 @@
           {
             "date": "2026-11-18",
             "detail": "青岛港第15个交易日PnL+3.63%（10.00 vs 入场9.65）勉强越过时间止损3%门槛，今日不触发卖出。时间止损是机械规则、无事件例外，只在<3%时触发；越线即离场，不能因'只差一点点'放宽。"
+          },
+          {
+            "date": "2026-12-11",
+            "detail": "中炬高新重入候选被跳过：弱市+重入举证(11-27 -3.87%离场)+已持有同板块天味食品三重因素叠加。重入不是禁令但举证责任在重入一侧(h165)。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 11,
+      "sampleSize": 12,
       "hitRate": 1.0,
-      "confidence": 0.923,
+      "confidence": 0.929,
       "tags": [
         "entry-filter"
       ],
@@ -9437,7 +9445,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-09-23",
-      "lastTested": "2026-12-04",
+      "lastTested": "2026-12-11",
       "mechanism": "单日情绪波动与趋势转冷是两种信号，需连续确认而非单点触发",
       "evidence": {
         "supporting": [
@@ -9484,13 +9492,17 @@
           {
             "date": "2026-12-04",
             "detail": "通信设备5日+4.30%(rank7 hot)但今日单日-6.29%(居1日跌幅榜前列)——5日动量领先板块在恐慌日仍遭暴力抛售。持仓亿联网络cold_days=0未触发行业冷3日卖出、PnL仅-0.7%，正确动作是按止损线持有而非盘中恐慌离场。"
+          },
+          {
+            "date": "2026-12-11",
+            "detail": "亿联网络通信设备cold_days=2逼近冷3日机械卖线——科技主线(通信/半导体)今日集体重挫(费城半导体-4.69%传导)，行业引力正在加速兑现。纪律上今日仍HOLD(未达3日)，明日仍cold则无条件卖，不抢跑也不拖延。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 11,
+      "sampleSize": 12,
       "hitRate": 1.0,
-      "confidence": 0.923,
+      "confidence": 0.929,
       "tags": [
         "exit-rule"
       ],

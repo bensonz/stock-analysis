@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-11",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 10,
+    "new": 2,
+    "pending": 2,
+    "expired": 0,
+    "ai_retired": 5,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 7,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 1,
+    "fetch_errors": 0,
+    "empty_days": 4,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 2,
+    "kept": 1,
+    "skipped": 1,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261218-20cf0df5",
+        "name": "日本央行行长植田和男召开货币政策新闻发布会",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "日本央行行长发布会，对A股系统性影响有限，且与利率决议同日重复"
+      },
+      {
+        "id": "wscn-20261218-6f9f0b46",
+        "name": "日本央行公布利率决议",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "日本央行利率决议影响全球套息交易与风险偏好，对A股有外溢效应"
+      }
+    ],
+    "provider": "openai",
+    "model": "deepseek-v4-pro",
+    "tokens_in": 1455,
+    "tokens_out": 136
+  },
+  "pending_items": []
+}
