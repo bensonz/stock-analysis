@@ -1,0 +1,233 @@
+## 研究备忘录 — 2026-12-14
+
+### 1. Market Regime（市场状态）
+
+- **指数**：上证 +0.03%（3630.10）、深成 +0.72%、创业板 +0.32%，三大主要指数红盘；科创50 -1.16%（科技走弱）。`entry_regime` = **strong**（广度 1.81:1、3/3 主要指数绿、涨停46/跌停12），`hard_block=false`，允许全仓开新仓（sizing_multiplier 1.0）。
+- **广度**：3452涨 / 1904跌 / 222平，涨跌比 **1.81:1**，涨停46、跌停12——偏多但不狂热（r4_7+r7_10+r10 = 184+40+46 = 270，未到500 euphoria阈值）。
+- **IV**：整体 `avg_iv_rank 51.2%`（信号"偏悲观"，波动率偏高）；但个股代理分层——中炬高新代理 300ETF iv_rank 43.45% = **normal**，深市中盘/创业板/科创代理偏高（500ETF深 73.67%、创业板ETF 65.15%、科创50 63.11%）。IV 只作节流阀，不阻断。
+- **宏观驱动**：政治局 12-07 会议"扩大内需摆在突出位置" + 春节备货 + 成本红利（大豆/包材/大麦低位）+ 中餐申遗 + 49国免签延长，推动消费主线；科技（元件/电子化学品/通信设备/半导体）转冷。
+
+### 2. Sector Analysis（板块分析）
+
+**Hot（申万二级等权5日）**：酒店餐饮 +19.63%、旅游及景区 +17.22%、白色家电 +10.06%、化妆品 +9.69%、调味发酵品Ⅱ +9.12%。
+
+**Cold**：元件 -4.72%（cold_days 5）、电子化学品Ⅱ -3.68%（5）、国有大型银行Ⅱ -2.49%、军工电子Ⅱ -1.93%、地面兵装Ⅱ -1.44%。
+
+**轮动信号**：元件/电子化学品 cold_days=5，科技转冷是**持续性**而非一日脉冲；消费主线持续领涨（酒店餐饮/旅游 ret5 +17~20%）。**持仓对齐**：1/5 hot（天味食品）、3/5 mid 且 ret5>0（海信视像/宏发股份/青岛港）、1/5 cold（平安银行，cold_days=1）。
+
+### 3. Position Review（持仓审查）
+
+| 代码 | 名称 | 持仓日 | PnL | 板块(rank) | 动作 |
+|---|---|---|---|---|---|
+| 000001 | 平安银行 | 3 | -1.24% | 股份制银行Ⅱ cold 116/128 | HOLD |
+| 600060 | 海信视像 | 3 | +1.66% | 黑色家电 mid 48/128 | HOLD |
+| 600885 | 宏发股份 | 9 | +1.87% | 电网设备 mid 47/128 | HOLD |
+| 601298 | 青岛港 | 3 | +2.65% | 航运港口 mid 56/128 | HOLD |
+| 603317 | 天味食品 | 3 | +3.45% | 调味发酵品Ⅱ hot 5/128 | HOLD |
+
+- **平安银行**：现价 11.94 跌破 MA5/10/20 全线，板块 3 日内从 hot 滑至 cold，但 cold_days=1 未达≥3 机械卖线，-1.24% 未触 -5% 止损 11.49（距 3.77%，stop_proximity WATCH）也未触 -3% 三日线。纪律上让止损工作。
+- 其余 4 只全部浮盈、板块 ret5 均为正，无需动作；无 +10% 触发抬止损。
+
+### 4. New Entry Candidates（新开仓候选）
+
+**中炬高新 600872 —— BUY（moderate，5%）**
+- 板块：调味发酵品Ⅱ rank 5/128 hot，ret5 +9.12%。
+- RPS120 = 92.91（92-95 扩展区），**三重豁免**成立：板块 top10%（rank5/128=top4%）+ 0 风险因子 + Q3 净利 +60.72%（>50%）。
+- MA 距离：dist_ma5 +4.5% / dist_ma10 +7.7% / dist_ma20 +8.2%，均未超追高线（ma10 贴近 8% 边缘，故降档 moderate 而非 strong）。
+- 催化：2026Q3 业绩快报——Q3 净利 +59.61%、前三季净利 +60.72%（界面新闻/同花顺 10-27），调味品吃成本红利+春节备货。
+- 机构：北向 8.3%、公募 5.2%；margin signal "adding"；IV 代理 43.45% normal。VCP null（无基底结构，作为择时加分项缺失）。
+
+### 5. Skip List（放弃名单）
+
+策略池约 90% 标的 RPS120 > 95% 被 Rule 2 封顶拦截（h151 兑现），剩下一批被板块 rank 拦下——详见 JSON `skip_list`。要点：美的集团（白电 hot 但 RPS 95.02>95）、伊利股份（97.75>95）、九州通（医药商业 hot 但扩展区豁免三项均不满足）、海康威视（计算机设备 cold）、亿联网络（通信设备 cold_days=3，12-11 刚卖，无重入差异）。
+
+### 6. Learnings（新教训）
+
+见 JSON `new_learnings`，4 条结构化记录（RPS 封顶过滤、新鲜催化 vs 滞后快照、科技→消费轮动持续、板块快速翻转下的 cold_days 纪律）。
+
+### 7. Uncertainty Flags（不确定项）
+
+1. **中炬高新** dist_ma10 +7.7% 贴近 8% 追高线，且当日 events 含"大涨原因"，存在催化剂日追涨风险——故定 moderate 而非 strong。
+2. **中炬高新** 基本面快照（2025Q3 net_yoy -40%）与 2026Q3 业绩快报（+60.72%）方向相反，已采用最新快报；若快报口径后续被证伪需重估。
+3. **平安银行** cold_days=1，若再冷 2 日则机械触发行业冷 3 日卖出。
+4. IV 整体"偏悲观"（51%）与 entry_regime "strong" 并存——仅影响对高 IV 个股更挑剔，不阻断。
+
+---
+
+## Fallback JSON Decision
+
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "酒店餐饮", "5d_pct": 19.63, "trend": "accelerating"},
+      {"name": "旅游及景区", "5d_pct": 17.22, "trend": "accelerating"},
+      {"name": "白色家电", "5d_pct": 10.06, "trend": "steady"},
+      {"name": "化妆品", "5d_pct": 9.69, "trend": "steady"},
+      {"name": "调味发酵品Ⅱ", "5d_pct": 9.12, "trend": "accelerating"}
+    ],
+    "cold_sectors": [
+      {"name": "元件", "5d_pct": -4.72, "trend": "deteriorating"},
+      {"name": "电子化学品Ⅱ", "5d_pct": -3.68, "trend": "deteriorating"},
+      {"name": "国有大型银行Ⅱ", "5d_pct": -2.49, "trend": "deteriorating"},
+      {"name": "军工电子Ⅱ", "5d_pct": -1.93, "trend": "deteriorating"},
+      {"name": "地面兵装Ⅱ", "5d_pct": -1.44, "trend": "deteriorating"}
+    ],
+    "position_alignment": "1/5持仓在热门板块(天味食品/调味发酵品Ⅱ)；3/5 mid且ret5>0(海信视像/宏发股份/青岛港)；1/5 cold(平安银行/股份制银行Ⅱ)",
+    "regime": "扩内需驱动的消费主线领涨(酒店餐饮/旅游/白电/调味品)，科技(元件/电子化学品/通信设备/半导体)持续转冷"
+  },
+  "position_decisions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "HOLD",
+      "reason": "股份制银行Ⅱ rank116/128 cold、ret5 -0.17%为负但cold_days=1未达≥3机械卖线；持有3日浮亏-1.24%，未触-5%止损11.49(现价11.94距止损3.77%，stop_proximity WATCH)、未触-3%三日线；现价跌破MA5/10/20全线动量走弱。纪律上让止损工作，破11.49或cold_days≥3即出。",
+      "sector_rank": "cold 116/128 (股份制银行Ⅱ)",
+      "new_stop": null,
+      "pnl_pct": -1.24,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "reason": "黑色家电 rank48/128 mid、ret5 +3.82%为正未cold；持有3日浮盈+1.66%未触止损28.04；家电外销连续7个月增长(财通证券)+扩内需主线未变，持有。",
+      "sector_rank": "mid 48/128 (黑色家电)",
+      "new_stop": null,
+      "pnl_pct": 1.66,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备 rank47/128 mid、ret5 +3.82%为正未cold；持有9日浮盈+1.87%未触止损32.45；今日+1.55%且成交额168.98M高于30日均量，价格开始修复与基本面的背离(h152)，持有。",
+      "sector_rank": "mid 47/128 (电网设备)",
+      "new_stop": null,
+      "pnl_pct": 1.87,
+      "days_held": 9,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口 rank56/128 mid、ret5 +3.43%为正；持有3日浮盈+2.65%未触止损9.67；收购董矿公司股权+融资5日+21.65%(signal adding)催化未变，持有。",
+      "sector_rank": "mid 56/128 (航运港口)",
+      "new_stop": null,
+      "pnl_pct": 2.65,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱ rank5/128 hot领涨、ret5 +9.12%；持有3日浮盈+3.45%未触止损14.61；扩内需政策+春节备货+成本红利主线持续(同花顺/每经12-10)，持有。注意dist_ma10已8.7%(持仓不触发Rule 2b，仅记录超买风险)。",
+      "sector_rank": "hot 5/128 (调味发酵品Ⅱ)",
+      "new_stop": null,
+      "pnl_pct": 3.45,
+      "days_held": 3,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "entry_price": 21.09,
+      "allocation_pct": 5,
+      "stop": 20.04,
+      "target": 23.2,
+      "thesis": "调味发酵品Ⅱ rank5/128(hot, ret5+9.12%)消费主线；RPS120=92.91处92-95扩展区，三重豁免成立(板块top10% rank5/128 + 0风险因子 + Q3净利+60.72%>50%)；dist_ma5+4.5%/ma10+7.7%/ma20+8.2%均未超追高线(ma10贴近8%边缘)；北向8.3%+公募5.2%；VCP null；IV代理43.45% normal；margin adding。",
+      "sector": "调味发酵品Ⅱ",
+      "sector_rank": "hot 5/128 (top 4%)",
+      "catalyst": "2026Q3业绩快报：Q3净利+59.61%、前三季净利+60.72%(界面新闻/同花顺)；调味品吃成本红利+春节备货+扩内需",
+      "catalyst_freshness": "ongoing",
+      "rps120": 92.91,
+      "conviction": "moderate"
+    }
+  ],
+  "skip_list": [
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "reason": "白色家电 rank3/128 hot，但RPS120=95.02>95%封顶(相对强度过热)，等回撤至90%区再评估",
+      "rps120": 95.02
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "reason": "饮料乳品 rank6/128 hot，RPS120=97.75>95%封顶，跳过",
+      "rps120": 97.75
+    },
+    {
+      "code": "600998",
+      "name": "九州通",
+      "reason": "医药商业 rank33/128 hot但非top10%、1风险因子(毛利率8%行业衰退)、净利+17.29%<50%，扩展区豁免三项均不满足，跳过",
+      "rps120": 92.45
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备 rank98/128 cold，行业引力优先，不买",
+      "rps120": 93.5
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "reason": "煤炭开采 rank50/128 mid(非top30%)，不买",
+      "rps120": 92.51
+    },
+    {
+      "code": "603233",
+      "name": "大参林",
+      "reason": "医药商业 rank33/128 hot，RPS120=98.66>95%封顶，跳过",
+      "rps120": 98.66
+    },
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "通信设备 rank121/128 cold、cold_days=3，12-11刚因行业冷3日卖出；RPS120=95.59>95%；无价位/形态/催化重入差异，不重入",
+      "rps120": 95.59
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "强市(广度1.81:1、3指数红)中策略池约90%个股RPS120>95%被封顶规则拦截，仅中炬高新(RPS120=92.91)一只通过全部门槛——h151再次兑现：动量极致拥挤时封顶规则保住现金，避免追入98-99分位即将均值回归的标的。",
+      "type": "observation",
+      "tags": ["entry-filter"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "RPS120>95%标的相对强度已透支(rank-IC为负)，封顶在强市中强制保留现金而非追高。"
+    },
+    {
+      "text": "中炬高新2026Q3业绩快报(净利+60.72%, 界面新闻/同花顺)与fundamental快照(2025Q3 net_yoy -40%)方向相反——入场择时必须用最新业绩快报/事件，滞后定期报告快照会给出完全相反的动量判断。",
+      "type": "signal",
+      "tags": ["timing", "entry-filter"],
+      "evidence_type": "supporting",
+      "mechanism": "业绩快报反映最新经营变化，动量交易跟随新信息而非旧快照。"
+    },
+    {
+      "text": "元件/电子化学品cold_days=5、半导体今日-1.14%领跌，酒店餐饮(+19.6%)/旅游(+17.2%)/白电(+10.1%)领涨——科技→消费轮动持续(延续h076)，驱动为政治局扩内需定调+春节备货+成本红利(大豆/包材/大麦低位, 同花顺/每经)。",
+      "type": "observation",
+      "tags": ["sector"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "政策+旺季+成本三因素共振，资金从高估值科技切向低估值必选消费。"
+    },
+    {
+      "text": "平安银行3个交易日内板块从rank28(hot)滑至rank116(cold)且现价跌破全部均线——sector_rank可快速翻转；cold_days=1时让止损工作(机械卖线为cold_days≥3或-5%/-3%三日)，不因单日转冷主动抛售。",
+      "type": "heuristic",
+      "tags": ["exit-rule", "sector"],
+      "evidence_type": "supporting",
+      "mechanism": "机械卖出线避免对单日板块波动的过度反应，止损纪律承担剩余风险。"
+    }
+  ],
+  "market_summary": "强市：广度1.81:1(3452涨/1904跌)、涨停46/跌停12、上证/深成/创业板3红(科创50-1.16%)，entry_regime=strong全仓开闸。IV整体偏悲观(avg_iv_rank 51.2%)，个股代理中炬高新=43.45% normal。主线为扩内需驱动的消费(酒店餐饮/旅游/白电/调味品5日+9~20%)，科技(元件/电子化学品/通信设备/半导体)转冷。策略池约90%标的RPS120>95%被封顶规则拦截，可买候选稀缺，故仅开中炬高新一只5%仓位。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}
+```

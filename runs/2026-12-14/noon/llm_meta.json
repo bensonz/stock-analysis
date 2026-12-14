@@ -1,0 +1,70 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 342265,
+  "output_tokens": 24891,
+  "rounds": 3,
+  "duration_sec": 314.7,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "中炬高新"
+      },
+      "result_length": 170
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "天味食品"
+      },
+      "result_length": 2187
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 调味品 消费板块 领涨 原因 2026年12月"
+      },
+      "result_length": 3203,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "酒店餐饮 旅游 板块 大涨 原因 2026年12月"
+      },
+      "result_length": 2777,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "web_search",
+      "input": {
+        "query": "中炬高新 业绩快报 三季度 净利润 2026"
+      },
+      "result_length": 2596,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=中炬高新+业绩快报+2026",
+        "maxChars": 4000
+      },
+      "result_length": 250
+    }
+  ],
+  "fallback_used": false
+}

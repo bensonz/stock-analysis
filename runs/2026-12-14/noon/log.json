@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-14",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1797219356.780986,
+      "errors": [],
+      "end": 1797219596.210508,
+      "duration_sec": 239.4
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8956,
+      "tokens": {
+        "input_tokens": 342265,
+        "output_tokens": 24891
+      },
+      "rounds": 3,
+      "tool_calls_count": 6,
+      "duration_sec": 314.7,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1797219910.965993,
+      "actions": [
+        "OPEN 600872 @ 21.09",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h151 (rule): +1 supporting evidence → hitRate=100%, n=46",
+        "Hypothesis: Created h239 (observation): 中炬高新2026Q3业绩快报(净利+60.72%, 界面新闻/同花顺)与fundamental快照(2025Q3 net_yoy -40%)方向相反——入场择时...",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=74",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=75",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-14",
+        "status": "ok",
+        "checked": 5,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 2,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000001",
+                "name": "平安银行",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 11.94,
+                "stopLoss": 11.49,
+                "distance_pct": 3.77,
+                "suggestion": "🟠 WATCH — 3.8% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "600872",
+                "name": "中炬高新",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 21.09,
+                "stopLoss": 20.04,
+                "distance_pct": 4.98,
+                "suggestion": "🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1797219930.651111,
+      "duration_sec": 19.7
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 000001 — 🟠 WATCH — 3.8% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 600872 — 🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 573.8
+  }
+}
