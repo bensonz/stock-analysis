@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-14",
+  "actions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "HOLD",
+      "price": 11.96,
+      "pnl_pct": -1.1,
+      "note": "股份制银行Ⅱ rank126/128 cold、cold_days=2未达≥3机械卖线；持有3日浮亏-1.1%未触-5%止损11.49(距3.9% WATCH)、未触-3%三日线；跌破MA5/10/20全线动量走弱——纪律上让止损工作，破11.49或cold_days≥3即出"
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "price": 30.09,
+      "pnl_pct": 1.9,
+      "note": "黑色家电 rank104/128 cold、ret5+3.36%为正但cold_days=1未达卖线；持有3日浮盈+1.9%未触止损28.04；板块4个交易日从hot(rank7)滑落至cold，紧盯cold_days≥3机械卖线"
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "action": "HOLD",
+      "price": 20.92,
+      "pnl_pct": -0.8,
+      "note": "今日开仓，调味发酵品Ⅱ rank21/128 hot；浮亏-0.8%未触止损20.04(距4.2% WATCH)；Q3净利+60.72%+扩内需主线未变"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.33,
+      "pnl_pct": 0.5,
+      "note": "电网设备 rank7/128 hot(自mid回升)；持有9日浮盈+0.5%未触止损32.45；成交额3.50亿高于30日均量，价格继续修复与基本面的背离(h152)"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.48,
+      "pnl_pct": 2.9,
+      "note": "航运港口 rank114/128 cold、cold_days=1未达卖线；持有3日浮盈+2.9%未触止损9.67；收购董矿+融资adding催化未变，但板块转冷紧盯cold_days"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.88,
+      "pnl_pct": 3.2,
+      "note": "调味发酵品Ⅱ rank21/128 hot领涨；持有3日浮盈+3.2%未触止损14.61；扩内需+春节备货+成本红利主线持续；dist_ma10+7.4%/ma20+8.5%(持仓不触发Rule 2b，仅记录超买)"
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "OPEN",
+      "price": 5.79,
+      "note": "电力rank35/128(hot, ret5+6.02%)top30%且5日为正；RPS120=91.18处80-92甜点区；0风险因子；dist_ma5+0.7%/ma10+1.1%/ma20+1.7%均未追高；火电盈利修复+电价回升(证券时报12-14)+陆丰甲湖湾二期(2×1000MW)陆上工程基本完工(南方财经11-18)+Q3净利+38.6%；margin deleveraging(net5_repay_days 4)为减分项，降档moderate"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "OPEN",
+      "price": 9.67,
+      "note": "电力rank35 hot、RPS120=91.04甜点区、dist_ma全负(贴MA下方未追高)；核电催化密集：江苏核电7号机组商运(12-01)+漳州5/6号机组落地(12-03)+与中广核战略合作(12-07,人民财讯)；风险：带息债务占投入资本67%偿债压力大、Q3净利-5.0%；IV代理50ETF=14.58%<15%减半至3%"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 8,
+    "totalEquity": 963096.36,
+    "dayPnl": 2278.0,
+    "dayReturnPct": 0.24,
+    "totalReturnPct": -3.69,
+    "unrealizedPnl": 2750.0,
+    "realizedPnl": -39653.64,
+    "cashPct": 68.2
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 2.2386,
+    "up": 3743,
+    "down": 1672,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": null,
+    "limit_downs": null,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 2.24:1, 3/3 major indices green, limit-up/down distribution unavailable (fallback breadth provider). Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [
+    {
+      "code": "000690",
+      "name": "宝新能源"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "上涨3743/下跌1672，涨跌比2.24:1，上证+0.1%/深成+0.6%/创业板+0.25%三大指数齐涨，科创50-1.1%独跌，entry_regime=strong(全仓放行)。主线轮动：电力/电网设备今日领涨涨停潮(雨雪冰冻+公用事业价格改革+火电核电盈利修复,证券时报/21财经12-14)，消费(旅游/酒店/调味品)延续扩内需行情；半导体/银行/黑色家电回调。IV整体中性(均值0.49)，50ETF IV Rank14.6%偏complacent、创业板/科创板IV仍偏高。持仓行业对齐3/6(hot)。"
+  }
+}

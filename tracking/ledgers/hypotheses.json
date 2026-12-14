@@ -1302,7 +1302,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-12-11",
+      "lastTested": "2026-12-14",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1793,11 +1793,15 @@
           {
             "date": "2026-12-11",
             "detail": "行业cold_days≥3机械卖出再次兑现：亿联网络通信设备rank121/128连冷3日，即使个股浮盈+0.5%也无条件卖出——行业引力优先于个股，验证h019(冷区=hard sell zone)。"
+          },
+          {
+            "date": "2026-12-14",
+            "detail": "黑色家电4个交易日从hot(12-10 rank7)滑落至cold(今日rank104)、航运港口(青岛港)同步从hot跌至rank114 cold——持仓行业热度可快速消退，5日动量排名的急速下滑是资金撤离的前兆，需紧盯cold_days≥3机械卖线"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 122,
+      "sampleSize": 123,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -5187,6 +5191,10 @@
           {
             "date": "2026-12-14",
             "detail": "平安银行3个交易日内板块从rank28(hot)滑至rank116(cold)且现价跌破全部均线——sector_rank可快速翻转；cold_days=1时让止损工作(机械卖线为cold_days≥3或-5%/-3%三日)，不因单日转冷主动抛售。"
+          },
+          {
+            "date": "2026-12-14",
+            "detail": "电力板块今日在雨雪冰冻天气+中央经济工作会议'渐进稳妥推进公用事业价格改革'+火电/核电盈利修复三重催化下掀起涨停潮(证券时报/21财经 12-14)，成为防御板块中兼具动量与催化的进攻方向——公用事业从'避险'转'进攻'"
           }
         ],
         "contradicting": [
@@ -5196,7 +5204,7 @@
           }
         ]
       },
-      "sampleSize": 75,
+      "sampleSize": 76,
       "hitRate": 0.987,
       "confidence": 0.974,
       "tags": [
@@ -7814,13 +7822,17 @@
           {
             "date": "2026-12-14",
             "detail": "强市(广度1.81:1、3指数红)中策略池约90%个股RPS120>95%被封顶规则拦截，仅中炬高新(RPS120=92.91)一只通过全部门槛——h151再次兑现：动量极致拥挤时封顶规则保住现金，避免追入98-99分位即将均值回归的标的。"
+          },
+          {
+            "date": "2026-12-14",
+            "detail": "RPS>95%封顶再次过滤掉策略池绝大多数候选：77只中仅宝新能源(RPS120=91.18)、中国核电(91.04)落入80-92甜点区且所在行业(电力rank35)进入top30%——动量极致拥挤于高位股，可买标的稀缺时应聚焦而非放宽门槛"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 46,
+      "sampleSize": 47,
       "hitRate": 1.0,
-      "confidence": 0.979,
+      "confidence": 0.98,
       "tags": [
         "entry-filter"
       ],

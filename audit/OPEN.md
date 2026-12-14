@@ -7,14 +7,6 @@
 
 ## 需要改代码 (2)
 
-  ▸ source_unhealthy  [env]
-      20 次 / 15 天   2026-04-09 … 2026-09-08   最长连续 10
-        · 2026-09-02 noon      数据源 sina 状态 down
-        · 2026-09-02 noon      数据源 cheesefortune 状态 down
-        · 2026-09-08 noon      数据源 sina 状态 down
-        · 2026-09-08 noon      数据源 cheesefortune 状态 down
-        · … 另有 16 次更早的
-
   ▸ manifest_present  [invariant]
       13 次 / 12 天   2026-02-02 … 2026-11-11   最长连续 3
       改这里: scripts/run_daily.py (write the manifest before preflight)
@@ -23,6 +15,14 @@
         · 2026-11-04 afternoon 该时段没有 manifest
         · 2026-11-11 noon      该时段没有 manifest
         · … 另有 9 次更早的
+
+  ▸ source_unhealthy  [env]
+      21 次 / 16 天   2026-04-09 … 2026-12-14   最长连续 10
+        · 2026-09-02 noon      数据源 cheesefortune 状态 down
+        · 2026-09-08 noon      数据源 sina 状态 down
+        · 2026-09-08 noon      数据源 cheesefortune 状态 down
+        · 2026-12-14 noon      数据源 sina 状态 down
+        · … 另有 17 次更早的
 
 
 ## 需要人工操作 (7)
@@ -77,11 +77,12 @@
         · … 另有 35 次更早的
 
   ▸ stock_list_fresh  [env]
-      2 次 / 2 天   2026-11-10 … 2026-12-08
+      3 次 / 3 天   2026-11-10 … 2026-12-14
       改这里: scripts/pricedb refresh_stock_list
       执行:   python3 scripts/pricedb.py stocks && python3 scripts/pricedb.py update
         · 2026-11-10 noon      股票列表未在当日刷新（最后 2026-11-09）
         · 2026-12-08 noon      股票列表未在当日刷新（最后 2026-12-07）
+        · 2026-12-14 noon      股票列表未在当日刷新（最后 2026-12-11）
 
 
 ## 已知并接受 (1)

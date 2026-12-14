@@ -1,0 +1,60 @@
+{
+  "provider": "openai",
+  "primary_model": "deepseek-v4-pro",
+  "decision_source": "DeepSeek V4 Pro primary",
+  "input_tokens": 184086,
+  "output_tokens": 22770,
+  "rounds": 2,
+  "duration_sec": 334.9,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "宝新能源"
+      },
+      "result_length": 2198
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "中国核电"
+      },
+      "result_length": 2036
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 电力板块 上涨 原因 2026年12月"
+      },
+      "result_length": 2811,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 酒店餐饮 旅游 板块 领涨 原因 2026年12月"
+      },
+      "result_length": 2984,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 12月14日 板块轮动 消费 银行 半导体"
+      },
+      "result_length": 3102,
+      "fallback": "exa"
+    }
+  ],
+  "fallback_used": false
+}
