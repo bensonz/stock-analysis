@@ -14,17 +14,9 @@
 > `date`、`tz` (US=影响其后第一个A股交易日 / CN=当日)、`kind`、`note`。不要改 `ai:`、`src:` 和 `id:` 三行（🤖 可留可删）。
 > 标题日期 = A股影响日，由 date+tz 推算，重写时刷新。规则与局限: docs/EVENT_INBOX/DECISIONS.md
 
-_更新: 2026-12-14 · 共 23 条 · 待定 0 条_
+_更新: 2026-12-15 · 共 22 条 · 待定 0 条_
 
-## 2026-12-14 (T-0) 美国 — 12月11日：美国政府拨款到期日
-- [x] keep 🤖   impact: medium   direction: risk
-  date: 2026-12-11   tz: US   kind: other
-  note:
-  ai: 保留 · medium/risk · 美国政府拨款到期，若停摆将扰动全球风险偏好，对A股有外溢压力（deepseek-v4-pro，2026-11-25）
-  src: wallstreetcn imp=4 北京 2026-12-11 00:00 |
-  id: wscn-20261211-ad2c14ce
-
-## 2026-12-15 (T-1) 美国 — 美国G20峰会（迈阿密）
+## 2026-12-15 (T-0) 美国 — 美国G20峰会（迈阿密）
 - [-] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-14   tz: US   kind: other
   note:
@@ -32,7 +24,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-14 12:02 |
   id: wscn-20261214-514277a6
 
-## 2026-12-15 (T-1) 美国 — 美国2026年迈阿密G20领导人峰会（12月14日–15日）
+## 2026-12-15 (T-0) 美国 — 美国2026年迈阿密G20领导人峰会（12月14日–15日）
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-14   tz: US   kind: other
   note:
@@ -40,7 +32,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-14 00:00 |
   id: wscn-20261214-ea87ba7f
 
-## 2026-12-15 (T-1) 中国 — 中国光合组织人工智能创新大会举行，海光DCU-4G同场发布
+## 2026-12-15 (T-0) 中国 — 中国光合组织人工智能创新大会举行，海光DCU-4G同场发布
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-15   tz: CN   kind: other
   note:
@@ -48,7 +40,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 09:30 |
   id: wscn-20261215-7f38066b
 
-## 2026-12-15 (T-1) 中国 — 中国11月规模以上工业增加值同比
+## 2026-12-15 (T-0) 中国 — 中国11月规模以上工业增加值同比
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-15   tz: CN   kind: macro_release
   note:
@@ -56,7 +48,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 10:00 | https://wallstreetcn.com/calendar/CN141330/overview
   id: wscn-20261215-CN141330
 
-## 2026-12-15 (T-1) 中国 — 中国1至11月全国房地产开发投资
+## 2026-12-15 (T-0) 中国 — 中国1至11月全国房地产开发投资
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-15   tz: CN   kind: macro_release
   note:
@@ -64,7 +56,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 10:00 | https://wallstreetcn.com/calendar/CN161376/overview
   id: wscn-20261215-CN161376
 
-## 2026-12-15 (T-1) 中国 — 中国11月社会消费品零售总额同比
+## 2026-12-15 (T-0) 中国 — 中国11月社会消费品零售总额同比
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-15   tz: CN   kind: macro_release
   note:
@@ -72,7 +64,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 10:00 | https://wallstreetcn.com/calendar/CN171405/overview
   id: wscn-20261215-CN171405
 
-## 2026-12-15 (T-1) 中国 — 中国光合组织AI创新大会举行，海光或发布新一代国产高端GPU深算四号（DCU-4G）
+## 2026-12-15 (T-0) 中国 — 中国光合组织AI创新大会举行，海光或发布新一代国产高端GPU深算四号（DCU-4G）
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-15   tz: CN   kind: other
   note:
@@ -80,7 +72,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 10:00 |
   id: wscn-20261215-ce655c20
 
-## 2026-12-15 (T-1) 美国 — 美国甲骨文发布2027财年第二财季业绩
+## 2026-12-15 (T-0) 美国 — 美国甲骨文发布2027财年第二财季业绩
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-14   tz: US   kind: other
   note:
@@ -88,7 +80,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 05:00 |
   id: wscn-20261215-dc47b6ee
 
-## 2026-12-15 (T-1) 美国 — 美国众议院规则委员会再议国防授权法案，MATCH条款待表决
+## 2026-12-15 (T-0) 美国 — 美国众议院规则委员会再议国防授权法案，MATCH条款待表决
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-14   tz: US   kind: other
   note:
@@ -96,7 +88,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 05:00 |
   id: wscn-20261215-ebe72a63
 
-## 2026-12-15 (T-1) 中国 — 中国中央经济工作会议（预计12月中旬召开）
+## 2026-12-15 (T-0) 中国 — 中国中央经济工作会议（预计12月中旬召开）
 - [-] keep 🤖   impact: high   direction: two_sided
   date: 2026-12-15   tz: CN   kind: other
   note:
@@ -104,7 +96,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-15 12:02 |
   id: wscn-20261215-f95f4e5f
 
-## 2026-12-16 (T-2) 中国 — 中国2026火山引擎FORCE原动力大会
+## 2026-12-16 (T-1) 中国 — 中国2026火山引擎FORCE原动力大会
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-16   tz: CN   kind: other
   note:
@@ -112,7 +104,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-16 10:00 |
   id: wscn-20261216-600bdaaf
 
-## 2026-12-17 (T-3) 欧元区 — 欧元区欧央行拉加德任内最后一次记者会
+## 2026-12-17 (T-2) 欧元区 — 欧元区欧央行拉加德任内最后一次记者会
 - [-] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-17   tz: CN   kind: other
   note:
@@ -120,7 +112,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-17 21:45 |
   id: wscn-20261217-28606cb3
 
-## 2026-12-17 (T-3) 欧元区 — 欧元区欧洲央行存款便利利率
+## 2026-12-17 (T-2) 欧元区 — 欧元区欧洲央行存款便利利率
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-17   tz: CN   kind: macro_release
   note:
@@ -128,7 +120,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-17 21:15 | https://wallstreetcn.com/calendar/EA192060/overview
   id: wscn-20261217-EA192060
 
-## 2026-12-17 (T-3) 英国 — 英国央行政策利率
+## 2026-12-17 (T-2) 英国 — 英国央行政策利率
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-17   tz: CN   kind: macro_release
   note:
@@ -136,7 +128,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-17 20:00 | https://wallstreetcn.com/calendar/UK191670/overview
   id: wscn-20261217-UK191670
 
-## 2026-12-18 (T-4) 美国 — 美国美光发布2027财年第一财季业绩
+## 2026-12-18 (T-3) 美国 — 美国美光发布2027财年第一财季业绩
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-17   tz: US   kind: other
   note:
@@ -144,7 +136,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 05:00 |
   id: wscn-20261218-1396bcd8
 
-## 2026-12-18 (T-4) 日本 — 日本央行行长植田和男召开货币政策新闻发布会
+## 2026-12-18 (T-3) 日本 — 日本央行行长植田和男召开货币政策新闻发布会
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-18   tz: CN   kind: other
   note:
@@ -152,7 +144,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 14:30 |
   id: wscn-20261218-20cf0df5
 
-## 2026-12-18 (T-4) 日本 — 日本央行公布利率决议
+## 2026-12-18 (T-3) 日本 — 日本央行公布利率决议
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-18   tz: CN   kind: other
   note:
@@ -160,7 +152,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 12:02 |
   id: wscn-20261218-6f9f0b46
 
-## 2026-12-21 (T-7) 美国 — 美国参议院12月18日休会，MATCH芯片法案表决窗口关闭
+## 2026-12-21 (T-6) 美国 — 美国参议院12月18日休会，MATCH芯片法案表决窗口关闭
 - [-] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-18   tz: US   kind: other
   note:
@@ -168,7 +160,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 12:02 |
   id: wscn-20261218-14dbb420
 
-## 2026-12-22 (T-8) 美国 — 美国Anthropic将于12月21日纳入纳斯达克100指数
+## 2026-12-22 (T-7) 美国 — 美国Anthropic将于12月21日纳入纳斯达克100指数
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-21   tz: US   kind: other
   note:
@@ -176,7 +168,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-21 00:00 |
   id: wscn-20261221-d7f4f0be
 
-## 2026-12-29 (T-15) 中国 — 中国商务部对部分腿式机器人相关物项实施出口管制
+## 2026-12-29 (T-14) 中国 — 中国商务部对部分腿式机器人相关物项实施出口管制
 - [x] keep 🤖   impact: medium   direction: risk
   date: 2026-12-29   tz: CN   kind: other
   note:
@@ -184,7 +176,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-29 12:02 |
   id: wscn-20261229-16043344
 
-## 2027-01-04 (T-21) 美国 — 1月3日：美国第120届国会宣誓就职
+## 2027-01-04 (T-20) 美国 — 1月3日：美国第120届国会宣誓就职
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-03   tz: US   kind: other
   note:
@@ -192,7 +184,7 @@ _更新: 2026-12-14 · 共 23 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-03 12:02 |
   id: wscn-20270103-03b7842e
 
-## 2027-01-18 (T-35) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
+## 2027-01-18 (T-34) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-18   tz: CN   kind: other
   note:

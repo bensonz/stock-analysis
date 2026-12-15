@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-15",
+  "actions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "HOLD",
+      "price": 11.94,
+      "pnl_pct": -1.24,
+      "note": "股份制银行Ⅱ rank126/128 cold、ret5+0.06%极弱但cold_days=2未达≥3机械卖线；持有4日浮亏-1.24%未触-5%止损11.49(距3.77%)、未触-3%三日线。纪律上让止损与冷3日线工作，破11.49或cold_days≥3即出。"
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "price": 5.96,
+      "pnl_pct": 2.94,
+      "note": "电力 rank35/128 hot、ret5+6.02%为正；持有1日浮盈+2.94%未触止损5.5；火电盈利修复+陆丰甲湖湾二期催化未变。"
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "price": 30.53,
+      "pnl_pct": 3.42,
+      "note": "黑色家电 rank104/128 cold但ret5+3.36%为正、cold_days=1未达卖线；持有4日浮盈+3.42%未触止损28.04；家电外销连续7个月增长主线未变，紧盯cold_days≥3。"
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "action": "HOLD",
+      "price": 20.95,
+      "pnl_pct": -0.66,
+      "note": "调味发酵品Ⅱ rank21/128 hot、ret5+7.17%；持有1日浮亏-0.66%未触止损20.04(距4.34%)；Q3净利+60.72%+扩内需主线未变，大豆成本压力为观察项(中信证券12-14)。"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.67,
+      "pnl_pct": 1.49,
+      "note": "电网设备 rank7/128 hot、ret5+8.11%；持有10日浮盈+1.49%未触止损32.45；特高压招标放量+继电器龙头逻辑未变，价格继续修复与基本面背离(h152)。"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.75,
+      "pnl_pct": 5.6,
+      "note": "航运港口 rank114/128 cold但ret5+2.30%为正、cold_days=1未达卖线；持有4日浮盈+5.60%未触止损9.67；收购董矿+融资adding催化未变，紧盯cold_days≥3。"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "price": 9.85,
+      "pnl_pct": 1.86,
+      "note": "电力 rank35/128 hot、ret5+6.02%；持有1日浮盈+1.86%未触止损9.19；核电密集投产催化未变，IV代理50ETF rank13.93%<15%为减分项已按3%仓位执行。"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 16.09,
+      "pnl_pct": 4.62,
+      "note": "调味发酵品Ⅱ rank21/128 hot、ret5+7.17%；持有4日浮盈+4.62%未触止损14.61；扩内需政策+春节备货主线持续，dist_ma10+8.8%为持仓超买记录(不触发Rule 2b)。"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 8,
+    "totalEquity": 967355.36,
+    "dayPnl": 4259.0,
+    "dayReturnPct": 0.44,
+    "totalReturnPct": -3.26,
+    "unrealizedPnl": 7009.0,
+    "realizedPnl": -39653.64,
+    "cashPct": 67.9
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.3919,
+    "up": 1533,
+    "down": 3912,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 31,
+    "limit_downs": 30,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.39:1, 0/3 major indices green, 31 limit-ups / 30 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌带：广度0.39:1(涨1533/跌3912)、跌停30/涨停31、三大指数全绿(上证-0.17%/深成-0.41%/创业板-0.57%)，科创50+0.63%独红(算力/芯片回升)。高位股批量跌停、缩量、英伟达Rubin延期传闻压制PCB/CPO/存储(来源:财联社/新浪财经/xtxg 12-15)；电力3连板、零售/创新药/银行相对抗跌。IV整体中性(avg rank 0.467)，中证500/创业板/科创50 rank 60-65%偏高。机械层判定恐慌硬阻断(f10=30跌停)，禁止新开仓，持现金+持有现有赢家。"
+  }
+}

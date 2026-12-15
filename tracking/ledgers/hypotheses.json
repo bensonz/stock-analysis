@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "hypotheses": [
     {
       "id": "h001",
@@ -4892,7 +4892,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-14",
+      "lastTested": "2026-12-15",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5195,6 +5195,10 @@
           {
             "date": "2026-12-14",
             "detail": "电力板块今日在雨雪冰冻天气+中央经济工作会议'渐进稳妥推进公用事业价格改革'+火电/核电盈利修复三重催化下掀起涨停潮(证券时报/21财经 12-14)，成为防御板块中兼具动量与催化的进攻方向——公用事业从'避险'转'进攻'"
+          },
+          {
+            "date": "2026-12-15",
+            "detail": "持仓板块对齐检查：平安银行(股份制银行cold_days=2)距机械'冷3日卖出'仅差1个交易日；海信视像/青岛港虽在cold band但ret5仍为正(cold_days=1)。冷band且ret5转负时应主动减仓，而非被动等cold_days≥3再卖。"
           }
         ],
         "contradicting": [
@@ -5204,9 +5208,9 @@
           }
         ]
       },
-      "sampleSize": 76,
+      "sampleSize": 77,
       "hitRate": 0.987,
-      "confidence": 0.974,
+      "confidence": 0.975,
       "tags": [
         "sector",
         "exit-rule"
@@ -5221,7 +5225,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-12-11",
+      "lastTested": "2026-12-15",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5492,11 +5496,15 @@
           {
             "date": "2026-12-11",
             "detail": "弱市(0.38:1、0/3指数红)+IV极度恐慌时，机械层允许半仓开新仓，但判断层应默认空仓——今日全部可买候选要么RPS在92-95扩展区无豁免、要么带融资去杠杆/供给压力(神华H股配售折让7.7%)，空仓是对的。"
+          },
+          {
+            "date": "2026-12-15",
+            "detail": "恐慌硬阻断(f10=30跌停, 广度0.39:1, 0/3指数红)再次拦住全部新开仓——即使候选中有电力/调味发酵品等多只hot板块+强基本面标的，机械层硬阻断就是硬阻断。对 h077 的又一次正向验证。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 67,
+      "sampleSize": 68,
       "hitRate": 1.0,
       "confidence": 0.986,
       "tags": [
@@ -7989,9 +7997,9 @@
       "id": "h156",
       "text": "指数全绿（3/3：上证+0.42%、深成+0.73%、创业板+1.61%）但涨跌家数0.74:1（2287涨/3095跌、56涨停/0跌停）是典型'二八分化'窄幅行情——医药/半导体/通信权重拉指数，多数个股下跌。此环境正确动作是持有赢家+保留现金，不强行开新仓。",
       "type": "signal",
-      "status": "validated",
+      "status": "rule",
       "created": "2026-08-13",
-      "lastTested": "2026-12-11",
+      "lastTested": "2026-12-15",
       "mechanism": "指数由大盘权重贡献，breadth为负说明资金高度集中少数板块，此时分散性新开仓胜率低，且易被权重股补跌带崩。",
       "evidence": {
         "supporting": [
@@ -8030,13 +8038,17 @@
           {
             "date": "2026-12-11",
             "detail": "防御轮动软盘(0/3指数红、广度1.18:1)中，热门板块几乎全由RPS>95%过热股构成(美的95.02/伊利97.75/春风动力98.3/服装家纺多只97+)，唯一RPS≤95候选(中炬高新92.91)却是重入+净利-40%。此环境正确动作是持有赢家+保留现金，不强行开新仓(呼应h156窄幅分化行情)。"
+          },
+          {
+            "date": "2026-12-15",
+            "detail": "高标股批量跌停+缩量+科创50独红(算力/芯片回升)是典型'高位股补跌'恐慌形态：上证仅-0.17%但广度0.39:1、30只跌停。指数微跌极具迷惑性，真正杀伤来自持仓中的冷/高位板块个股。与 h156 的二八分化逻辑同源。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 9,
+      "sampleSize": 10,
       "hitRate": 1.0,
-      "confidence": 0.909,
+      "confidence": 0.917,
       "tags": [
         "entry-filter",
         "timing"

@@ -77,12 +77,13 @@
         · … 另有 35 次更早的
 
   ▸ stock_list_fresh  [env]
-      3 次 / 3 天   2026-11-10 … 2026-12-14
+      4 次 / 3 天   2026-11-10 … 2026-12-14   最长连续 2
       改这里: scripts/pricedb refresh_stock_list
       执行:   python3 scripts/pricedb.py stocks && python3 scripts/pricedb.py update
         · 2026-11-10 noon      股票列表未在当日刷新（最后 2026-11-09）
         · 2026-12-08 noon      股票列表未在当日刷新（最后 2026-12-07）
         · 2026-12-14 noon      股票列表未在当日刷新（最后 2026-12-11）
+        · 2026-12-14 afternoon 股票列表未在当日刷新（最后 2026-12-11）
 
 
 ## 已知并接受 (1)

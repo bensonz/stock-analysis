@@ -1,0 +1,250 @@
+## Research Memo — 2026-12-15
+
+### 1. Market Regime — 恐慌带（机械硬阻断）
+
+输入数据已明确：`entry_regime.regime = "panic"`，`hard_block = true`，`allow_new_positions = false`。
+
+关键读数：
+- **广度 0.39:1**（涨1533 / 跌3912），跌停 30 家、涨停 31 家 —— `f10 >= 30` 触发恐慌硬阻断（虽然 ratio 0.39 未跌破 0.35 线，但 f10=30 达标，机械层已给出 `hard_block`）。
+- 三大指数全绿（上证 -0.17%、深成 -0.41%、创业板 -0.57%），0/3 绿；仅科创50 +0.63% 独红（算力/芯片链日内回升，来源：财联社 12-15）。
+- 盘面特征：**高位股批量跌停**（常山北明、大唐电信、红太阳、一鸣食品、桂林旅游、华东重机、证通电子、东信和平、万向德农、会稽山、云鼎科技、信雅达、长虹美菱等，来源：新浪财经博主 12-15 10:30 微博），缩量，叠加英伟达 Rubin Ultra 芯片延期传闻压制 PCB/CPO/存储（来源：xtxg 收评 12-15）。
+- IV：整体中性（avg iv_rank 0.467），但结构分化 —— 50ETF 0.14（低，偏乐观）、300ETF 0.32（中性）、500ETF/科创50/创业板ETF 0.60-0.65（偏高，市场谨慎）。大票 IV 便宜、小票/成长 IV 偏贵。
+
+**结论：机械层权威判定恐慌硬阻断 → `new_positions: []`，不因任何个股优秀而破例。** 这也符合 active learnings h077（硬阻断专门拦住 FOMO 式买入）。
+
+### 2. Sector Analysis — 防御轮动 vs 高位科技补跌
+
+按 `sector_rank`（申万二级等权5日涨幅，asof 2026-12-14）排名：
+
+**Hot（top 5 by 5d）**：酒店餐饮 +16.39%、旅游及景区 +13.13%、电机Ⅱ +10.20%、文娱用品 +10.13%、渔业 +9.09%。电力（rank35, +6.02%）、调味发酵品Ⅱ（rank21, +7.17%）、电网设备（rank7, +8.11%）是持仓主线所在。
+
+**Cold（bottom 5）**：国有大型银行Ⅱ -3.42%、保险Ⅱ -0.85%、股份制银行Ⅱ +0.06%、城商行Ⅱ +0.26%、房屋建设Ⅱ +0.43%。
+
+持仓板块对齐：**5/8 在 hot（top 30%）** —— 电力×2（宝新能源、中国核电）、调味发酵品Ⅱ×2（中炬高新、天味食品）、电网设备×1（宏发股份）；**3/8 在 cold band** —— 平安银行（股份制银行Ⅱ rank126）、海信视像（黑色家电 rank104，ret5 仍 +3.36% 正）、青岛港（航运港口 rank114，ret5 仍 +2.30% 正）。
+
+轮动信号：防御（电力/调味品/银行低吸）接棒，高标科技（PCB/CPO/存储/华为算力/农业/旅游）集中补跌。注意：`market.sectors.top5/bottom5` 是当日1日涨跌（摩托车/电机/燃气领涨），与本规则无关，仅作背景。
+
+### 3. Position Review
+
+| 代码 | 名称 | 板块(rank/n) | PnL | 持有天数 | 决策 |
+|---|---|---|---|---|---|
+| 000001 | 平安银行 | 股份制银行Ⅱ 126/128 cold, cold_days=2 | -1.24% | 4 | **HOLD**（冷3日线未到，紧盯） |
+| 000690 | 宝新能源 | 电力 35/128 hot | +2.94% | 1 | HOLD |
+| 600060 | 海信视像 | 黑色家电 104/128 cold(但ret5+3.36%), cold_days=1 | +3.42% | 4 | HOLD |
+| 600872 | 中炬高新 | 调味发酵品Ⅱ 21/128 hot | -0.66% | 1 | HOLD |
+| 600885 | 宏发股份 | 电网设备 7/128 hot | +1.49% | 10 | HOLD |
+| 601298 | 青岛港 | 航运港口 114/128 cold(但ret5+2.30%), cold_days=1 | +5.60% | 4 | HOLD |
+| 601985 | 中国核电 | 电力 35/128 hot | +1.86% | 1 | HOLD |
+| 603317 | 天味食品 | 调味发酵品Ⅱ 21/128 hot | +4.62% | 4 | HOLD |
+
+**无卖出触发**：无 -5% 止损、无 -3%/3日、无 time stop（最长宏发10日<15）、无 cold_days≥3（平安银行 cold_days=2，asof 12-14）。**无 +10% 止盈抬升**（最高青岛港 +5.60%）。
+
+**需 PM 特别关注**：平安银行 cold_days=2，若 12-16 续冷将触发"冷3日机械卖出"——今日银行逆势走强（青岛银行+3%，来源：xtxg 收评）是1日反弹，不能用来豁免 5日 sector_rank 规则，但可作为"暂缓卖出"的观察信号。中炬高新/平安银行仍在 stop_proximity WATCH（距止损 4.34% / 3.77%）。
+
+### 4. New Entry Candidates — 全部被恐慌硬阻断拦截
+
+即使有候选通过个股门槛，`entry_regime` 已判定 `hard_block`，本轮**不开任何新仓**。策略池 71 只里多数本身也过不了个股关：RPS120>95% 超热（康龙化成 99.78、宁波东力 99.69、福赛科技 99.45、中远海特 99.10、移远通信 99.05）+ 追高（苏泊尔 dist_ma20 +15.6%、福赛科技 dist_ma20 +19.5%）或冷板块（移远通信-通信设备 rank112、成都银行-城商行 rank125）。
+
+### 5. Skip List（简述）
+
+| 代码 | 名称 | 拒绝理由 |
+|---|---|---|
+| 002032 | 苏泊尔 | 恐慌硬阻断 + rps120=96.33超95%上限 + dist_ma5+6.8%/ma10+10.2%/ma20+15.6%追高 |
+| 300759 | 康龙化成 | 恐慌硬阻断 + rps120=99.78 超95%上限 |
+| 002164 | 宁波东力 | 恐慌硬阻断 + rps120=99.69 + dist_ma20+13.5%超12% |
+| 301529 | 福赛科技 | 恐慌硬阻断 + rps120=99.45 + dist_ma5+9.5%/ma20+19.5% |
+| 603236 | 移远通信 | 恐慌硬阻断 + rps120=99.05 + 通信设备 rank112 cold(cold_days=4) |
+| 601838 | 成都银行 | 恐慌硬阻断 + 城商行Ⅱ rank125 cold, ret5+0.26% |
+
+### 6. Learnings
+
+见下方 JSON `new_learnings`。
+
+### 7. Uncertainty Flags
+
+- `sector_rank` asof 为 12-14，今天是 12-15，因此 cold_days 可能滞后一天 —— 平安银行"是否已进入第3个冷日"需以 12-15 收盘的 sector_rank 为准，我按 12-14 快照（cold_days=2）判定 HOLD。
+- 恐慌带中"科创50独红 + 芯片链回升"是否意味着算力方向次日反包，无法从输入数据预判，不构成今天开仓依据。
+
+---
+
+## Fallback JSON Decision
+
+```json
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {"name": "酒店餐饮", "5d_pct": 16.39, "trend": "accelerating"},
+      {"name": "旅游及景区", "5d_pct": 13.13, "trend": "accelerating"},
+      {"name": "电机Ⅱ", "5d_pct": 10.20, "trend": "steady"},
+      {"name": "文娱用品", "5d_pct": 10.13, "trend": "steady"},
+      {"name": "渔业", "5d_pct": 9.09, "trend": "steady"}
+    ],
+    "cold_sectors": [
+      {"name": "国有大型银行Ⅱ", "5d_pct": -3.42, "trend": "deteriorating"},
+      {"name": "保险Ⅱ", "5d_pct": -0.85, "trend": "deteriorating"},
+      {"name": "股份制银行Ⅱ", "5d_pct": 0.06, "trend": "weakening"},
+      {"name": "城商行Ⅱ", "5d_pct": 0.26, "trend": "weakening"},
+      {"name": "房屋建设Ⅱ", "5d_pct": 0.43, "trend": "weakening"}
+    ],
+    "position_alignment": "5/8 positions in hot sectors (top 30%)",
+    "regime": "防御轮动（电力/调味品/电网领涨），高位科技股补跌（PCB/CPO/存储），银行航运转冷"
+  },
+  "position_decisions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "HOLD",
+      "reason": "股份制银行Ⅱ rank126/128 cold、ret5+0.06%极弱但cold_days=2未达≥3机械卖线；持有4日浮亏-1.24%未触-5%止损11.49(距3.77%)、未触-3%三日线。纪律上让止损与冷3日线工作，破11.49或cold_days≥3即出。",
+      "sector_rank": "bottom 3% (126/128, cold, cold_days=2)",
+      "new_stop": null,
+      "pnl_pct": -1.24,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "reason": "电力 rank35/128 hot、ret5+6.02%为正；持有1日浮盈+2.94%未触止损5.5；火电盈利修复+陆丰甲湖湾二期催化未变。",
+      "sector_rank": "top 30% (35/128, hot)",
+      "new_stop": null,
+      "pnl_pct": 2.94,
+      "days_held": 1,
+      "exit_price": null
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "reason": "黑色家电 rank104/128 cold但ret5+3.36%为正、cold_days=1未达卖线；持有4日浮盈+3.42%未触止损28.04；家电外销连续7个月增长主线未变，紧盯cold_days≥3。",
+      "sector_rank": "bottom 30% (104/128, cold, ret5正, cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": 3.42,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱ rank21/128 hot、ret5+7.17%；持有1日浮亏-0.66%未触止损20.04(距4.34%)；Q3净利+60.72%+扩内需主线未变，大豆成本压力为观察项(中信证券12-14)。",
+      "sector_rank": "top 20% (21/128, hot)",
+      "new_stop": null,
+      "pnl_pct": -0.66,
+      "days_held": 1,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备 rank7/128 hot、ret5+8.11%；持有10日浮盈+1.49%未触止损32.45；特高压招标放量+继电器龙头逻辑未变，价格继续修复与基本面背离(h152)。",
+      "sector_rank": "top 10% (7/128, hot)",
+      "new_stop": null,
+      "pnl_pct": 1.49,
+      "days_held": 10,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口 rank114/128 cold但ret5+2.30%为正、cold_days=1未达卖线；持有4日浮盈+5.60%未触止损9.67；收购董矿+融资adding催化未变，紧盯cold_days≥3。",
+      "sector_rank": "bottom 30% (114/128, cold, ret5正, cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": 5.60,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "reason": "电力 rank35/128 hot、ret5+6.02%；持有1日浮盈+1.86%未触止损9.19；核电密集投产催化未变，IV代理50ETF rank13.93%<15%为减分项已按3%仓位执行。",
+      "sector_rank": "top 30% (35/128, hot)",
+      "new_stop": null,
+      "pnl_pct": 1.86,
+      "days_held": 1,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱ rank21/128 hot、ret5+7.17%；持有4日浮盈+4.62%未触止损14.61；扩内需政策+春节备货主线持续，dist_ma10+8.8%为持仓超买记录(不触发Rule 2b)。",
+      "sector_rank": "top 20% (21/128, hot)",
+      "new_stop": null,
+      "pnl_pct": 4.62,
+      "days_held": 4,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "002032",
+      "name": "苏泊尔",
+      "reason": "恐慌硬阻断(f10=30跌停) + rps120=96.33超95%上限 + dist_ma5+6.8%/ma10+10.2%/ma20+15.6%追高",
+      "rps120": 96.33
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "reason": "恐慌硬阻断 + rps120=99.78超95%上限",
+      "rps120": 99.78
+    },
+    {
+      "code": "002164",
+      "name": "宁波东力",
+      "reason": "恐慌硬阻断 + rps120=99.69超95%上限 + dist_ma20+13.5%超12%",
+      "rps120": 99.69
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "恐慌硬阻断 + rps120=99.45 + dist_ma5+9.5%/ma20+19.5%追高",
+      "rps120": 99.45
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "恐慌硬阻断 + rps120=99.05 + 通信设备 rank112 cold(cold_days=4)",
+      "rps120": 99.05
+    },
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "reason": "恐慌硬阻断 + 城商行Ⅱ rank125 cold、ret5+0.26%",
+      "rps120": 94.32
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "恐慌硬阻断(f10=30跌停, 广度0.39:1, 0/3指数红)再次拦住全部新开仓——即使候选中有电力/调味发酵品等多只hot板块+强基本面标的，机械层硬阻断就是硬阻断。对 h077 的又一次正向验证。",
+      "type": "rule",
+      "tags": ["entry-filter", "timing"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h077",
+      "mechanism": "恐慌带的广度破坏(30跌停)意味着系统性风险大于个股alpha，FOMO式买入在此时胜率最低，硬阻断强制保存现金。"
+    },
+    {
+      "text": "高标股批量跌停+缩量+科创50独红(算力/芯片回升)是典型'高位股补跌'恐慌形态：上证仅-0.17%但广度0.39:1、30只跌停。指数微跌极具迷惑性，真正杀伤来自持仓中的冷/高位板块个股。与 h156 的二八分化逻辑同源。",
+      "type": "signal",
+      "tags": ["sector", "timing"],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h156",
+      "mechanism": "权重股(银行/电力/科创50权重)撑住指数，而多数中小市值高标股被集中兑现，指数读数失真。"
+    },
+    {
+      "text": "持仓板块对齐检查：平安银行(股份制银行cold_days=2)距机械'冷3日卖出'仅差1个交易日；海信视像/青岛港虽在cold band但ret5仍为正(cold_days=1)。冷band且ret5转负时应主动减仓，而非被动等cold_days≥3再卖。",
+      "type": "observation",
+      "tags": ["sector", "exit-rule"],
+      "evidence_type": "supporting",
+      "mechanism": "cold_days是滞后确认指标；ret5转负是更早的领先信号，两者结合可提前1-2日离场。"
+    }
+  ],
+  "market_summary": "恐慌带：广度0.39:1(涨1533/跌3912)、跌停30/涨停31、三大指数全绿(上证-0.17%/深成-0.41%/创业板-0.57%)，科创50+0.63%独红(算力/芯片回升)。高位股批量跌停、缩量、英伟达Rubin延期传闻压制PCB/CPO/存储(来源:财联社/新浪财经/xtxg 12-15)；电力3连板、零售/创新药/银行相对抗跌。IV整体中性(avg rank 0.467)，中证500/创业板/科创50 rank 60-65%偏高。机械层判定恐慌硬阻断(f10=30跌停)，禁止新开仓，持现金+持有现有赢家。",
+  "market_sentiment": "bearish",
+  "market_call": "谨慎"
+}
+```
