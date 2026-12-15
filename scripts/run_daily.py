@@ -2792,6 +2792,9 @@ def main():
             "tool_calls": llm_result["tool_calls"],
             "fallback_used": llm_result.get("fallback_used", False),
         }
+        if "cache_creation_input_tokens" in llm_result or "cache_read_input_tokens" in llm_result:
+            llm_meta["cache_creation_input_tokens"] = llm_result.get("cache_creation_input_tokens", 0)
+            llm_meta["cache_read_input_tokens"] = llm_result.get("cache_read_input_tokens", 0)
         (run_dir / "llm_meta.json").write_text(
             json.dumps(llm_meta, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",

@@ -69,8 +69,8 @@ def _read_claude_settings_env(settings_file: Path | None = None) -> dict[str, st
 
 
 def _load_env_defaults() -> None:
-    """Populate missing env vars from Claude settings, then project `.env`."""
-    for source in (_read_claude_settings_env(), _read_env_file()):
+    """Populate missing env vars from project `.env`, then Claude settings."""
+    for source in (_read_env_file(), _read_claude_settings_env()):
         for key, value in source.items():
             os.environ.setdefault(key, value)
 
@@ -626,6 +626,44 @@ def _record_stop(meta: dict | None, stop, label: str) -> None:
         meta["truncated"] = truncated
 
 
+def _serialize_anthropic_content(content) -> list:
+    """Convert SDK response blocks to API-safe dicts for re-sending.
+
+    SDK >=0.84 emits `parsed_output` on streamed ParsedTextBlock (rejected by
+    api.anthropic.com with 400 Extra inputs are not permitted) and `caller` on
+    ToolUseBlock (rejected by Bedrock/relays).
+    """
+    out = []
+    for b in content:
+        if hasattr(b, "model_dump"):
+            try:
+                d = b.model_dump(exclude_none=True)
+            except TypeError:
+                d = b.model_dump()
+        else:
+            d = dict(b) if isinstance(b, dict) else b
+        if isinstance(d, dict):
+            d.pop("parsed_output", None)
+            if d.get("type") == "tool_use":
+                d.pop("caller", None)
+        out.append(d)
+    return out
+
+
+def _anthropic_usage_tokens(usage) -> tuple[int, int, int, int]:
+    """Return (total_input, output, cache_creation, cache_read) from usage.
+
+    With prompt caching enabled, Anthropic's `usage.input_tokens` counts only
+    uncached tokens after the last cache breakpoint; total input processed is
+    input + cache_creation + cache_read.
+    """
+    uncached = getattr(usage, "input_tokens", 0) or 0
+    cache_create = getattr(usage, "cache_creation_input_tokens", None) or 0
+    cache_read = getattr(usage, "cache_read_input_tokens", None) or 0
+    output = getattr(usage, "output_tokens", 0) or 0
+    return uncached + cache_create + cache_read, output, cache_create, cache_read
+
+
 def _run_tool_loop(
     client: anthropic.Anthropic,
     messages: list,
@@ -645,12 +683,15 @@ def _run_tool_loop(
     without exposing them to every pipeline. Executor returning None falls
     through to the global execute_tool dispatch.
 
-    meta, when given, receives the final turn's stop: see _record_stop.
+    meta, when given, receives the final turn's stop (see _record_stop) and
+    prompt-cache token totals when caching is active.
 
     Returns: (final_text, input_tokens, output_tokens, rounds)
     """
     total_input = 0
     total_output = 0
+    total_cache_create = 0
+    total_cache_read = 0
 
     for round_num in range(1, MAX_TOOL_ROUNDS + 1):
         print(f"  {label}round {round_num}...", file=sys.stderr, end="", flush=True)
@@ -659,6 +700,9 @@ def _run_tool_loop(
             model=model,
             max_tokens=max_tokens,
             temperature=temperature,
+            # Automatic prompt caching: each tool round re-sends the ~80-100k
+            # prompt + prior tool results; caching cuts repeat-round input cost.
+            cache_control={"type": "ephemeral"},
             # ANTHROPIC_ONLY_TOOLS (web_screenshot) rides only in this loop:
             # these models are multimodal; the openai loop's (DeepSeek) is not
             # and must never see the tool.
@@ -666,37 +710,32 @@ def _run_tool_loop(
             messages=messages,
         )
 
-        total_input += response.usage.input_tokens
-        total_output += response.usage.output_tokens
+        turn_in, turn_out, turn_cc, turn_cr = _anthropic_usage_tokens(response.usage)
+        total_input += turn_in
+        total_output += turn_out
+        total_cache_create += turn_cc
+        total_cache_read += turn_cr
 
         tool_use_blocks = [b for b in response.content if b.type == "tool_use"]
         text_blocks = [b for b in response.content if b.type == "text"]
 
         if not tool_use_blocks:
             final_text = "\n".join(b.text for b in text_blocks)
-            print(f" done ({total_input}+{total_output} tokens)", file=sys.stderr)
+            cache_note = (
+                f", cache w={total_cache_create} r={total_cache_read}"
+                if (total_cache_create or total_cache_read)
+                else ""
+            )
+            print(f" done ({total_input}+{total_output} tokens{cache_note})", file=sys.stderr)
             _record_stop(meta, getattr(response, "stop_reason", None), label)
-            # Append assistant response to messages for conversation continuity
-            # Convert to dicts to avoid Pydantic serialization issues on re-send
-            content_dicts = []
-            for b in response.content:
-                d = b.model_dump() if hasattr(b, "model_dump") else b
-                if isinstance(d, dict) and d.get("type") == "tool_use":
-                    d.pop("caller", None)
-                content_dicts.append(d)
-            messages.append({"role": "assistant", "content": content_dicts})
+            if meta is not None and (total_cache_create or total_cache_read):
+                meta["cache_creation_input_tokens"] = total_cache_create
+                meta["cache_read_input_tokens"] = total_cache_read
+            messages.append({"role": "assistant", "content": _serialize_anthropic_content(response.content)})
             return final_text, total_input, total_output, round_num
 
         # Execute tool calls
-        # Convert to dicts to avoid Pydantic serialization issues on re-send
-        # Strip 'caller' field — SDK >=0.84 adds it but Bedrock rejects it
-        content_dicts = []
-        for b in response.content:
-            d = b.model_dump() if hasattr(b, "model_dump") else b
-            if isinstance(d, dict) and d.get("type") == "tool_use":
-                d.pop("caller", None)
-            content_dicts.append(d)
-        messages.append({"role": "assistant", "content": content_dicts})
+        messages.append({"role": "assistant", "content": _serialize_anthropic_content(response.content)})
 
         tool_results = []
         for tool_block in tool_use_blocks:
@@ -748,6 +787,9 @@ def _run_tool_loop(
                         final_text = b.text
                         break
             break
+    if meta is not None and (total_cache_create or total_cache_read):
+        meta["cache_creation_input_tokens"] = total_cache_create
+        meta["cache_read_input_tokens"] = total_cache_read
     return final_text, total_input, total_output, MAX_TOOL_ROUNDS
 
 
@@ -768,8 +810,9 @@ def _run_anthropic_text_once(
         messages=messages,
     )
     final_text = "\n".join(getattr(block, "text", "") for block in response.content if getattr(block, "type", "") == "text")
-    print(f" done ({response.usage.input_tokens}+{response.usage.output_tokens} tokens)", file=sys.stderr)
-    return final_text, response.usage.input_tokens, response.usage.output_tokens, 1
+    tin, tout, _, _ = _anthropic_usage_tokens(response.usage)
+    print(f" done ({tin}+{tout} tokens)", file=sys.stderr)
+    return final_text, tin, tout, 1
 
 
 # --- OpenAI tool definitions (parallel to Anthropic TOOLS) ---
@@ -1014,36 +1057,54 @@ def normalize_llm_provider(provider: str | None = None) -> str:
     return normalized
 
 
+ANTHROPIC_OFFICIAL_URL = "https://api.anthropic.com"
+
+
 def _build_anthropic_client() -> anthropic.Anthropic:
-    api_key = _get_env_value("ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY")
-    if not api_key:
-        raise ValueError(
-            "No Anthropic API key found. Set ANTHROPIC_AUTH_TOKEN or ANTHROPIC_API_KEY, "
-            "or provide them in ~/.claude/settings.json."
+    bz_key = _get_env_value("BZ_CLAUDE_API_KEY")
+    if bz_key:
+        # Direct official Anthropic API key: always target api.anthropic.com so
+        # third-party relay settings in ~/.claude/settings.json (or a parent
+        # Claude Code shell) cannot hijack base_url or leak a Bearer token.
+        api_key = bz_key
+        base_url = ANTHROPIC_OFFICIAL_URL
+    else:
+        api_key = _get_env_value("ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY")
+        if not api_key:
+            raise ValueError(
+                "No Anthropic API key found. Set BZ_CLAUDE_API_KEY, ANTHROPIC_AUTH_TOKEN, "
+                "or ANTHROPIC_API_KEY, or provide them in ~/.claude/settings.json."
+            )
+        base_url = _get_env_value(
+            "ANTHROPIC_API_URL",
+            "ANTHROPIC_BASE_URL",
+            default=ANTHROPIC_OFFICIAL_URL,
         )
-    base_url = _get_env_value(
-        "ANTHROPIC_API_URL",
-        "ANTHROPIC_BASE_URL",
-        default="https://api.anthropic.com",
-    )
     proxy = _relay_proxy(base_url)
     if proxy:
-        print(f"[llm_client] Claude relay via proxy {proxy}", file=sys.stderr)
-        return anthropic.Anthropic(base_url=base_url, api_key=api_key,
-                                   http_client=anthropic.DefaultHttpxClient(proxy=proxy))
-    return anthropic.Anthropic(base_url=base_url, api_key=api_key)
+        print(f"[llm_client] Anthropic API ({base_url}) via proxy {proxy}", file=sys.stderr)
+        client = anthropic.Anthropic(
+            base_url=base_url,
+            api_key=api_key,
+            http_client=anthropic.DefaultHttpxClient(proxy=proxy),
+        )
+    else:
+        client = anthropic.Anthropic(base_url=base_url, api_key=api_key)
+    if bz_key and hasattr(client, "auth_token"):
+        # The SDK auto-populates auth_token from os.environ["ANTHROPIC_AUTH_TOKEN"],
+        # which would send a stale relay Authorization: Bearer header alongside X-Api-Key.
+        client.auth_token = None
+    return client
 
 
 def _relay_proxy(base_url: str) -> str | None:
-    """ANTHROPIC_PROXY, if it is set and can reach the Claude relay; else None.
+    """ANTHROPIC_PROXY, if it is set and can reach the Anthropic endpoint; else None.
 
-    2026-11-03: the direct link to the relay (an overseas IP, plain HTTP) was
-    cut for ~54s of every ~110s, and four deep-report runs died on "Connection
-    reset by peer". Through MonoProxy, 40 of 40 calls passed. Only the Claude
-    relay goes through the proxy; DeepSeek and the domestic data sources stay
-    direct. Any HTTP answer through the proxy counts as reachable (the relay
-    answers 401 without a key). A proxy that cannot reach the relay is skipped
-    with a warning, so a dead proxy falls back to the direct path.
+    Only Anthropic traffic goes through ANTHROPIC_PROXY; DeepSeek and domestic
+    data sources stay direct. Any HTTP answer through the proxy counts as
+    reachable (api.anthropic.com returns 404 on /, relays return 401 without a
+    key). A proxy that cannot reach the endpoint is skipped with a warning, so
+    a dead proxy falls back to the direct path.
     """
     proxy = _get_env_value("ANTHROPIC_PROXY")
     if not proxy:
@@ -1052,7 +1113,7 @@ def _relay_proxy(base_url: str) -> str | None:
         requests.get(base_url, proxies={"http": proxy, "https": proxy}, timeout=5)
     except requests.RequestException as e:
         print(f"[llm_client] ⚠️ ANTHROPIC_PROXY {proxy} cannot reach {base_url} "
-              f"({type(e).__name__}) — calling the Claude relay directly", file=sys.stderr)
+              f"({type(e).__name__}) — calling Anthropic directly", file=sys.stderr)
         return None
     return proxy
 
@@ -1408,8 +1469,10 @@ def _call_anthropic_only(
     start_time = time.time()
 
     print("  [Pass 1] Claude analysis...", file=sys.stderr)
+    loop_meta: dict = {}
     pass1_text, in1, out1, rounds1 = _run_tool_loop(
-        client, messages, model, max_tokens, temperature, tool_log, label="P1 "
+        client, messages, model, max_tokens, temperature, tool_log, label="P1 ",
+        meta=loop_meta,
     )
     if output_dir:
         output_dir.mkdir(parents=True, exist_ok=True)
@@ -1439,7 +1502,7 @@ def _call_anthropic_only(
         else:
             print("  WARNING: Claude produced no valid JSON", file=sys.stderr)
 
-    return {
+    result = {
         "text": primary_text,
         "claude_memo": pass1_text,
         "claude_json": claude_json,
@@ -1454,6 +1517,10 @@ def _call_anthropic_only(
         "decision_source": "Claude primary",
         "primary_model": model,
     }
+    if "cache_creation_input_tokens" in loop_meta or "cache_read_input_tokens" in loop_meta:
+        result["cache_creation_input_tokens"] = loop_meta.get("cache_creation_input_tokens", 0)
+        result["cache_read_input_tokens"] = loop_meta.get("cache_read_input_tokens", 0)
+    return result
 
 
 def _call_openai_only(
@@ -1532,8 +1599,10 @@ def _call_hybrid(
     start_time = time.time()
 
     print("  [Pass 1] Claude research...", file=sys.stderr)
+    loop_meta: dict = {}
     pass1_text, in1, out1, rounds1 = _run_tool_loop(
-        client, messages, model, max_tokens, temperature, tool_log, label="P1 "
+        client, messages, model, max_tokens, temperature, tool_log, label="P1 ",
+        meta=loop_meta,
     )
     if output_dir:
         output_dir.mkdir(parents=True, exist_ok=True)
@@ -1616,7 +1685,7 @@ def _call_hybrid(
         else:
             print("  WARNING: Neither GPT nor Claude produced valid JSON", file=sys.stderr)
 
-    return {
+    result = {
         "text": primary_text,
         "claude_memo": pass1_text,
         "claude_json": claude_json,
@@ -1631,6 +1700,10 @@ def _call_hybrid(
         "decision_source": decision_source,
         "primary_model": OPENAI_MODEL if gpt_json else model,
     }
+    if "cache_creation_input_tokens" in loop_meta or "cache_read_input_tokens" in loop_meta:
+        result["cache_creation_input_tokens"] = loop_meta.get("cache_creation_input_tokens", 0)
+        result["cache_read_input_tokens"] = loop_meta.get("cache_read_input_tokens", 0)
+    return result
 
 
 def call_llm(

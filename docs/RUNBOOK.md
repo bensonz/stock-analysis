@@ -119,7 +119,7 @@ python3 scripts/research/deep_report.py 002293 --no-bear      # skip the bear-re
 
 Output lands in `reports/<code>-<name>/` as `<code>-<date>-deep.md` plus a
 `-deep-verify.json` audit trail and a `-deep-bear.md` bear brief; falsifiable
-predictions from the article are appended to the prediction log automatically. Writer defaults to Opus 5.5 (`ANTHROPIC_MODEL` in `.env`; the Claude relay goes through `ANTHROPIC_PROXY` — if every Claude call dies on `Connection reset by peer`, check MonoProxy with `curl -x http://127.0.0.1:8118 -o /dev/null -w '%{http_code}' https://www.google.com`, which should print 200),
+predictions from the article are appended to the prediction log automatically. Writer defaults to Opus 5.5 (`ANTHROPIC_MODEL` + `BZ_CLAUDE_API_KEY` in `.env`, hitting `https://api.anthropic.com` through `ANTHROPIC_PROXY` — if Claude calls fail to connect, check MonoProxy with `curl -x http://127.0.0.1:8118 -o /dev/null -w '%{http_code}' https://api.anthropic.com`, which should print 404),
 verifier to DeepSeek (`--provider` / `--verify-provider` to override; env
 `DEEP_REPORT_PROVIDER` / `DEEP_REPORT_VERIFY_PROVIDER` set defaults).
 
@@ -209,7 +209,7 @@ Failure patterns seen in production, fastest diagnosis first:
 | run failed at Gate 2 (LLM answer invalid, e.g. missing `target`) | `manifest.json` gates | model output, not data — `--run --reuse-phase1` re-asks the LLM on the same data |
 | push failed | — | transient; the commit is local and the next run pushes it |
 | doctor: "股票列表未在当日刷新" | `pricedb.py stocks` | akshare listing endpoint down — run `stocks` then `update` by hand; 3 in a row = look at the code |
-| doctor: "AI 事件分拣失败" | `event_inbox.py triage` | the event-triage LLM call failed or gave invalid judgements; items stay `[ ]` and retry each run. Check `.env` LLM_PROVIDER / OPENAI_*; 3 in a row = fix config or `agents/EVENT_TRIAGE.md` |
+| doctor: "AI 事件分拣失败" | `event_inbox.py triage` | the event-triage LLM call failed or gave invalid judgements; items stay `[ ]` and retry each run. Check `.env` LLM_PROVIDER / BZ_CLAUDE_API_KEY / ANTHROPIC_PROXY (or OPENAI_*); 3 in a row = fix config or `agents/EVENT_TRIAGE.md` |
 | report banner warns "adj factors lag prices" | `pricedb.py factors verify` | factor sync missed — `factors heal`, then `rps` |
 
 ## Choosing upcoming events (the event inbox)

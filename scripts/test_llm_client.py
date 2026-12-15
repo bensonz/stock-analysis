@@ -186,6 +186,7 @@ def test_relay_proxy_that_cannot_reach_the_relay_falls_back_loudly(tmp_path: Pat
 
 def test_build_anthropic_client_routes_only_through_a_working_proxy(tmp_path: Path, monkeypatch):
     _no_env_files(tmp_path, monkeypatch)
+    monkeypatch.delenv("BZ_CLAUDE_API_KEY", raising=False)
     monkeypatch.setenv("ANTHROPIC_AUTH_TOKEN", "k")
     monkeypatch.setenv("ANTHROPIC_BASE_URL", "http://relay.example/api")
     built = []
@@ -198,6 +199,144 @@ def test_build_anthropic_client_routes_only_through_a_working_proxy(tmp_path: Pa
 
     assert "http_client" in built[0] and built[0]["base_url"] == "http://relay.example/api"
     assert "http_client" not in built[1]
+
+
+def test_load_env_defaults_prefers_dotenv_over_claude_settings(tmp_path: Path, monkeypatch):
+    env_file = tmp_path / ".env"
+    env_file.write_text("TEST_PRECEDENCE_A=from_env\nTEST_PRECEDENCE_B=from_env\n", encoding="utf-8")
+    settings_file = tmp_path / "settings.json"
+    settings_file.write_text(
+        '{"env": {"TEST_PRECEDENCE_A": "from_settings", "TEST_PRECEDENCE_C": "from_settings"}}',
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(llm_client, "ENV_FILE", env_file)
+    monkeypatch.setattr(llm_client, "CLAUDE_SETTINGS_FILE", settings_file)
+    monkeypatch.delenv("TEST_PRECEDENCE_A", raising=False)
+    monkeypatch.setenv("TEST_PRECEDENCE_B", "from_process")
+    monkeypatch.delenv("TEST_PRECEDENCE_C", raising=False)
+
+    llm_client._load_env_defaults()
+
+    assert os.environ["TEST_PRECEDENCE_A"] == "from_env"
+    assert os.environ["TEST_PRECEDENCE_B"] == "from_process"
+    assert os.environ["TEST_PRECEDENCE_C"] == "from_settings"
+
+
+def test_build_anthropic_client_uses_bz_key_direct_and_clears_bearer(tmp_path: Path, monkeypatch):
+    _no_env_files(tmp_path, monkeypatch)
+    monkeypatch.setenv("BZ_CLAUDE_API_KEY", "sk-ant-bz-test")
+    monkeypatch.setenv("ANTHROPIC_AUTH_TOKEN", "cr_stale_relay_token")
+    monkeypatch.setenv("ANTHROPIC_BASE_URL", "http://relay.example/api")
+    probed = []
+    monkeypatch.setattr(llm_client, "_relay_proxy", lambda url: probed.append(url) or "http://127.0.0.1:8118")
+
+    client = llm_client._build_anthropic_client()
+    try:
+        assert probed == ["https://api.anthropic.com"]
+        assert str(client.base_url).rstrip("/") == "https://api.anthropic.com"
+        assert client.api_key == "sk-ant-bz-test"
+        assert client.auth_token is None
+        assert client.auth_headers == {"X-Api-Key": "sk-ant-bz-test"}
+    finally:
+        client.close()
+
+
+def test_serialize_anthropic_content_strips_parsed_output_and_caller():
+    class _ParsedText:
+        def model_dump(self, exclude_none=False):
+            d = {"type": "text", "text": "hi", "citations": None, "parsed_output": None}
+            return {k: v for k, v in d.items() if not (exclude_none and v is None)}
+
+    class _ToolUse:
+        def model_dump(self, exclude_none=False):
+            return {"type": "tool_use", "id": "tu_1", "name": "web_search",
+                    "input": {"query": "a"}, "caller": {"type": "direct"}}
+
+    zero_arg = SimpleNamespace(model_dump=lambda: {"type": "text", "text": "ok", "parsed_output": "x"})
+    out = llm_client._serialize_anthropic_content([_ParsedText(), _ToolUse(), zero_arg])
+    assert out == [
+        {"type": "text", "text": "hi"},
+        {"type": "tool_use", "id": "tu_1", "name": "web_search", "input": {"query": "a"}},
+        {"type": "text", "text": "ok"},
+    ]
+
+
+def test_anthropic_tool_loop_caches_and_counts_cached_tokens(monkeypatch):
+    class _TextBlock:
+        type = "text"
+        def __init__(self, text):
+            self.text = text
+        def model_dump(self, exclude_none=False):
+            return {"type": "text", "text": self.text, "parsed_output": None}
+
+    class _ToolBlock:
+        type = "tool_use"
+        id = "tu_1"
+        name = "finance_news"
+        input = {"query": "测试"}
+        def model_dump(self, exclude_none=False):
+            return {"type": "tool_use", "id": self.id, "name": self.name,
+                    "input": self.input, "caller": {"type": "direct"}}
+
+    responses = [
+        SimpleNamespace(
+            content=[_TextBlock("checking"), _ToolBlock()],
+            stop_reason="tool_use",
+            usage=SimpleNamespace(input_tokens=5, output_tokens=20,
+                                  cache_creation_input_tokens=1000, cache_read_input_tokens=0),
+        ),
+        SimpleNamespace(
+            content=[_TextBlock("final answer")],
+            stop_reason="end_turn",
+            usage=SimpleNamespace(input_tokens=10, output_tokens=30,
+                                  cache_creation_input_tokens=50, cache_read_input_tokens=1000),
+        ),
+    ]
+    seen_calls = []
+
+    def fake_create(client, **kw):
+        seen_calls.append({"cache_control": kw.get("cache_control"),
+                           "messages_snapshot": list(kw["messages"])})
+        return responses.pop(0)
+
+    monkeypatch.setattr(llm_client, "_anthropic_messages_create", fake_create)
+    meta = {}
+    tool_log = []
+    messages = [{"role": "user", "content": "big prompt"}]
+    text, tin, tout, rounds = llm_client._run_tool_loop(
+        object(), messages, "claude-opus-5-5", 1000, 0.3, tool_log,
+        tool_executor=lambda name, inp: "news result",
+        meta=meta,
+    )
+
+    assert text == "final answer"
+    assert rounds == 2
+    assert tin == (5 + 1000) + (10 + 50 + 1000)
+    assert tout == 50
+    assert meta["cache_creation_input_tokens"] == 1050
+    assert meta["cache_read_input_tokens"] == 1000
+    assert all(c["cache_control"] == {"type": "ephemeral"} for c in seen_calls)
+    assistant_blocks = seen_calls[1]["messages_snapshot"][1]["content"]
+    assert all("parsed_output" not in b and "caller" not in b for b in assistant_blocks)
+
+
+def test_anthropic_text_once_skips_prompt_caching(monkeypatch):
+    seen = {}
+    resp = SimpleNamespace(
+        content=[SimpleNamespace(type="text", text="ok")],
+        usage=SimpleNamespace(input_tokens=12, output_tokens=3),
+    )
+
+    def fake_create(client, **kw):
+        seen.update(kw)
+        return resp
+
+    monkeypatch.setattr(llm_client, "_anthropic_messages_create", fake_create)
+    text, tin, tout, rounds = llm_client._run_anthropic_text_once(
+        object(), [{"role": "user", "content": "hi"}], "claude-opus-5-5", 100, 0.0
+    )
+    assert (text, tin, tout, rounds) == ("ok", 12, 3, 1)
+    assert "cache_control" not in seen
 
 
 class _FakeStream:
