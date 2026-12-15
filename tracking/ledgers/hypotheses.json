@@ -1302,7 +1302,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-12-14",
+      "lastTested": "2026-12-15",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1797,11 +1797,15 @@
           {
             "date": "2026-12-14",
             "detail": "黑色家电4个交易日从hot(12-10 rank7)滑落至cold(今日rank104)、航运港口(青岛港)同步从hot跌至rank114 cold——持仓行业热度可快速消退，5日动量排名的急速下滑是资金撤离的前兆，需紧盯cold_days≥3机械卖线"
+          },
+          {
+            "date": "2026-12-15",
+            "detail": "行业冷3日卖出纪律再验证：平安银行(股份制银行Ⅱ)虽获融资净买入1.87亿(第一财经12-15)+机构大宗买入(东方财富12-11)，但cold_days=3触发卖出——个股资金面无法对抗板块退潮引力。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 123,
+      "sampleSize": 124,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -5199,6 +5203,10 @@
           {
             "date": "2026-12-15",
             "detail": "持仓板块对齐检查：平安银行(股份制银行cold_days=2)距机械'冷3日卖出'仅差1个交易日；海信视像/青岛港虽在cold band但ret5仍为正(cold_days=1)。冷band且ret5转负时应主动减仓，而非被动等cold_days≥3再卖。"
+          },
+          {
+            "date": "2026-12-15",
+            "detail": "情绪退潮后半程的典型特征：前期翻倍人气股批量跌停(常山北明、证通电子、华东重机、会稽山等,来源:大河财立方/同花顺12-15)而半导体设备/机器人逆势活跃——这是存量资金快速轮动而非增量进场，轮动持续期短，不追。"
           }
         ],
         "contradicting": [
@@ -5208,7 +5216,7 @@
           }
         ]
       },
-      "sampleSize": 77,
+      "sampleSize": 78,
       "hitRate": 0.987,
       "confidence": 0.975,
       "tags": [
@@ -5500,11 +5508,15 @@
           {
             "date": "2026-12-15",
             "detail": "恐慌硬阻断(f10=30跌停, 广度0.39:1, 0/3指数红)再次拦住全部新开仓——即使候选中有电力/调味发酵品等多只hot板块+强基本面标的，机械层硬阻断就是硬阻断。对 h077 的又一次正向验证。"
+          },
+          {
+            "date": "2026-12-15",
+            "detail": "机械恐慌硬阻断再次发挥价值：广度0.66:1(2145涨/3261跌)+跌停42家(f10≥30)触发hard_block，即使半导体设备/机器人局部火热、多只RPS合格候选在手，正确答案仍是new_positions=[]。指数被科创50ETF托住是假象，广度才是真相。"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 68,
+      "sampleSize": 69,
       "hitRate": 1.0,
       "confidence": 0.986,
       "tags": [

@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-15",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1797318353.0691788,
+      "errors": [],
+      "end": 1797318427.9919128,
+      "duration_sec": 74.9
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 6228,
+      "tokens": {
+        "input_tokens": 214742,
+        "output_tokens": 10308
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 144.1,
+      "fallback_used": false,
+      "provider": "openai",
+      "decision_source": "DeepSeek V4 Pro primary",
+      "primary_model": "deepseek-v4-pro"
+    },
+    {
+      "phase": "apply",
+      "start": 1797318572.182833,
+      "actions": [
+        "SELL 000001",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h077 (rule): +1 supporting evidence → hitRate=100%, n=69",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=78",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=124",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-15",
+        "status": "ok",
+        "checked": 8,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 1,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "600872",
+                "name": "中炬高新",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 20.85,
+                "stopLoss": 20.04,
+                "distance_pct": 3.88,
+                "suggestion": "🟠 WATCH — 3.9% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1797318574.1373389,
+      "duration_sec": 2.0
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 600872 — 🟠 WATCH — 3.9% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 221.0
+  }
+}

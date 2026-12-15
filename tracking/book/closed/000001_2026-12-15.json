@@ -1,7 +1,7 @@
 {
   "code": "000001",
   "name": "平安银行",
-  "status": "active",
+  "status": "closed",
   "thesis": "股份制银行Ⅱrank28/128(hot, ret5+0.92%)；RPS120=93.81处92-95扩展区获0风险因子豁免；股价12.09处MA5/10/20下方(回踩未追高, dist_ma20-1.0%)；北向6.2%+12-09创24个月新高12.37。",
   "entryDate": "2026-12-10",
   "entrySlot": "afternoon",
@@ -68,15 +68,25 @@
       "change_pct": -1.24,
       "action": "HOLD",
       "note": "股份制银行Ⅱ rank126/128 cold、ret5+0.06%极弱但cold_days=2未达≥3机械卖线；持有4日浮亏-1.24%未触-5%止损11.49(距3.77%)、未触-3%三日线。纪律上让止损与冷3日线工作，破11.49或cold_days≥3即出。"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "afternoon",
+      "price": 11.91,
+      "change_pct": -1.49,
+      "action": "SELL",
+      "shares": 3100,
+      "note": "股份制银行Ⅱ rank91/128 cold、cold_days=3触发行业冷3日机械卖出纪律——行业引力优先于个股(融资净买入1.87亿、12-11机构大宗买入1668万均未改变板块退潮)。银行板块连续多日主力净流出(证券时报12-14净流出16.14亿)"
     }
   ],
-  "exitDate": null,
-  "exitPrice": null,
-  "exitReason": null,
-  "returnPct": null,
-  "holdingDays": null,
-  "lessonLearned": null,
+  "exitDate": "2026-12-15",
+  "exitPrice": 11.91,
+  "exitReason": "股份制银行Ⅱ rank91/128 cold、cold_days=3触发行业冷3日机械卖出纪律——行业引力优先于个股(融资净买入1.87亿、12-11机构大宗买入1668万均未改变板块退潮)。银行板块连续多日主力净流出(证券时报12-14净流出16.14亿)",
+  "returnPct": -1.49,
+  "holdingDays": 3,
+  "lessonLearned": "",
   "createdAt": "2026-12-10T15:14:16.292051+08:00",
-  "updatedAt": "2026-12-15T11:39:01.818265+08:00",
-  "trackerVersion": "2.1"
+  "updatedAt": "2026-12-15T15:09:33.847886+08:00",
+  "trackerVersion": "2.1",
+  "exitSlot": "afternoon"
 }

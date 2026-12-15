@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-15",
+  "actions": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "action": "SELL",
+      "price": 11.91,
+      "pnl_pct": -1.49,
+      "note": "股份制银行Ⅱ rank91/128 cold、cold_days=3触发行业冷3日机械卖出纪律——行业引力优先于个股(融资净买入1.87亿、12-11机构大宗买入1668万均未改变板块退潮)。银行板块连续多日主力净流出(证券时报12-14净流出16.14亿)"
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "price": 5.92,
+      "pnl_pct": 2.25,
+      "note": "电力 rank23/128 hot、ret5+2.74%为正；持有1日浮盈+2.25%未触止损5.5；火电盈利修复+陆丰甲湖湾二期催化未变"
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "price": 30.55,
+      "pnl_pct": 3.49,
+      "note": "黑色家电 rank114/128 cold、cold_days=2未达≥3机械卖线；持有4日浮盈+3.49%未触止损28.04；家电外销连续7个月增长(财通证券)主线未变。但ret5已转-1.23%、板块4个交易日从hot滑落至cold，紧盯cold_days≥3即卖"
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "action": "HOLD",
+      "price": 20.85,
+      "pnl_pct": -1.14,
+      "note": "调味发酵品Ⅱ rank16/128 hot、ret5+3.47%；持有1日浮亏-1.14%未触止损20.04(距3.88% WATCH)；Q3净利+60.72%+扩内需主线未变"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.59,
+      "pnl_pct": 1.26,
+      "note": "电网设备 rank11/128 hot、ret5+3.79%；持有10日浮盈+1.26%未触止损32.45；继电器全球龙头+特高压招标放量逻辑未变"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.73,
+      "pnl_pct": 5.4,
+      "note": "航运港口 rank66/128 mid、ret5+0.87%为正未cold；持有4日浮盈+5.40%未触止损9.67；收购董矿公司70%股权+融资adding催化未变"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "price": 9.89,
+      "pnl_pct": 2.28,
+      "note": "电力 rank23/128 hot、ret5+2.74%；持有1日浮盈+2.28%未触止损9.19；核电密集投产催化未变(IV代理50ETF rank13.6%<15%已按3%仓位执行)"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.96,
+      "pnl_pct": 3.77,
+      "note": "调味发酵品Ⅱ rank16/128 hot、ret5+3.47%；持有4日浮盈+3.77%未触止损14.61；扩内需政策+春节备货主线持续(dist_ma10+8.8%为持仓超买记录，不触发Rule 2b)"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 7,
+    "totalEquity": 966324.36,
+    "dayPnl": 3383.0,
+    "dayReturnPct": 0.35,
+    "totalReturnPct": -3.37,
+    "unrealizedPnl": 6536.0,
+    "realizedPnl": -40211.64,
+    "cashPct": 71.8
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.6578,
+    "up": 2145,
+    "down": 3261,
+    "positive_indices": [
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [
+      "上证指数"
+    ],
+    "limit_ups": 42,
+    "limit_downs": 42,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.66:1, 2/3 major indices green, 42 limit-ups / 42 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌盘口：广度0.66:1(2145涨/3261跌)、跌停42家≥30触发机械硬阻断，entry_regime=panic、sizing_multiplier=0.0。上证-0.14%/深成+0.21%/创业板+0.28%/科创50+0.80%，指数靠半导体设备、机器人及科创50ETF放量(来源:每经/财联社12-15)托住，但全市场缩量至约1.35万亿、超3900只个股下跌，前期人气龙头批量跌停(常山北明、证通电子、华东重机等,来源:大河财立方12-15)——典型情绪退潮后半程的存量快速轮动。5日行业动量：酒店餐饮/电机/乘用车/摩托车领先，保险/军工电子/IT服务/国有大行垫底(申万二级等权,本地价格库)。IV整体中性偏分化：50ETF rank13.6%(低)、300ETF 35.2%、500ETF 60.7%、科创50 61.0%。结论：持有赢家、保留现金，不新开仓。"
+  }
+}
