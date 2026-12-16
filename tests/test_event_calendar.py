@@ -44,12 +44,45 @@ def test_formulaic_recurring_cn_and_us_events():
     assert "2026-08-31" in by["官方制造业PMI（9:30，当日盘中）"]     # last cal day
     assert "2026-09-01" in by["财新制造业PMI（9:45，当日盘中）"]     # 1st biz day
     assert "2026-09-21" in by["LPR报价"]                            # 20th=Sun → Mon
-    assert "2026-09-04" in by["美国非农就业(NFP)"]                   # 1st Friday
+    assert "2026-09-04" in by["美国非农就业(NFP)"]                   # BLS rule
     assert by["中报披露截止"] == ["2026-08-31"]
     assert by["国庆长假后首个交易日"] == ["2026-10-09"]              # Fri, no roll
     # NFP is US-timed: Friday release impacts the next Monday session
     nfp = [e for e in evs if e["name"] == "美国非农就业(NFP)"][0]
     assert ec.a_share_impact_date(date(2026, 9, 4), nfp["tz"]) == date(2026, 9, 7)
+
+
+# BLS Employment Situation release dates (bls.gov, read 2026-12-16). Left out:
+# the releases the 2025 shutdown delayed (2025-11-20, 2025-12-16, 2026-02-11).
+BLS_NFP_DATES = [
+    "2024-01-05", "2024-02-02", "2024-03-08", "2024-04-05", "2024-05-03",
+    "2024-06-07", "2024-07-05", "2024-08-02", "2024-09-06", "2024-10-04",
+    "2024-11-01", "2024-12-06", "2025-01-10", "2025-02-07", "2025-03-07",
+    "2025-04-04", "2025-05-02", "2025-06-06", "2025-07-03", "2025-08-01",
+    "2025-09-05", "2026-01-09", "2026-03-06", "2026-04-03", "2026-05-08",
+    "2026-06-05", "2026-07-02", "2026-08-07", "2026-09-04", "2026-10-02",
+    "2026-11-06", "2026-12-04", "2027-01-08", "2027-02-05", "2027-03-05",
+    "2027-04-02", "2027-05-07", "2027-06-04", "2027-07-02", "2027-08-06",
+    "2027-09-03", "2027-10-08", "2027-11-05", "2027-12-03",
+]
+
+
+def test_nfp_matches_published_bls_schedule():
+    # the old "1st Friday" rule got 8 of these wrong (2027-01-01, 2027-10-01, ...)
+    evs = ec.formulaic_events(date(2024, 1, 1), date(2027, 12, 31))
+    nfp = {e["date"][:7]: e["date"] for e in evs if e["name"] == "美国非农就业(NFP)"}
+    for d in BLS_NFP_DATES:
+        assert nfp[d[:7]] == d
+
+
+def test_caixin_pmi_avoids_fixed_cn_holidays_on_the_1st():
+    evs = ec.formulaic_events(date(2026, 4, 1), date(2027, 1, 31))
+    got = sorted(e["date"] for e in evs if e["name"] == "财新制造业PMI（9:45，当日盘中）")
+    assert got == ["2026-04-01", "2026-04-30",   # May release before 五一
+                   "2026-06-01", "2026-07-01", "2026-08-03",
+                   "2026-09-01", "2026-09-30",   # Oct release before 国庆
+                   "2026-11-02",                 # S&P embargo 0945 CST 2 Nov
+                   "2026-12-01", "2027-01-04"]   # after 元旦 (Jan 1 = Fri)
 
 
 def test_supportive_events_never_escalate_risk(tmp_path):

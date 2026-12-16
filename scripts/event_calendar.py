@@ -84,6 +84,45 @@ def _last_day_of_month(y: int, m: int) -> _date:
     return nxt - timedelta(days=1)
 
 
+def _nfp_release(y: int, m: int) -> _date:
+    """US Employment Situation (NFP) release date in month (y, m).
+
+    BLS rule: the 3rd Friday after the Sun-Sat week that holds the 12th of
+    the reference month — NOT simply the 1st Friday (that was wrong 8 times
+    in 2024-2027, e.g. 2027-01-01 vs the real 01-08). A January release on
+    Jan 1-3 moves one week later; a Friday Jul 3/4 (holiday) moves to the
+    Thursday. Matches every BLS release 2024-01..2027-12 except those the
+    2025 shutdown delayed (tests/test_event_calendar.py).
+    """
+    ry, rm = (y - 1, 12) if m == 1 else (y, m - 1)
+    d12 = _date(ry, rm, 12)
+    rel = d12 + timedelta(days=(5 - d12.weekday()) % 7 + 20)
+    if rel.month == 1 and rel.day <= 3:
+        rel += timedelta(days=7)
+    elif rel.month == 7 and rel.day in (3, 4):
+        rel -= timedelta(days=1)
+    return rel
+
+
+def _caixin_pmi_dates(y: int, m: int) -> list:
+    """财新 PMI releases that fall in month (y, m).
+
+    1st business day, except around the fixed CN holidays on the 1st. S&P
+    Global publishes BEFORE 五一 and 国庆 (2026-04-30, 2025-09-30,
+    2026-09-30), so the May/Oct release lands on the last weekday of Apr/Sep;
+    after 元旦 it is the next weekday (2027-01-04 in calendar listings). Not
+    exact: Dec-2025 data came out 2025-12-31, because 2026-01-02 was also a
+    holiday and CN holidays beyond the 1st are not modeled (see module doc).
+    """
+    out = [] if m in (5, 10) else [_roll_to_weekday(_date(y, m, 2 if m == 1 else 1))]
+    if m in (4, 9):
+        d = _last_day_of_month(y, m)
+        while d.weekday() >= 5:
+            d -= timedelta(days=1)
+        out.append(d)
+    return out
+
+
 # Fixed-date recurring CN events: (month, day, name, impact, notes)
 _CN_FIXED = [
     (4, 30, "年报+一季报披露截止", "medium", "业绩雷集中引爆窗口；持仓个股若临近披露需单独评估"),
@@ -96,8 +135,8 @@ def formulaic_events(start: _date, end: _date) -> list:
     """Derived recurring events — zero maintenance.
 
     US OpEx (3rd Fri), A-share option expiry (4th Wed), NBS PMI (last
-    calendar day, 9:30 → same session), Caixin PMI (1st business day),
-    LPR fix (20th, rolled to business day), US NFP (1st Friday),
+    calendar day, 9:30 → same session), Caixin PMI (_caixin_pmi_dates),
+    LPR fix (20th, rolled to business day), US NFP (_nfp_release),
     A-share earnings-disclosure deadlines, Golden-Week reopening session.
     """
     out = []
@@ -129,12 +168,13 @@ def formulaic_events(start: _date, end: _date) -> list:
              "（复测: scripts/research/index_event_study.py --expiry-study）")
         _add(_last_day_of_month(y, m), "CN", "官方制造业PMI（9:30，当日盘中）",
              "macro_release", "medium", "增长脉搏读数——A股实际交易的国内数据")
-        _add(_roll_to_weekday(_date(y, m, 1)), "CN", "财新制造业PMI（9:45，当日盘中）",
-             "macro_release", "low", "官方PMI的民企/出口侧补充")
+        for d in _caixin_pmi_dates(y, m):
+            _add(d, "CN", "财新制造业PMI（9:45，当日盘中）",
+                 "macro_release", "low", "官方PMI的民企/出口侧补充")
         _add(_roll_to_weekday(_date(y, m, 20)), "CN", "LPR报价",
              "cb_rate", "low", "通常已被MLF预告；意外调降=政策信号事件")
-        _add(_nth_weekday(y, m, 4, 1), "US", "美国非农就业(NFP)",
-             "macro_release", "medium", "联储路径预期的主要输入；周五盘后→影响下周一A股")
+        _add(_nfp_release(y, m), "US", "美国非农就业(NFP)",
+             "macro_release", "medium", "联储路径预期的主要输入；美东8:30（A股收盘后）→影响下一A股交易日")
         for mm, dd, name, impact, notes in _CN_FIXED:
             if mm == m:
                 _add(_date(y, mm, dd), "CN", name, "disclosure_deadline",
