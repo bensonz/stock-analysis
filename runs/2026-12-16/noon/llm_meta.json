@@ -1,0 +1,100 @@
+{
+  "provider": "anthropic",
+  "primary_model": "claude-opus-5-5",
+  "decision_source": "Claude primary",
+  "input_tokens": 595824,
+  "output_tokens": 9443,
+  "rounds": 4,
+  "duration_sec": 103.6,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=A股+12月16日+午评+通信设备+创业板",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=中炬高新+最新消息+12月",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=海信视像+黑色家电+12月16日",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=陕西煤业+煤价+12月+2026",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=宏发股份+继电器+12月",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "中炬高新"
+      },
+      "result_length": 2082
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "陕西煤业"
+      },
+      "result_length": 2161
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "海信视像"
+      },
+      "result_length": 2136
+    },
+    {
+      "pass": "P1",
+      "round": 3,
+      "tool": "finance_news",
+      "input": {
+        "query": "午评"
+      },
+      "result_length": 2433
+    }
+  ],
+  "fallback_used": false,
+  "cache_creation_input_tokens": 157646,
+  "cache_read_input_tokens": 438168
+}

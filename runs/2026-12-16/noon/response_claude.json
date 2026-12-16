@@ -1,0 +1,235 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "酒店餐饮",
+        "5d_pct": 8.44,
+        "trend": "今日1日-4.05%，可能见顶"
+      },
+      {
+        "name": "电机Ⅱ",
+        "5d_pct": 7.88,
+        "trend": "accelerating"
+      },
+      {
+        "name": "旅游及景区",
+        "5d_pct": 5.85,
+        "trend": "今日1日-3.97%，回落"
+      },
+      {
+        "name": "乘用车",
+        "5d_pct": 5.51,
+        "trend": "steady"
+      },
+      {
+        "name": "摩托车及其他",
+        "5d_pct": 4.98,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "保险Ⅱ",
+        "5d_pct": -4.31,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "军工电子Ⅱ",
+        "5d_pct": -3.3,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "5d_pct": -3.26,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "航天装备Ⅱ",
+        "5d_pct": -2.92,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": -2.39,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "5/7 positions in hot sectors (青岛港mid, 海信视像cold 2日)",
+    "regime": "消费/汽车链5日领先，但今日酒店旅游大跌、通信设备/元件反弹，疑似消费→科技一日轮动；广度0.73:1弱市"
+  },
+  "position_decisions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "reason": "电力rank23/128 hot、ret5+2.74%；持有2日浮盈+0.86%，未触止损5.50",
+      "sector_rank": "23/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.86,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "HOLD",
+      "reason": "黑色家电rank114/128 cold、cold_days=2，未到≥3卖线；浮盈+0.85%，未触止损28.04；今日-2.55%回吐，明日若cold_days=3立即机械卖出",
+      "sector_rank": "114/128 cold",
+      "new_stop": null,
+      "pnl_pct": 0.85,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "600872",
+      "name": "中炬高新",
+      "action": "SELL",
+      "reason": "持有2日浮亏-2.84%，距前3日-3%卖线(20.46)仅0.03元；stop_proximity WARNING距止损2.2%(h024主动处理)；今日-1.73%弱于同板块天味-0.44%；大豆成本占比>20%、Q3毛利率环比-2.5pcts(中信证券12-14,人民财讯)",
+      "sector_rank": "16/128 hot",
+      "new_stop": null,
+      "pnl_pct": -2.84,
+      "days_held": 2,
+      "exit_price": 20.49
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "reason": "电网设备rank11/128 hot、ret5+3.79%；持有10日浮盈+2.37%，未触止损32.45；第15日若<3%按时间止损卖出",
+      "sector_rank": "11/128 hot",
+      "new_stop": null,
+      "pnl_pct": 2.37,
+      "days_held": 10,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank66/128 mid、ret5+0.87%；持有4日浮盈+5.50%，未触止损9.67；margin deleveraging(chg5 -12.12%)为观察项",
+      "sector_rank": "66/128 mid",
+      "new_stop": null,
+      "pnl_pct": 5.5,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "reason": "电力rank23/128 hot；持有2日浮盈+1.65%，未触止损9.19",
+      "sector_rank": "23/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.65,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱ rank16/128 hot、ret5+3.47%；持有4日浮盈+3.32%，未触止损14.61",
+      "sector_rank": "16/128 hot",
+      "new_stop": null,
+      "pnl_pct": 3.32,
+      "days_held": 4,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "reason": "唯一通过板块/RPS/均线门槛的标的(煤炭rank31 hot、RPS93.91靠0风险豁免、dist_ma10 +2.1%)，但弱市0.5×叠加50ETF IV 12.52%减半，实际仓位过小；Q3净利-28%催化弱；12-15大宗折价4.36%(东方财富Choice)",
+      "rps120": 93.91
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "reason": "RPS93.26处扩展区，但板块rank31非top10%且有1个风险因子(抛压)，不获豁免",
+      "rps120": 93.26
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "reason": "RPS93.48处扩展区，板块非top10%且有偿债风险因子，不获豁免",
+      "rps120": 93.48
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "RPS93.57处扩展区不获豁免；12-02刚以时间止损卖出，重入缺乏新理由",
+      "rps120": 93.57
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "reason": "RPS120 95.2超过95%上限",
+      "rps120": 95.2
+    },
+    {
+      "code": "002563",
+      "name": "森马服饰",
+      "reason": "RPS120 95.01超过95%上限",
+      "rps120": 95.01
+    },
+    {
+      "code": "600256",
+      "name": "广汇能源",
+      "reason": "dist_ma5 +7.1%/ma10 +11.6%/ma20 +16.8%，追高(Rule 2b)；板块mid",
+      "rps120": 94.83
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "城商行Ⅱ rank94 cold、冷3日",
+      "rps120": 94.98
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank107 cold",
+      "rps120": 92.93
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "reason": "铁路公路rank50 mid，不在top30%",
+      "rps120": 89.77
+    },
+    {
+      "code": "002216",
+      "name": "三全食品",
+      "reason": "食品加工rank81 mid；margin deleveraging",
+      "rps120": 86.07
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "弱市(广度<1)新开仓头3日最容易触及-3%卖线：中炬高新12-14开仓，第2日即-2.84%。弱市开仓应要求更强的相对强度确认，或等指数与个股的背离结束",
+      "type": "observation",
+      "tags": [
+        "timing",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h144",
+      "mechanism": "指数由权重股拉升、多数个股下跌时，新仓缺乏广度支撑，容易被二八分化拖累"
+    },
+    {
+      "text": "板块hot标签可在2-4个交易日内反转(黑色家电rank7→114、酒店餐饮5日rank1今日-4.05%)，hot板块持仓需每日盯ret5和rank变化方向，而非只看band",
+      "type": "heuristic",
+      "tags": [
+        "sector",
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "缩量市场里热点快速轮动，5日排名对短线资金迁移反应滞后"
+    }
+  ],
+  "market_summary": "广度0.73:1偏弱(2273涨/3119跌，30涨停/21跌停)，3/3指数收红(创业板+1.83%)，指数强个股弱的二八分化；entry_regime weak 0.5×。Hot sectors(5日)：酒店餐饮+8.44%、电机Ⅱ+7.88%、旅游及景区+5.85%、乘用车+5.51%、摩托车+4.98%；Cold：保险Ⅱ-4.31%、军工电子Ⅱ-3.30%、IT服务Ⅱ-3.26%、航天装备Ⅱ-2.92%、国有大行-2.39%。今日酒店/旅游大跌、通信设备/元件反弹，疑似一日轮动。持仓板块对齐5/7。IV：50ETF 12.52%偏低(需减半)，创业板64.9%/科创50 60.7%偏高，整体中性45.4%。决策：主动卖出中炬高新(贴近前3日-3%卖线)，海信视像cold 2日紧盯，不开新仓。",
+  "market_sentiment": "neutral",
+  "market_call": "观望"
+}
