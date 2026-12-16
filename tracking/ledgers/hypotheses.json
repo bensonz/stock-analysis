@@ -5211,6 +5211,10 @@
           {
             "date": "2026-12-16",
             "detail": "板块hot标签可在2-4个交易日内反转(黑色家电rank7→114、酒店餐饮5日rank1今日-4.05%)，hot板块持仓需每日盯ret5和rank变化方向，而非只看band"
+          },
+          {
+            "date": "2026-12-16",
+            "detail": "海信视像所在黑色家电约4个交易日由rank7 hot滑至cold_days=3，高位板块入场后需预设cold退出路径，浮盈仅+1.12%即被板块规则带出"
           }
         ],
         "contradicting": [
@@ -5220,9 +5224,9 @@
           }
         ]
       },
-      "sampleSize": 79,
-      "hitRate": 0.987,
-      "confidence": 0.975,
+      "sampleSize": 80,
+      "hitRate": 0.988,
+      "confidence": 0.976,
       "tags": [
         "sector",
         "exit-rule"
@@ -5237,7 +5241,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-12-15",
+      "lastTested": "2026-12-16",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5516,11 +5520,15 @@
           {
             "date": "2026-12-15",
             "detail": "机械恐慌硬阻断再次发挥价值：广度0.66:1(2145涨/3261跌)+跌停42家(f10≥30)触发hard_block，即使半导体设备/机器人局部火热、多只RPS合格候选在手，正确答案仍是new_positions=[]。指数被科创50ETF托住是假象，广度才是真相。"
+          },
+          {
+            "date": "2026-12-16",
+            "detail": "跌停数≥30可单独触发panic硬阻断，即使涨跌比0.38略高于0.35阈值；指数(创业板+1.29%)上涨不能掩盖普跌"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 69,
+      "sampleSize": 70,
       "hitRate": 1.0,
       "confidence": 0.986,
       "tags": [

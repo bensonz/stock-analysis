@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-16",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1797404738.195217,
+      "errors": [],
+      "end": 1797404798.091159,
+      "duration_sec": 59.9
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 6660,
+      "tokens": {
+        "input_tokens": 415823,
+        "output_tokens": 6934
+      },
+      "rounds": 3,
+      "tool_calls_count": 7,
+      "duration_sec": 65.1,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1797404863.7730129,
+      "actions": [
+        "SELL 600060",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h077 (rule): +1 supporting evidence → hitRate=100%, n=70",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=80",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-16",
+        "status": "ok",
+        "checked": 6,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "end": 1797404865.389618,
+      "duration_sec": 1.6
+    }
+  ],
+  "validation_errors": [],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 126.6
+  }
+}

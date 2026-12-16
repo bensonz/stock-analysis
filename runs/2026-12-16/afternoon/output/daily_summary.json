@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "actions": [
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "action": "SELL",
+      "price": 29.85,
+      "pnl_pct": 1.12,
+      "note": "黑色家电rank116/128 cold、cold_days=3，触发行业冷3日机械卖出（板块引力优先，浮盈+1.12%不改变决策）；近期仅股东会/关联交易常规公告(东方财富)，无扭转催化"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 34.8,
+      "pnl_pct": 1.87,
+      "note": "电网设备rank26/128 hot、ret5+2.67%；浮盈+1.87%未触止损32.45；持有10日，第15日(约12-23)若<3%按时间止损卖出"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.62,
+      "pnl_pct": 4.32,
+      "note": "航运港口rank98/128 cold但cold_days=1、ret5+0.12%为正；浮盈+4.32%未触止损9.67；董矿70%股权收购待12-29临时股东会(海报新闻/证券日报)催化未变；融资chg5-12.12%持续deleveraging为观察项，cold_days≥3即卖"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.79,
+      "pnl_pct": 2.67,
+      "note": "调味发酵品Ⅱrank16/128 hot、ret5+3.32%；浮盈+2.67%未触止损14.61；扩内需主线未变"
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "price": 5.83,
+      "pnl_pct": 0.69,
+      "note": "电力rank32/128 hot、ret5+2.16%；浮盈+0.69%，距前3日-3%线(5.62)与止损5.50均有空间"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "price": 9.75,
+      "pnl_pct": 0.83,
+      "note": "电力rank32/128 hot；浮盈+0.83%，距前3日-3%线(9.38)与止损9.19均有空间"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 5,
+    "totalEquity": 963486.36,
+    "dayPnl": -1526.0,
+    "dayReturnPct": -0.16,
+    "totalReturnPct": -3.65,
+    "unrealizedPnl": 4388.0,
+    "realizedPnl": -40901.64,
+    "cashPct": 78.72
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.3836,
+    "up": 1513,
+    "down": 3944,
+    "positive_indices": [
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [
+      "上证指数"
+    ],
+    "limit_ups": 35,
+    "limit_downs": 37,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.38:1, 2/3 major indices green, 35 limit-ups / 37 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌盘面：涨跌比0.38:1，35涨停/37跌停(跌停≥30)，entry_regime=panic硬阻断新仓。上证-0.15%、深成+0.32%、创业板+1.29%，权重撑指数、个股普跌(跌0-2%档2959家)。热门板块前5：电机Ⅱ+6.86%、摩托车+6.47%、小家电+5.51%、电池+5.36%、自动化设备+5.34%；冷门板块后5：渔业-4.25%、保险Ⅱ-3.20%、IT服务Ⅱ-2.83%、房屋建设Ⅱ-2.38%、军工电子Ⅱ-2.31%。持仓4/6在热门板块；海信视像黑色家电cold_days=3机械卖出，青岛港航运港口冷区第1日观察。IV整体中性(均值0.442)，50ETF IV rank 13%偏低。今日不开新仓，持有其余5只。"
+  }
+}
