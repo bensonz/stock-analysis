@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1797491137.153376,
+      "errors": [],
+      "end": 1797491193.90113,
+      "duration_sec": 56.7
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 9266,
+      "tokens": {
+        "input_tokens": 436281,
+        "output_tokens": 10347
+      },
+      "rounds": 3,
+      "tool_calls_count": 9,
+      "duration_sec": 97.7,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1797491292.146388,
+      "actions": [
+        "SELL 600885",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h152 (rule): +1 supporting evidence → hitRate=90%, n=10",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=81",
+        "Hypothesis: Updated h151 (rule): +1 supporting evidence → hitRate=100%, n=48",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-17",
+        "status": "ok",
+        "checked": 6,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 1,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000690",
+                "name": "宝新能源",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 5.76,
+                "stopLoss": 5.5,
+                "distance_pct": 4.51,
+                "suggestion": "🟠 WATCH — 4.5% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1797491293.6740868,
+      "duration_sec": 1.5
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 000690 — 🟠 WATCH — 4.5% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 155.9
+  }
+}

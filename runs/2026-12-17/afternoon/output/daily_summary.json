@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-17",
+  "actions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "price": 5.76,
+      "pnl_pct": -0.52,
+      "note": "电力rank34/128 hot、ret5+0.76%；浮亏-0.52%，未触前3日-3%线5.62及止损5.50；融资转adding"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "SELL",
+      "price": 33.16,
+      "pnl_pct": -2.93,
+      "note": "今日-4.71%，浮亏-2.93%，距止损32.45仅2.14%(stop_proximity WARNING)，按h024主动处理；持有11日，第15日需回到+3%(约35.18)概率低；外资增持(证券时报12-17)与目标价空间20.69%(21世纪12-17)仍未扭转价格背离(h152)，价格是真理"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.2,
+      "pnl_pct": 0.38,
+      "note": "今日新开仓；煤炭开采rank10/128 hot、ret5+2.70%；浮盈+0.38%，止损27.64"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.65,
+      "pnl_pct": 4.62,
+      "note": "航运港口rank67/128 mid，cold_days已归零；浮盈+4.62%未触止损9.67；董矿70%股权收购待12-29股东会(海报新闻12-10)；融资chg5-18.35%减杠杆为观察项"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "price": 9.7,
+      "pnl_pct": 0.31,
+      "note": "电力rank34/128 hot；浮盈+0.31%，距前3日-3%线9.38与止损9.19均有空间"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.39,
+      "pnl_pct": 0.07,
+      "note": "调味发酵品Ⅱrank88/128 mid(距cold线仅2名)、ret5-1.25%，今日-2.53%；浮盈+0.07%未触止损14.61；主动ETF新进(南方财经12-16)；cold_days≥3即机械卖出"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 5,
+    "totalEquity": 959277.36,
+    "dayPnl": -1552.0,
+    "dayReturnPct": -0.16,
+    "totalReturnPct": -4.07,
+    "unrealizedPnl": 1779.0,
+    "realizedPnl": -42501.64,
+    "cashPct": 83.69
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "balanced",
+    "breadth_ratio": 1.0424,
+    "up": 2726,
+    "down": 2615,
+    "positive_indices": [
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [
+      "上证指数"
+    ],
+    "limit_ups": 50,
+    "limit_downs": 25,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime balanced: breadth 1.04:1, 2/3 major indices green, 50 limit-ups / 25 limit-downs. Allow normal sizing."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "Breadth 1.04:1(2726涨/2615跌)，50涨停/25跌停，涨跌分布集中在±2%内，分化行情；深成+0.07%、创业板+0.31%、上证-0.17%，regime balanced(系数1.0)。IV：50ETF 15.98%正常，500ETF/创业板/科创偏高(60-66%)，整体中性0.4956。Hot sectors (top 5): 电机Ⅱ+7.38%、摩托车+5.58%、自动化设备+4.46%、小家电+4.21%、汽车零部件+4.12%。Cold sectors (bottom 5): 渔业-6.87%、旅游及景区-5.99%、房屋建设Ⅱ-5.23%、医疗美容-4.88%、白酒Ⅱ-4.67%。Position sector alignment: 4/6 positions in hot sectors。操作：宏发股份止损WARNING且持续背离，主动卖出；其余持有，盯紧天味食品所在行业(rank88)；不开新仓，唯一合规候选中国神华因风险叠加及煤炭集中而跳过。"
+  }
+}

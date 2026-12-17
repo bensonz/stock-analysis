@@ -1,7 +1,7 @@
 {
   "code": "600885",
   "name": "宏发股份",
-  "status": "active",
+  "status": "closed",
   "thesis": "电网设备 rank32/128(hot, ret5 +11.34%)，继电器全球龙头，RPS120=89.82处80-92甜点区，0风险因子，股价贴MA20未超买(dist_ma20 -0.1%)，新能源车/储能/AIDC/集成四维需求+特高压招标放量驱动；因h152价格背离疑虑按moderate仓位而非strong",
   "entryDate": "2026-12-02",
   "entrySlot": "afternoon",
@@ -196,15 +196,25 @@
       "change_pct": -1.29,
       "action": "HOLD",
       "note": "电网设备rank26/128 hot；今日-3.10%浮亏-1.29%，距止损32.45仅3.77%(stop_proximity WATCH)；外资持股升至27.674%(证券时报12-17)、目标价涨幅20.69%(21世纪12-17)但h152价格背离持续，不放宽止损，第15日(约12-23)<3%即时间止损"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "afternoon",
+      "price": 33.16,
+      "change_pct": -2.93,
+      "action": "SELL",
+      "shares": 1600,
+      "note": "今日-4.71%，浮亏-2.93%，距止损32.45仅2.14%(stop_proximity WARNING)，按h024主动处理；持有11日，第15日需回到+3%(约35.18)概率低；外资增持(证券时报12-17)与目标价空间20.69%(21世纪12-17)仍未扭转价格背离(h152)，价格是真理"
     }
   ],
-  "exitDate": null,
-  "exitPrice": null,
-  "exitReason": null,
-  "returnPct": null,
-  "holdingDays": null,
-  "lessonLearned": null,
+  "exitDate": "2026-12-17",
+  "exitPrice": 33.16,
+  "exitReason": "今日-4.71%，浮亏-2.93%，距止损32.45仅2.14%(stop_proximity WARNING)，按h024主动处理；持有11日，第15日需回到+3%(约35.18)概率低；外资增持(证券时报12-17)与目标价空间20.69%(21世纪12-17)仍未扭转价格背离(h152)，价格是真理",
+  "returnPct": -2.93,
+  "holdingDays": 11,
+  "lessonLearned": "",
   "createdAt": "2026-12-02T15:11:03.144452+08:00",
-  "updatedAt": "2026-12-17T11:38:13.350010+08:00",
-  "trackerVersion": "2.1"
+  "updatedAt": "2026-12-17T15:08:13.402400+08:00",
+  "trackerVersion": "2.1",
+  "exitSlot": "afternoon"
 }

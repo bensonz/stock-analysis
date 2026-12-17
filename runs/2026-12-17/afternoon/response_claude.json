@@ -1,0 +1,257 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "电机Ⅱ",
+        "5d_pct": 7.38,
+        "trend": "accelerating"
+      },
+      {
+        "name": "摩托车及其他",
+        "5d_pct": 5.58,
+        "trend": "steady"
+      },
+      {
+        "name": "自动化设备",
+        "5d_pct": 4.46,
+        "trend": "steady"
+      },
+      {
+        "name": "小家电",
+        "5d_pct": 4.21,
+        "trend": "steady"
+      },
+      {
+        "name": "汽车零部件",
+        "5d_pct": 4.12,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "渔业",
+        "5d_pct": -6.87,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "旅游及景区",
+        "5d_pct": -5.99,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "房屋建设Ⅱ",
+        "5d_pct": -5.23,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "医疗美容",
+        "5d_pct": -4.88,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "白酒Ⅱ",
+        "5d_pct": -4.67,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "4/6 positions in hot sectors (电力x2、电网设备、煤炭开采)；青岛港(航运港口67)与天味食品(调味发酵品Ⅱ88)处mid",
+    "regime": "制造/汽车链/家电领涨，煤炭能源中偏强，白酒/旅游/金融持续偏冷；热门板块个股RPS多>95被封顶"
+  },
+  "position_decisions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "reason": "电力rank34/128 hot、ret5+0.76%；浮亏-0.52%，未触前3日-3%线5.62及止损5.50；融资转adding",
+      "sector_rank": "34/128 hot",
+      "new_stop": null,
+      "pnl_pct": -0.52,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "SELL",
+      "reason": "今日-4.71%，浮亏-2.93%，距止损32.45仅2.14%(stop_proximity WARNING)，按h024主动处理；持有11日，第15日需回到+3%(约35.18)概率低；外资增持(证券时报12-17)与目标价空间20.69%(21世纪12-17)仍未扭转价格背离(h152)，价格是真理",
+      "sector_rank": "24/128 hot",
+      "new_stop": null,
+      "pnl_pct": -2.93,
+      "days_held": 11,
+      "exit_price": 33.16
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "今日新开仓；煤炭开采rank10/128 hot、ret5+2.70%；浮盈+0.38%，止损27.64",
+      "sector_rank": "10/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.38,
+      "days_held": 0,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank67/128 mid，cold_days已归零；浮盈+4.62%未触止损9.67；董矿70%股权收购待12-29股东会(海报新闻12-10)；融资chg5-18.35%减杠杆为观察项",
+      "sector_rank": "67/128 mid",
+      "new_stop": null,
+      "pnl_pct": 4.62,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "reason": "电力rank34/128 hot；浮盈+0.31%，距前3日-3%线9.38与止损9.19均有空间",
+      "sector_rank": "34/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.31,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank88/128 mid(距cold线仅2名)、ret5-1.25%，今日-2.53%；浮盈+0.07%未触止损14.61；主动ETF新进(南方财经12-16)；cold_days≥3即机械卖出",
+      "sector_rank": "88/128 mid",
+      "new_stop": null,
+      "pnl_pct": 0.07,
+      "days_held": 5,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "reason": "唯一全部通过门槛的候选(煤炭开采rank10 top10%、RPS扩展区获豁免、MA距离合规)，但融资deleveraging、配售新H股稀释、11-27抛压记录、与刚开仓的陕西煤业同板块集中、广度仅1.04:1，风险叠加，跳过",
+      "rps120": 94.87
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "RPS120处92-95扩展区，但电力rank34不在top10%、有1个风险因子、Q3净利-17%，不满足任何豁免条件；融资deleveraging",
+      "rps120": 93.82
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "reason": "RPS120处扩展区，电力非top10%且有1个风险因子(偿债)，不满足豁免",
+      "rps120": 93.36
+    },
+    {
+      "code": "600323",
+      "name": "瀚蓝环境",
+      "reason": "环境治理rank47 mid，非hot",
+      "rps120": 93.93
+    },
+    {
+      "code": "603713",
+      "name": "密尔克卫",
+      "reason": "物流rank77 mid",
+      "rps120": 94.23
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "城商行Ⅱrank86 mid、ret5-1.14%",
+      "rps120": 95.0
+    },
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "reason": "城商行Ⅱrank86 mid",
+      "rps120": 94.02
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "reason": "国有大型银行Ⅱ cold(cold_days=5)",
+      "rps120": 94.59
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电cold，cold_days=4；12-16刚因行业冷门3日离场",
+      "rps120": 94.28
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank68 mid",
+      "rps120": 92.59
+    },
+    {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "reason": "中药Ⅱrank66 mid",
+      "rps120": 93.38
+    },
+    {
+      "code": "603766",
+      "name": "隆鑫通用",
+      "reason": "摩托车rank2 hot、VCP QUALITY，但RPS120=98.66超过95封顶(h151)",
+      "rps120": 98.66
+    },
+    {
+      "code": "002032",
+      "name": "苏泊尔",
+      "reason": "小家电rank4 hot，但RPS120=97.51超过95封顶",
+      "rps120": 97.51
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "RPS120=99.6超封顶，且dist_ma10 9.2%、dist_ma20 16.5%追高",
+      "rps120": 99.6
+    },
+    {
+      "code": "002164",
+      "name": "宁波东力",
+      "reason": "RPS120=99.74超封顶",
+      "rps120": 99.74
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "宏发股份再次验证h152：外资持股升至27.674%、目标价空间20.69%等利好持续出现，股价却单日-4.71%逼近止损——利好与价格背离持续超过10日时，应在止损WARNING时主动离场",
+      "type": "heuristic",
+      "tags": [
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h152",
+      "mechanism": "持续背离说明边际卖方(获利盘/调仓)压过基本面买方，利好已被定价"
+    },
+    {
+      "text": "行业排名单日可能剧烈跳变(调味发酵品Ⅱ从16名跌到88名)，处于mid档的持仓也要每日跟踪cold_days，不能把前一日的hot当作缓冲",
+      "type": "observation",
+      "tags": [
+        "sector",
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "等权5日涨幅窗口滚动时，掉出窗口的大涨日会造成排名断崖"
+    },
+    {
+      "text": "热门板块(电机/摩托车/小家电/汽车零部件)的策略池候选RPS120集中在97-99.7，95封顶规则让强板块当日无可买标的——此时宁可持现金，也不降级去买mid板块的股票",
+      "type": "rule",
+      "tags": [
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "动量拥挤区均值回归风险高"
+    }
+  ],
+  "market_summary": "Breadth 1.04:1(2726涨/2615跌)，50涨停/25跌停，涨跌分布集中在±2%内，分化行情；深成+0.07%、创业板+0.31%、上证-0.17%，regime balanced(系数1.0)。IV：50ETF 15.98%正常，500ETF/创业板/科创偏高(60-66%)，整体中性0.4956。Hot sectors (top 5): 电机Ⅱ+7.38%、摩托车+5.58%、自动化设备+4.46%、小家电+4.21%、汽车零部件+4.12%。Cold sectors (bottom 5): 渔业-6.87%、旅游及景区-5.99%、房屋建设Ⅱ-5.23%、医疗美容-4.88%、白酒Ⅱ-4.67%。Position sector alignment: 4/6 positions in hot sectors。操作：宏发股份止损WARNING且持续背离，主动卖出；其余持有，盯紧天味食品所在行业(rank88)；不开新仓，唯一合规候选中国神华因风险叠加及煤炭集中而跳过。",
+  "market_sentiment": "neutral",
+  "market_call": "谨慎"
+}
