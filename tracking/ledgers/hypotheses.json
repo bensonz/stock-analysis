@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "hypotheses": [
     {
       "id": "h001",
@@ -7882,7 +7882,7 @@
       "type": "observation",
       "status": "validated",
       "created": "2026-08-11",
-      "lastTested": "2026-12-08",
+      "lastTested": "2026-12-17",
       "mechanism": "当优质基本面无法推动股价上涨时，往往意味着资金在别处或有未知风险被定价，止损纪律保护资本。",
       "evidence": {
         "supporting": [
@@ -7913,6 +7913,10 @@
           {
             "date": "2026-12-08",
             "detail": "宏发股份电网设备板块自入场rank32(hot,ret5+11.34%)滑至rank80(mid,ret5-4.05%)，5个交易日价格持平(-0.03%)——价格与基本面(外资持股27.39%、订单饱满，证券时报12-08)持续背离，h152继续验证；但无硬触发(cold<3日/未破止损)故持有而非主观离场"
+          },
+          {
+            "date": "2026-12-17",
+            "detail": "宏发股份再现外资增持+目标价上调而股价单日-3.10%，基本面利好不能转化为价格，继续以时间止损而非thesis决定去留"
           }
         ],
         "contradicting": [
@@ -7922,9 +7926,9 @@
           }
         ]
       },
-      "sampleSize": 8,
-      "hitRate": 0.875,
-      "confidence": 0.8,
+      "sampleSize": 9,
+      "hitRate": 0.889,
+      "confidence": 0.818,
       "tags": [
         "exit-rule",
         "timing"
@@ -10603,6 +10607,35 @@
       "tags": [
         "timing",
         "entry-filter"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h240",
+      "text": "煤炭开采ret20仅+0.36%而ret5+4.48%，属于新启动板块；对此类板块中dist_ma5≈0的龙头，弱市可按0.5x半仓试单，并按事件驱动(季节性煤价)缩短持有预期",
+      "type": "heuristic",
+      "status": "observation",
+      "created": "2026-12-17",
+      "lastTested": "2026-12-17",
+      "mechanism": "季节性供需错配驱动的板块行情持续性取决于寒潮/煤价，龙头未偏离均线时风险收益比优于追已扩展的个股",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-17",
+            "detail": "煤炭开采ret20仅+0.36%而ret5+4.48%，属于新启动板块；对此类板块中dist_ma5≈0的龙头，弱市可按0.5x半仓试单，并按事件驱动(季节性煤价)缩短持有预期"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "sector",
+        "entry-filter",
+        "position-sizing"
       ],
       "parentRule": null,
       "retiredDate": null,

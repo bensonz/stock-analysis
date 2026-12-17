@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-17",
+  "actions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "price": 5.8,
+      "pnl_pct": 0.17,
+      "note": "电力rank32/128 hot、ret5+2.16%；浮盈+0.17%，距前3日-3%线5.62与止损5.50均有空间"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "action": "HOLD",
+      "price": 33.72,
+      "pnl_pct": -1.29,
+      "note": "电网设备rank26/128 hot；今日-3.10%浮亏-1.29%，距止损32.45仅3.77%(stop_proximity WATCH)；外资持股升至27.674%(证券时报12-17)、目标价涨幅20.69%(21世纪12-17)但h152价格背离持续，不放宽止损，第15日(约12-23)<3%即时间止损"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.63,
+      "pnl_pct": 4.42,
+      "note": "航运港口rank98/128 cold但cold_days=1、ret5+0.12%为正；浮盈+4.42%未触止损9.67；融资deleveraging为观察项，cold_days≥3即机械卖出"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "price": 9.64,
+      "pnl_pct": -0.31,
+      "note": "电力rank32/128 hot；浮亏-0.31%，距前3日-3%线9.38与止损9.19(4.67%, WATCH)仍有空间"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.64,
+      "pnl_pct": 1.69,
+      "note": "调味发酵品Ⅱrank16/128 hot、ret5+3.32%；浮盈+1.69%未触止损14.61；扩内需主线未变"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "OPEN",
+      "price": 29.09,
+      "note": "煤炭开采rank8/128(top10%, ret5+4.48%, ret20+0.36%新启动)动力煤龙头；RPS120=94.68扩展区(板块top10%+0风险因子双重豁免)；dist_ma5 0.0%/ma10+1.9%/ma20+3.7%未追高；融资adding；弱市0.5x将6%降至3%"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 960936.36,
+    "dayPnl": -2550.0,
+    "dayReturnPct": -0.27,
+    "totalReturnPct": -3.91,
+    "unrealizedPnl": 1838.0,
+    "realizedPnl": -40901.64,
+    "cashPct": 78.02
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "weak",
+    "breadth_ratio": 0.9951,
+    "up": 2632,
+    "down": 2645,
+    "positive_indices": [
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [
+      "上证指数"
+    ],
+    "limit_ups": 39,
+    "limit_downs": 20,
+    "sizing_multiplier": 0.5,
+    "hard_block": false,
+    "reason": "Entry regime weak: breadth 1.00:1, 2/3 major indices green, 39 limit-ups / 20 limit-downs. Allow entries only with 50% sizing."
+  },
+  "newPositions": [
+    {
+      "code": "601225",
+      "name": "陕西煤业"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "Breadth 0.995:1偏弱(2632涨/2645跌，39涨停/20跌停)，分布集中在±2%窄幅震荡；上证-0.12%、深成+0.16%、创业板+0.20%；entry_regime=weak，0.5x仓位。IV整体中性(avg rank 48.9%)，50ETF 16.6%。Hot sectors (top 5): 电机Ⅱ+6.86%、摩托车+6.47%、小家电+5.51%、电池+5.36%、自动化设备+5.34%(煤炭开采#8 +4.48%，寒潮推升煤价，上证报12-17)。Cold sectors (bottom 5): 渔业-4.25%、保险Ⅱ-3.20%、IT服务Ⅱ-2.83%、房屋建设Ⅱ-2.38%、军工电子Ⅱ-2.31%。Position sector alignment: 4/5 positions in hot sectors。持仓全部HOLD(宏发距止损3.77%重点盯防)；新开仅陕西煤业3%小仓。"
+  }
+}

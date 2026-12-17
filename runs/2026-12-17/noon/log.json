@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-17",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1797478527.4877172,
+      "errors": [],
+      "end": 1797478598.569081,
+      "duration_sec": 71.1
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8587,
+      "tokens": {
+        "input_tokens": 590841,
+        "output_tokens": 9848
+      },
+      "rounds": 4,
+      "tool_calls_count": 9,
+      "duration_sec": 93.3,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1797478692.402924,
+      "actions": [
+        "SIZE THROTTLE 601225: 3% -> 1.5% (regime=weak)",
+        "OPEN 601225 @ 29.09",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Created h240 (observation): 煤炭开采ret20仅+0.36%而ret5+4.48%，属于新启动板块；对此类板块中dist_ma5≈0的龙头，弱市可按0.5x半仓试单，并按事件驱动(季节性煤...",
+        "Hypothesis: Updated h152 (validated): +1 supporting evidence → hitRate=89%, n=9",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-17",
+        "status": "ok",
+        "checked": 5,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 3,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "600885",
+                "name": "宏发股份",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 33.72,
+                "stopLoss": 32.45,
+                "distance_pct": 3.77,
+                "suggestion": "🟠 WATCH — 3.8% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "601225",
+                "name": "陕西煤业",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 29.09,
+                "stopLoss": 27.64,
+                "distance_pct": 4.98,
+                "suggestion": "🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "601985",
+                "name": "中国核电",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 9.64,
+                "stopLoss": 9.19,
+                "distance_pct": 4.67,
+                "suggestion": "🟠 WATCH — 4.7% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1797478693.902648,
+      "duration_sec": 1.5
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 600885 — 🟠 WATCH — 3.8% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 601225 — 🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 601985 — 🟠 WATCH — 4.7% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 165.89999999999998
+  }
+}
