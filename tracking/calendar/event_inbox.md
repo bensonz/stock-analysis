@@ -14,33 +14,9 @@
 > `date`、`tz` (US=影响其后第一个A股交易日 / CN=当日)、`kind`、`note`。不要改 `ai:`、`src:` 和 `id:` 三行（🤖 可留可删）。
 > 标题日期 = A股影响日，由 date+tz 推算，重写时刷新。规则与局限: docs/EVENT_INBOX/DECISIONS.md
 
-_更新: 2026-12-17 · 共 11 条 · 待定 0 条_
+_更新: 2026-12-18 · 共 8 条 · 待定 0 条_
 
-## 2026-12-17 (T-0) 欧元区 — 欧元区欧央行拉加德任内最后一次记者会
-- [-] keep 🤖   impact: medium   direction: two_sided
-  date: 2026-12-17   tz: CN   kind: other
-  note:
-  ai: 跳过 · medium/two_sided · 拉加德任内最后一次记者会，但欧央行利率决议已在日历中，此为重复事件（deepseek-v4-pro，2026-12-14）
-  src: wallstreetcn imp=4 北京 2026-12-17 21:45 |
-  id: wscn-20261217-28606cb3
-
-## 2026-12-17 (T-0) 欧元区 — 欧元区欧洲央行存款便利利率
-- [x] keep 🤖   impact: medium   direction: two_sided
-  date: 2026-12-17   tz: CN   kind: macro_release
-  note:
-  ai: 保留 · medium/two_sided · 欧央行利率决议影响全球流动性与风险偏好，对A股有间接但系统性影响（deepseek-v4-pro，2026-12-11）
-  src: wallstreetcn imp=4 北京 2026-12-17 21:15 | https://wallstreetcn.com/calendar/EA192060/overview
-  id: wscn-20261217-EA192060
-
-## 2026-12-17 (T-0) 英国 — 英国央行政策利率
-- [-] keep 🤖   impact: low   direction: two_sided
-  date: 2026-12-17   tz: CN   kind: macro_release
-  note:
-  ai: 跳过 · low/two_sided · 英国央行决议对A股传导有限，非系统性重要经济体（deepseek-v4-pro，2026-12-11）
-  src: wallstreetcn imp=4 北京 2026-12-17 20:00 | https://wallstreetcn.com/calendar/UK191670/overview
-  id: wscn-20261217-UK191670
-
-## 2026-12-18 (T-1) 美国 — 美国美光发布2027财年第一财季业绩
+## 2026-12-18 (T-0) 美国 — 美国美光发布2027财年第一财季业绩
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-17   tz: US   kind: other
   note:
@@ -48,7 +24,7 @@ _更新: 2026-12-17 · 共 11 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 05:00 |
   id: wscn-20261218-1396bcd8
 
-## 2026-12-18 (T-1) 日本 — 日本央行行长植田和男召开货币政策新闻发布会
+## 2026-12-18 (T-0) 日本 — 日本央行行长植田和男召开货币政策新闻发布会
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-18   tz: CN   kind: other
   note:
@@ -56,7 +32,7 @@ _更新: 2026-12-17 · 共 11 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 14:30 |
   id: wscn-20261218-20cf0df5
 
-## 2026-12-18 (T-1) 日本 — 日本央行公布利率决议
+## 2026-12-18 (T-0) 日本 — 日本央行公布利率决议
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-18   tz: CN   kind: other
   note:
@@ -64,7 +40,7 @@ _更新: 2026-12-17 · 共 11 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 12:02 |
   id: wscn-20261218-6f9f0b46
 
-## 2026-12-21 (T-4) 美国 — 美国参议院12月18日休会，MATCH芯片法案表决窗口关闭
+## 2026-12-21 (T-3) 美国 — 美国参议院12月18日休会，MATCH芯片法案表决窗口关闭
 - [-] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-18   tz: US   kind: other
   note:
@@ -72,7 +48,7 @@ _更新: 2026-12-17 · 共 11 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-18 12:02 |
   id: wscn-20261218-14dbb420
 
-## 2026-12-22 (T-5) 美国 — 美国Anthropic将于12月21日纳入纳斯达克100指数
+## 2026-12-22 (T-4) 美国 — 美国Anthropic将于12月21日纳入纳斯达克100指数
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2026-12-21   tz: US   kind: other
   note:
@@ -80,7 +56,7 @@ _更新: 2026-12-17 · 共 11 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-21 00:00 |
   id: wscn-20261221-d7f4f0be
 
-## 2026-12-29 (T-12) 中国 — 中国商务部对部分腿式机器人相关物项实施出口管制
+## 2026-12-29 (T-11) 中国 — 中国商务部对部分腿式机器人相关物项实施出口管制
 - [x] keep 🤖   impact: medium   direction: risk
   date: 2026-12-29   tz: CN   kind: other
   note:
@@ -88,7 +64,7 @@ _更新: 2026-12-17 · 共 11 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-29 12:02 |
   id: wscn-20261229-16043344
 
-## 2027-01-04 (T-18) 美国 — 1月3日：美国第120届国会宣誓就职
+## 2027-01-04 (T-17) 美国 — 1月3日：美国第120届国会宣誓就职
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-03   tz: US   kind: other
   note:
@@ -96,7 +72,7 @@ _更新: 2026-12-17 · 共 11 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-03 12:02 |
   id: wscn-20270103-03b7842e
 
-## 2027-01-18 (T-32) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
+## 2027-01-18 (T-31) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-18   tz: CN   kind: other
   note:

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-18",
+  "actions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "price": 5.84,
+      "pnl_pct": 0.86,
+      "note": "电力rank34/128 hot、ret5+0.76%；浮盈+0.86%，未触止损5.50；融资转adding"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.21,
+      "pnl_pct": 0.41,
+      "note": "煤炭开采rank10/128 hot、ret5+2.70%；新仓第1日浮盈+0.41%，前3日-3%线约28.22、止损27.64"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.79,
+      "pnl_pct": 5.99,
+      "note": "航运港口rank67/128 mid、cold_days=0；浮盈+5.99%，未到+10%上移止损线(约11.20)；融资deleveraging为观察项"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "price": 9.63,
+      "pnl_pct": -0.41,
+      "note": "电力rank34/128 hot；浮亏-0.41%，距止损9.19为4.57%(stop_proximity WATCH)；核电零碳电力证书政策落地(网易新闻/财通证券12-18)；融资deleveraging"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.46,
+      "pnl_pct": 0.52,
+      "note": "调味发酵品Ⅱrank88/128 mid、ret5-1.25%、cold_days=0，距cold线仅2名；浮盈+0.52%未触止损14.61；主动ETF新进(南方财经12-16)；cold_days≥3即机械卖出"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 5,
+    "totalEquity": 960488.36,
+    "dayPnl": 1211.0,
+    "dayReturnPct": 0.13,
+    "totalReturnPct": -3.95,
+    "unrealizedPnl": 2990.0,
+    "realizedPnl": -42501.64,
+    "cashPct": 83.58
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "balanced",
+    "breadth_ratio": 1.1448,
+    "up": 2814,
+    "down": 2458,
+    "positive_indices": [
+      "上证指数"
+    ],
+    "negative_indices": [
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 48,
+    "limit_downs": 14,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime balanced: breadth 1.14:1, 1/3 major indices green, 48 limit-ups / 14 limit-downs. Allow normal sizing."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "宽度1.14:1，48只涨停/14只跌停，涨跌分布集中在r0_2/f0_2，窄幅震荡；只有上证收红(1/3)，entry_regime为balanced、仓位系数1.0。午盘大消费、海南自贸港、红利板块走强，光通信高开低走(澎湃新闻)。Hot sectors (top 5): 电机Ⅱ+7.38%、摩托车+5.58%、自动化设备+4.46%、小家电+4.21%、汽车零部件+4.12%。Cold sectors (bottom 5): 渔业-6.87%、旅游及景区-5.99%、房屋建设Ⅱ-5.23%、医疗美容-4.88%、白酒Ⅱ-4.67%。Position sector alignment: 3/5 positions in hot sectors。IV：50ETF IV Rank 11%(偏低)，500ETF/创业板53-58%，整体中性。热门板块候选RPS全部高于95，唯一过门槛的中国神华因均线偏弱、H股配售供给、与陕西煤业重叠而跳过；5只持仓全部持有，今日不开新仓。"
+  }
+}

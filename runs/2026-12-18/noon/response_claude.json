@@ -1,0 +1,194 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "电机Ⅱ",
+        "5d_pct": 7.38,
+        "trend": "accelerating"
+      },
+      {
+        "name": "摩托车及其他",
+        "5d_pct": 5.58,
+        "trend": "steady"
+      },
+      {
+        "name": "自动化设备",
+        "5d_pct": 4.46,
+        "trend": "steady"
+      },
+      {
+        "name": "小家电",
+        "5d_pct": 4.21,
+        "trend": "steady"
+      },
+      {
+        "name": "汽车零部件",
+        "5d_pct": 4.12,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "渔业",
+        "5d_pct": -6.87,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "旅游及景区",
+        "5d_pct": -5.99,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "房屋建设Ⅱ",
+        "5d_pct": -5.23,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "医疗美容",
+        "5d_pct": -4.88,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "白酒Ⅱ",
+        "5d_pct": -4.67,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "3/5 positions in hot sectors (电力x2、煤炭开采)；青岛港、天味食品处mid",
+    "regime": "制造/家电链5日领涨；今日资金偏防御红利+大消费，冷门板块超跌反弹"
+  },
+  "position_decisions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "HOLD",
+      "reason": "电力rank34/128 hot、ret5+0.76%；浮盈+0.86%，未触止损5.50；融资转adding",
+      "sector_rank": "34/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.86,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "煤炭开采rank10/128 hot、ret5+2.70%；新仓第1日浮盈+0.41%，前3日-3%线约28.22、止损27.64",
+      "sector_rank": "10/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.41,
+      "days_held": 1,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank67/128 mid、cold_days=0；浮盈+5.99%，未到+10%上移止损线(约11.20)；融资deleveraging为观察项",
+      "sector_rank": "67/128 mid",
+      "new_stop": null,
+      "pnl_pct": 5.99,
+      "days_held": 6,
+      "exit_price": null
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "HOLD",
+      "reason": "电力rank34/128 hot；浮亏-0.41%，距止损9.19为4.57%(stop_proximity WATCH)；核电零碳电力证书政策落地(网易新闻/财通证券12-18)；融资deleveraging",
+      "sector_rank": "34/128 hot",
+      "new_stop": null,
+      "pnl_pct": -0.41,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank88/128 mid、ret5-1.25%、cold_days=0，距cold线仅2名；浮盈+0.52%未触止损14.61；主动ETF新进(南方财经12-16)；cold_days≥3即机械卖出",
+      "sector_rank": "88/128 mid",
+      "new_stop": null,
+      "pnl_pct": 0.52,
+      "days_held": 6,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "reason": "煤炭rank10 top10%、RPS扩展区可豁免，但MA5(50.11)<MA20(50.40)排列偏弱、RPS20仅78、有配售新H股公告(供给)、融资deleveraging、50ETF IV Rank 11%减半，且已持陕西煤业同板块，弱宽度下不加",
+      "rps120": 94.87
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "reason": "RPS 93.36扩展区，电力rank34非top10%且有1风险因子，不满足豁免",
+      "rps120": 93.36
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "RPS 93.82扩展区不满足豁免；前三季度净利-17%",
+      "rps120": 93.82
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "城商行Ⅱ rank86 mid、ret5-1.14%，不符Rule 1",
+      "rps120": 95.0
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "reason": "国有大型银行Ⅱ rank112 cold、cold_days=5",
+      "rps120": 94.59
+    },
+    {
+      "code": "603766",
+      "name": "隆鑫通用",
+      "reason": "板块rank2但RPS120 98.66>95封顶",
+      "rps120": 98.66
+    },
+    {
+      "code": "002032",
+      "name": "苏泊尔",
+      "reason": "小家电rank4但RPS120 97.51>95封顶",
+      "rps120": 97.51
+    },
+    {
+      "code": "002014",
+      "name": "永新股份",
+      "reason": "包装印刷rank18 hot但RPS120 95.09>95封顶",
+      "rps120": 95.09
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "1日涨幅榜前列(旅游/渔业/林业)恰是5日排名倒数，属超跌反弹；入场判断只用sector_rank的5日排名，不追1日热点",
+      "type": "heuristic",
+      "tags": [
+        "sector",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h019",
+      "mechanism": "冷门板块单日反弹多为空头回补，缺乏持续资金"
+    },
+    {
+      "text": "RPS扩展区豁免只代表可以买，不代表应该买；MA5低于MA20或有股本供给事件(配售)时应否决",
+      "type": "rule",
+      "tags": [
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h151",
+      "mechanism": "短期均线排列弱+新增供给会削弱动量延续"
+    }
+  ],
+  "market_summary": "宽度1.14:1，48只涨停/14只跌停，涨跌分布集中在r0_2/f0_2，窄幅震荡；只有上证收红(1/3)，entry_regime为balanced、仓位系数1.0。午盘大消费、海南自贸港、红利板块走强，光通信高开低走(澎湃新闻)。Hot sectors (top 5): 电机Ⅱ+7.38%、摩托车+5.58%、自动化设备+4.46%、小家电+4.21%、汽车零部件+4.12%。Cold sectors (bottom 5): 渔业-6.87%、旅游及景区-5.99%、房屋建设Ⅱ-5.23%、医疗美容-4.88%、白酒Ⅱ-4.67%。Position sector alignment: 3/5 positions in hot sectors。IV：50ETF IV Rank 11%(偏低)，500ETF/创业板53-58%，整体中性。热门板块候选RPS全部高于95，唯一过门槛的中国神华因均线偏弱、H股配售供给、与陕西煤业重叠而跳过；5只持仓全部持有，今日不开新仓。",
+  "market_sentiment": "neutral",
+  "market_call": "观望"
+}
