@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-18",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1797577553.4473941,
+      "errors": [],
+      "end": 1797577618.5231318,
+      "duration_sec": 65.1
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8115,
+      "tokens": {
+        "input_tokens": 278236,
+        "output_tokens": 9103
+      },
+      "rounds": 2,
+      "tool_calls_count": 6,
+      "duration_sec": 87.2,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1797577706.185513,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h156 (rule): +1 supporting evidence → hitRate=100%, n=11",
+        "Hypothesis: Updated h152 (rule): +1 supporting evidence → hitRate=91%, n=11",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-18",
+        "status": "ok",
+        "checked": 5,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 1,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "601985",
+                "name": "中国核电",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 9.62,
+                "stopLoss": 9.19,
+                "distance_pct": 4.47,
+                "suggestion": "🟠 WATCH — 4.5% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1797577707.694357,
+      "duration_sec": 1.5
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 601985 — 🟠 WATCH — 4.5% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 153.8
+  }
+}
