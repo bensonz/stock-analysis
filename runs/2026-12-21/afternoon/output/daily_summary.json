@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-21",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 13.89,
+      "pnl_pct": -0.43,
+      "note": "今日新开仓，铁路公路rank49/128 mid、ret5+0.33%；浮亏-0.43%，止损13.25未触及（距4.6%）"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 28.79,
+      "pnl_pct": -1.03,
+      "note": "煤炭开采rank42/128 mid、ret5+0.68%；浮亏-1.03%，前3日-3%线约28.22、止损27.64未触及；今日随煤炭下挫-2.21%，融资deleveraging，跌破28.22即卖"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.68,
+      "pnl_pct": 4.91,
+      "note": "航运港口rank55/128 mid、ret5+0.12%；浮盈+4.91%，未到+10%保本线（约11.20）；融资deleveraging为观察项"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.4,
+      "pnl_pct": 0.13,
+      "note": "调味发酵品Ⅱrank118/128 cold、cold_days=2、ret5-3.66%，未满3日暂持；浮盈+0.13%，止损14.61未触；下一交易日cold_days≥3即机械卖出"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "OPEN",
+      "price": 35.91,
+      "note": "计算机设备rank7/128(top 5.5%, ret5+3.74%, ret20+17.77%)科技主线；RPS120=91.08甜点区；dist_ma5+0.3%/ma10+1.1%/ma20+3.1%贴均线；0风险因子；IV代理500ETF深39%正常"
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "OPEN",
+      "price": 9.81,
+      "note": "医疗器械rank34/128 hot（ret5+1.32%）；RPS120=86.53甜点区；dist_ma5+0.1%/ma10+1.1%/ma20+3.7%；强势市场小仓试探"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 957656.36,
+    "dayPnl": -1387.0,
+    "dayReturnPct": -0.14,
+    "totalReturnPct": -4.23,
+    "unrealizedPnl": 1822.0,
+    "realizedPnl": -44165.64,
+    "cashPct": 79.42
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 6.0747,
+    "up": 4714,
+    "down": 776,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 92,
+    "limit_downs": 19,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 6.07:1, 3/3 major indices green, 92 limit-ups / 19 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [
+    {
+      "code": "002415",
+      "name": "海康威视"
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "大盘普涨：涨跌比6.07:1，涨停92/跌停19，上证+0.12%、深成+1.03%、创业板+1.15%全红，系统给满仓位（1.0）。热门（5日）：电机Ⅱ+5.91%、软件开发+5.50%、医疗服务+4.85%、消费电子+4.81%、自动化设备+3.99%；冷门：渔业-9.27%、养殖业-5.33%、医疗美容-4.91%、房屋建设Ⅱ-4.62%、酒店餐饮-4.35%。持仓板块对齐：0/4在热门区。软件开发盘中涨超7%、十余股封板（南方财经网/界面新闻12-21），美参议院通过芯片出口管制法案（东方财富Choice）。IV均值33.6%中性，50ETF仅5.9%，大盘蓝筹仓位减半。天味食品板块cold_days=2预警。新开海康威视6%、三鑫医疗3%。"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "电机Ⅱ",
+        "5d_pct": 5.91,
+        "trend": "steady"
+      },
+      {
+        "name": "软件开发",
+        "5d_pct": 5.5,
+        "trend": "accelerating"
+      },
+      {
+        "name": "医疗服务",
+        "5d_pct": 4.85,
+        "trend": "accelerating"
+      },
+      {
+        "name": "消费电子",
+        "5d_pct": 4.81,
+        "trend": "steady"
+      },
+      {
+        "name": "自动化设备",
+        "5d_pct": 3.99,
+        "trend": "steady"
+      },
+      {
+        "name": "计算机设备",
+        "5d_pct": 3.74,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "渔业",
+        "5d_pct": -9.27,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "养殖业",
+        "5d_pct": -5.33,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "医疗美容",
+        "5d_pct": -4.91,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "房屋建设Ⅱ",
+        "5d_pct": -4.62,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "酒店餐饮",
+        "5d_pct": -4.35,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "0/4 positions in hot sectors（3只中游、1只冷区cold_days=2）",
+    "regime": "科技/TMT领涨持续（软件开发、计算机设备20日+17%），食品饮料、银行、电力等防御板块退潮"
+  },
+  "position_decisions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "今日新开仓，铁路公路rank49/128 mid、ret5+0.33%；浮亏-0.43%，止损13.25未触及（距4.6%）",
+      "sector_rank": "49/128 mid",
+      "new_stop": null,
+      "pnl_pct": -0.43,
+      "days_held": 0,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "煤炭开采rank42/128 mid、ret5+0.68%；浮亏-1.03%，前3日-3%线约28.22、止损27.64未触及；今日随煤炭下挫-2.21%，融资deleveraging，跌破28.22即卖",
+      "sector_rank": "42/128 mid",
+      "new_stop": null,
+      "pnl_pct": -1.03,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank55/128 mid、ret5+0.12%；浮盈+4.91%，未到+10%保本线（约11.20）；融资deleveraging为观察项",
+      "sector_rank": "55/128 mid",
+      "new_stop": null,
+      "pnl_pct": 4.91,
+      "days_held": 7,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank118/128 cold、cold_days=2、ret5-3.66%，未满3日暂持；浮盈+0.13%，止损14.61未触；下一交易日cold_days≥3即机械卖出",
+      "sector_rank": "118/128 cold (cold_days=2)",
+      "new_stop": null,
+      "pnl_pct": 0.13,
+      "days_held": 7,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "entry_price": 35.91,
+      "allocation_pct": 6,
+      "stop": 34.11,
+      "target": 40.0,
+      "thesis": "计算机设备rank7/128(top 5.5%, ret5+3.74%, ret20+17.77%)科技主线；RPS120=91.08甜点区；dist_ma5+0.3%/ma10+1.1%/ma20+3.1%贴均线；0风险因子；IV代理500ETF深39%正常",
+      "sector": "计算机设备",
+      "sector_rank": "7/128 top 5.5%",
+      "catalyst": "前三季度净利+15.1%；13家机构77%买入、目标空间29%（输入数据）；12-19浙江省委书记调研（华夏时报）；美参议院通过芯片出口管制法案强化自主可控（东方财富Choice 12-21）。风险：终止分拆海康机器人、融资deleveraging",
+      "catalyst_freshness": "ongoing",
+      "rps120": 91.08,
+      "conviction": "moderate"
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "entry_price": 9.81,
+      "allocation_pct": 3,
+      "stop": 9.32,
+      "target": 10.8,
+      "thesis": "医疗器械rank34/128 hot（ret5+1.32%）；RPS120=86.53甜点区；dist_ma5+0.1%/ma10+1.1%/ma20+3.7%；强势市场小仓试探",
+      "sector": "医疗器械",
+      "sector_rank": "34/128 top 27%",
+      "catalyst": "前三季度净利+11.4%、合同负债+29%、近3月回购1.0%股本（输入数据）；前三季营收13.05亿+11.78%（新浪财经10-16）",
+      "catalyst_freshness": "aging",
+      "rps120": 86.53,
+      "conviction": "small"
+    }
+  ],
+  "skip_list": [
+    {
+      "code": "002164",
+      "name": "宁波东力",
+      "reason": "RPS120 99.8，超过95上限",
+      "rps120": 99.8
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "reason": "RPS120 99.74超过95上限，且dist_ma5 6.8%/ma10 9.3%/ma20 12.4%追高",
+      "rps120": 99.74
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "RPS120 99.14，超过95上限",
+      "rps120": 99.14
+    },
+    {
+      "code": "688617",
+      "name": "惠泰医疗",
+      "reason": "RPS120 99.05，超过95上限",
+      "rps120": 99.05
+    },
+    {
+      "code": "603766",
+      "name": "隆鑫通用",
+      "reason": "RPS120 98.72，超过95上限（VCP QUALITY也不豁免）",
+      "rps120": 98.72
+    },
+    {
+      "code": "603658",
+      "name": "安图生物",
+      "reason": "RPS120 96.98，超过95上限",
+      "rps120": 96.98
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "RPS120 96.48，超过95上限，dist_ma10 6.6%",
+      "rps120": 96.48
+    },
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "RPS120 96.81超过95上限；12-11刚卖出，属于重入且无差异",
+      "rps120": 96.81
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "城商行Ⅱ rank97 冷区，IV 50ETF 5.9%",
+      "rps120": 94.5
+    },
+    {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "reason": "中药Ⅱ rank94 冷区",
+      "rps120": 93.88
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "电力rank99 冷区，价格在全部均线下方",
+      "rps120": 93.48
+    },
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "reason": "化学制药rank57 中游，非前30%",
+      "rps120": 94.78
+    },
+    {
+      "code": "600323",
+      "name": "瀚蓝环境",
+      "reason": "环境治理rank60 中游，非前30%",
+      "rps120": 94.43
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank102 冷区，cold_days=6",
+      "rps120": 94.17
+    },
+    {
+      "code": "002216",
+      "name": "三全食品",
+      "reason": "食品加工rank120 冷区，cold_days=3",
+      "rps120": 87.89
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "强势市况（涨跌比>5:1）下仓位只用了13%、持仓0/4在热门板块时，应优先补入热门板块RPS甜点区且贴均线的标的，不要继续在防御板块里找低位股",
+      "type": "heuristic",
+      "tags": [
+        "sector",
+        "position-sizing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h019",
+      "mechanism": "动量集中在科技主线，防御板块持仓易因板块冷3日被动离场"
+    },
+    {
+      "text": "持仓板块5日排名跌进倒数15名且cold_days=2时，基本可以预期次日满3天。应提前准备卖出，但不提前执行，以保持纪律一致",
+      "type": "observation",
+      "tags": [
+        "exit-rule",
+        "sector"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "板块轮动通常持续3-5日，冷区靠后排名难以一日回升"
+    }
+  ],
+  "market_summary": "大盘普涨：涨跌比6.07:1，涨停92/跌停19，上证+0.12%、深成+1.03%、创业板+1.15%全红，系统给满仓位（1.0）。热门（5日）：电机Ⅱ+5.91%、软件开发+5.50%、医疗服务+4.85%、消费电子+4.81%、自动化设备+3.99%；冷门：渔业-9.27%、养殖业-5.33%、医疗美容-4.91%、房屋建设Ⅱ-4.62%、酒店餐饮-4.35%。持仓板块对齐：0/4在热门区。软件开发盘中涨超7%、十余股封板（南方财经网/界面新闻12-21），美参议院通过芯片出口管制法案（东方财富Choice）。IV均值33.6%中性，50ETF仅5.9%，大盘蓝筹仓位减半。天味食品板块cold_days=2预警。新开海康威视6%、三鑫医疗3%。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}

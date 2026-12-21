@@ -1302,7 +1302,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-12-18",
+      "lastTested": "2026-12-21",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1805,11 +1805,15 @@
           {
             "date": "2026-12-18",
             "detail": "1日涨幅榜前列(旅游/渔业/林业)恰是5日排名倒数，属超跌反弹；入场判断只用sector_rank的5日排名，不追1日热点"
+          },
+          {
+            "date": "2026-12-21",
+            "detail": "强势市况（涨跌比>5:1）下仓位只用了13%、持仓0/4在热门板块时，应优先补入热门板块RPS甜点区且贴均线的标的，不要继续在防御板块里找低位股"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 125,
+      "sampleSize": 126,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -5231,6 +5235,10 @@
           {
             "date": "2026-12-21",
             "detail": "sector_rank按前一交易日收盘计算，单日剧烈轮动（软件涨超7%）时会滞后；防御板块的hot标签在轮动日需打折看待"
+          },
+          {
+            "date": "2026-12-21",
+            "detail": "持仓板块5日排名跌进倒数15名且cold_days=2时，基本可以预期次日满3天。应提前准备卖出，但不提前执行，以保持纪律一致"
           }
         ],
         "contradicting": [
@@ -5240,7 +5248,7 @@
           }
         ]
       },
-      "sampleSize": 82,
+      "sampleSize": 83,
       "hitRate": 0.988,
       "confidence": 0.976,
       "tags": [

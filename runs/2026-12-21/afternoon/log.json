@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-21",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1797836737.2839282,
+      "errors": [],
+      "end": 1797836831.291669,
+      "duration_sec": 94.0
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 9155,
+      "tokens": {
+        "input_tokens": 457985,
+        "output_tokens": 9182
+      },
+      "rounds": 3,
+      "tool_calls_count": 7,
+      "duration_sec": 85.8,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1797836917.678547,
+      "actions": [
+        "OPEN 002415 @ 35.91",
+        "OPEN 300453 @ 9.81",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=126",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=83",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-21",
+        "status": "ok",
+        "checked": 4,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 3,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000429",
+                "name": "粤高速A",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 13.89,
+                "stopLoss": 13.25,
+                "distance_pct": 4.61,
+                "suggestion": "🟠 WATCH — 4.6% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "300453",
+                "name": "三鑫医疗",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 9.81,
+                "stopLoss": 9.32,
+                "distance_pct": 4.99,
+                "suggestion": "🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "601225",
+                "name": "陕西煤业",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 28.79,
+                "stopLoss": 27.64,
+                "distance_pct": 3.99,
+                "suggestion": "🟠 WATCH — 4.0% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1797836919.1010392,
+      "duration_sec": 1.4
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 000429 — 🟠 WATCH — 4.6% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 300453 — 🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 601225 — 🟠 WATCH — 4.0% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 181.2
+  }
+}
