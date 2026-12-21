@@ -1,0 +1,277 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "电机Ⅱ",
+        "5d_pct": 4.77,
+        "trend": "accelerating"
+      },
+      {
+        "name": "消费电子",
+        "5d_pct": 2.46,
+        "trend": "steady"
+      },
+      {
+        "name": "煤炭开采",
+        "5d_pct": 2.31,
+        "trend": "steady"
+      },
+      {
+        "name": "摩托车及其他",
+        "5d_pct": 2.27,
+        "trend": "steady"
+      },
+      {
+        "name": "自动化设备",
+        "5d_pct": 2.27,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "渔业",
+        "5d_pct": -9.58,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "影视院线",
+        "5d_pct": -7.31,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "房屋建设Ⅱ",
+        "5d_pct": -6.84,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "旅游及景区",
+        "5d_pct": -6.34,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "医疗美容",
+        "5d_pct": -5.57,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "4/5 positions in hot sectors (天味食品所在调味发酵品Ⅱ rank109 cold, cold_days=1)",
+    "regime": "广度6.08:1强势反弹，科技（软件开发涨超7%、十余股涨停）领涨，防御/高股息（电力、白酒、贵金属）被抽血；sector_rank截至12-18尚未反映今日轮动"
+  },
+  "position_decisions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "SELL",
+      "reason": "浮亏-2.76%，距止损5.50仅2.31%(stop_proximity WARNING)，按h024主动处理；6:1普涨日逆势-2.93%，价在MA5/10/20下方；12-15遭主动ETF减持(南方财经网12-16)。价格是真理",
+      "sector_rank": "电力 rank28/128 hot, ret5+0.25%",
+      "new_stop": null,
+      "pnl_pct": -2.76,
+      "days_held": 5,
+      "exit_price": 5.63
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "SELL",
+      "reason": "浮亏-2.48%，距止损9.19仅2.55%(WARNING)，按h024主动处理；核电零碳证书利好后股价持续走弱，强势市场中今日-1.98%，价在全部均线下方，利好未被价格确认",
+      "sector_rank": "电力 rank28/128 hot, ret5+0.25%",
+      "new_stop": null,
+      "pnl_pct": -2.48,
+      "days_held": 5,
+      "exit_price": 9.43
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "煤炭开采rank3/128 hot、ret5+2.31%；浮盈+0.62%，前3日-3%线约28.22、止损27.64均远",
+      "sector_rank": "煤炭开采 rank3/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.62,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank21/128 hot、ret5+0.80%；浮盈+5.11%，未到+10%保本线(约11.20)；融资deleveraging为观察项",
+      "sector_rank": "航运港口 rank21/128 hot",
+      "new_stop": null,
+      "pnl_pct": 5.11,
+      "days_held": 7,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank109/128 cold、cold_days=1(截至12-18)，未满3日；浮亏-0.13%，止损14.61未触；主动ETF新进(南方财经网12-16)；cold_days≥3即机械卖出",
+      "sector_rank": "调味发酵品Ⅱ rank109/128 cold (cold_days=1)",
+      "new_stop": null,
+      "pnl_pct": -0.13,
+      "days_held": 7,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "entry_price": 13.95,
+      "allocation_pct": 4,
+      "stop": 13.25,
+      "target": 15.3,
+      "thesis": "铁路公路rank24/128 hot且ret5+0.61%；RPS120=89.94甜点区；0风险因子；dist_ma5-1.3%/ma10-0.8%/ma20+0.1%贴均线不追高；VCP SETUP收缩比0.68；融资adding；IV代理深100ETF 44.6%正常。今日资金离开防御板块，故仅小仓试探",
+      "sector": "铁路公路",
+      "sector_rank": "rank24/128 (top 19%)",
+      "catalyst": "11-27股东会通过收购广珠段25%及粤肇公路25%股权(证券日报)；前三季度净利+17%",
+      "catalyst_freshness": "aging",
+      "rps120": 89.94,
+      "conviction": "small"
+    }
+  ],
+  "skip_list": [
+    {
+      "code": "600012",
+      "name": "皖通高速",
+      "reason": "RPS120=92.76在扩展区，但板块rank24非前10%、有1个风险因子(偿债)、净利增速未超50%，豁免条件均不满足",
+      "rps120": 92.76
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "reason": "RPS扩展区无豁免(1个风险因子、利润下滑)",
+      "rps120": 92.65
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "reason": "RPS扩展区无豁免；50ETF IV Rank 8%",
+      "rps120": 93.07
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "RPS扩展区无豁免，Q3净利-17%；价跌破MA10达-5.8%",
+      "rps120": 93.82
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "reason": "RPS120>95封顶",
+      "rps120": 95.36
+    },
+    {
+      "code": "600018",
+      "name": "上港集团",
+      "reason": "RPS120>95封顶",
+      "rps120": 95.95
+    },
+    {
+      "code": "603565",
+      "name": "中谷物流",
+      "reason": "RPS120>95封顶",
+      "rps120": 95.91
+    },
+    {
+      "code": "600377",
+      "name": "宁沪高速",
+      "reason": "RPS120>95封顶",
+      "rps120": 95.75
+    },
+    {
+      "code": "601000",
+      "name": "唐山港",
+      "reason": "RPS120>95封顶",
+      "rps120": 95.56
+    },
+    {
+      "code": "601077",
+      "name": "渝农商行",
+      "reason": "农商行Ⅱ rank40刚好在hot线外，且ret5为负",
+      "rps120": 88.82
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "城商行Ⅱ rank75 mid、ret5为负",
+      "rps120": 94.76
+    },
+    {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "reason": "中药Ⅱ rank46 mid、ret5为负",
+      "rps120": 93.71
+    },
+    {
+      "code": "600323",
+      "name": "瀚蓝环境",
+      "reason": "环境治理rank48 mid",
+      "rps120": 94.26
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "reason": "计算机设备rank44 mid、ret5为负",
+      "rps120": 91.92
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电cold(cold_days=5)，12-16刚因冷3日卖出",
+      "rps120": 94.28
+    },
+    {
+      "code": "002216",
+      "name": "三全食品",
+      "reason": "食品加工cold",
+      "rps120": 87.94
+    },
+    {
+      "code": "600998",
+      "name": "九州通",
+      "reason": "医药商业cold",
+      "rps120": 90.89
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "RPS>95，且dist_ma5 +8.9%超限",
+      "rps120": 96.7
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "reason": "RPS>95，且dist_ma5 +10.9%超限",
+      "rps120": 99.76
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "广度>5:1的普涨日里，防御持仓逆势下跌且距止损<3%，是资金轮动的确认信号，应主动减仓而不是等硬止损",
+      "type": "heuristic",
+      "tags": [
+        "exit-rule",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h024",
+      "mechanism": "风险偏好回升时资金从高股息切向科技，防御股在强势日失去承接，跌破均线后易继续下滑"
+    },
+    {
+      "text": "sector_rank按前一交易日收盘计算，单日剧烈轮动（软件涨超7%）时会滞后；防御板块的hot标签在轮动日需打折看待",
+      "type": "observation",
+      "tags": [
+        "sector",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "5日等权排名对当天风格切换有一个交易日的延迟"
+    }
+  ],
+  "market_summary": "广度6.08:1（4688涨/771跌，83涨停/18跌停），三大指数全红，entry_regime强势1.0×。软件开发涨超7%、十余股涨停（南方财经网/界面新闻12-21），资金从电力、白酒、贵金属等防御板块切向科技。Hot sectors (top 5): 电机Ⅱ+4.77%、消费电子+2.46%、煤炭开采+2.31%、摩托车+2.27%、自动化设备+2.27%；Cold sectors (bottom 5): 渔业-9.58%、影视院线-7.31%、房屋建设-6.84%、旅游景区-6.34%、医疗美容-5.57%。Position sector alignment: 4/5在热门板块。IV中性（均值33%，50ETF仅8%）。两只电力股逆势逼近止损，主动卖出；策略池内科技候选缺位，仅粤高速A以4%小仓试探。",
+  "market_sentiment": "bullish",
+  "market_call": "积极"
+}

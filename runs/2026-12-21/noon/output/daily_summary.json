@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-21",
+  "actions": [
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "action": "SELL",
+      "price": 5.63,
+      "pnl_pct": -2.76,
+      "note": "浮亏-2.76%，距止损5.50仅2.31%(stop_proximity WARNING)，按h024主动处理；6:1普涨日逆势-2.93%，价在MA5/10/20下方；12-15遭主动ETF减持(南方财经网12-16)。价格是真理"
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "action": "SELL",
+      "price": 9.43,
+      "pnl_pct": -2.48,
+      "note": "浮亏-2.48%，距止损9.19仅2.55%(WARNING)，按h024主动处理；核电零碳证书利好后股价持续走弱，强势市场中今日-1.98%，价在全部均线下方，利好未被价格确认"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.27,
+      "pnl_pct": 0.62,
+      "note": "煤炭开采rank3/128 hot、ret5+2.31%；浮盈+0.62%，前3日-3%线约28.22、止损27.64均远"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.7,
+      "pnl_pct": 5.11,
+      "note": "航运港口rank21/128 hot、ret5+0.80%；浮盈+5.11%，未到+10%保本线(约11.20)；融资deleveraging为观察项"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.36,
+      "pnl_pct": -0.13,
+      "note": "调味发酵品Ⅱrank109/128 cold、cold_days=1(截至12-18)，未满3日；浮亏-0.13%，止损14.61未触；主动ETF新进(南方财经网12-16)；cold_days≥3即机械卖出"
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "OPEN",
+      "price": 13.95,
+      "note": "铁路公路rank24/128 hot且ret5+0.61%；RPS120=89.94甜点区；0风险因子；dist_ma5-1.3%/ma10-0.8%/ma20+0.1%贴均线不追高；VCP SETUP收缩比0.68；融资adding；IV代理深100ETF 44.6%正常。今日资金离开防御板块，故仅小仓试探"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 4,
+    "totalEquity": 957912.36,
+    "dayPnl": -771.0,
+    "dayReturnPct": -0.08,
+    "totalReturnPct": -4.21,
+    "unrealizedPnl": 2078.0,
+    "realizedPnl": -44165.64,
+    "cashPct": 86.63
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 6.0804,
+    "up": 4688,
+    "down": 771,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 83,
+    "limit_downs": 18,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 6.08:1, 3/3 major indices green, 83 limit-ups / 18 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [
+    {
+      "code": "000429",
+      "name": "粤高速A"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "广度6.08:1（4688涨/771跌，83涨停/18跌停），三大指数全红，entry_regime强势1.0×。软件开发涨超7%、十余股涨停（南方财经网/界面新闻12-21），资金从电力、白酒、贵金属等防御板块切向科技。Hot sectors (top 5): 电机Ⅱ+4.77%、消费电子+2.46%、煤炭开采+2.31%、摩托车+2.27%、自动化设备+2.27%；Cold sectors (bottom 5): 渔业-9.58%、影视院线-7.31%、房屋建设-6.84%、旅游景区-6.34%、医疗美容-5.57%。Position sector alignment: 4/5在热门板块。IV中性（均值33%，50ETF仅8%）。两只电力股逆势逼近止损，主动卖出；策略池内科技候选缺位，仅粤高速A以4%小仓试探。"
+  }
+}

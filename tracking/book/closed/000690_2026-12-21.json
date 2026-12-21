@@ -1,7 +1,7 @@
 {
   "code": "000690",
   "name": "宝新能源",
-  "status": "active",
+  "status": "closed",
   "thesis": "电力rank35/128(hot, ret5+6.02%)top30%且5日为正；RPS120=91.18处80-92甜点区；0风险因子；dist_ma5+0.7%/ma10+1.1%/ma20+1.7%均未追高；火电盈利修复+电价回升(证券时报12-14)+陆丰甲湖湾二期(2×1000MW)陆上工程基本完工(南方财经11-18)+Q3净利+38.6%；margin deleveraging(net5_repay_days 4)为减分项，降档moderate",
   "entryDate": "2026-12-14",
   "entrySlot": "afternoon",
@@ -100,15 +100,25 @@
       "change_pct": 0.17,
       "action": "HOLD",
       "note": "电力rank28/128 hot、ret5+0.25%；浮盈+0.17%，止损5.50未触及；融资转adding"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "noon",
+      "price": 5.63,
+      "change_pct": -2.76,
+      "action": "SELL",
+      "shares": 7400,
+      "note": "浮亏-2.76%，距止损5.50仅2.31%(stop_proximity WARNING)，按h024主动处理；6:1普涨日逆势-2.93%，价在MA5/10/20下方；12-15遭主动ETF减持(南方财经网12-16)。价格是真理"
     }
   ],
-  "exitDate": null,
-  "exitPrice": null,
-  "exitReason": null,
-  "returnPct": null,
-  "holdingDays": null,
-  "lessonLearned": null,
+  "exitDate": "2026-12-21",
+  "exitPrice": 5.63,
+  "exitReason": "浮亏-2.76%，距止损5.50仅2.31%(stop_proximity WARNING)，按h024主动处理；6:1普涨日逆势-2.93%，价在MA5/10/20下方；12-15遭主动ETF减持(南方财经网12-16)。价格是真理",
+  "returnPct": -2.76,
+  "holdingDays": 4,
+  "lessonLearned": "",
   "createdAt": "2026-12-14T15:16:12.687409+08:00",
-  "updatedAt": "2026-12-18T15:08:27.423481+08:00",
-  "trackerVersion": "2.1"
+  "updatedAt": "2026-12-21T11:38:13.887257+08:00",
+  "trackerVersion": "2.1",
+  "exitSlot": "noon"
 }

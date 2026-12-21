@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-21",
   "hypotheses": [
     {
       "id": "h001",
@@ -2645,7 +2645,7 @@
       "type": "signal",
       "status": "rule",
       "created": "2026-04-02",
-      "lastTested": "2026-12-02",
+      "lastTested": "2026-12-21",
       "mechanism": "Once price is within 1-2% of the stop, randomness and opening gaps dominate; waiting for exact triggers worsens realized exits.",
       "evidence": {
         "supporting": [
@@ -2812,6 +2812,10 @@
           {
             "date": "2026-12-02",
             "detail": "亿联网络12-01单日-7.42%放量1.77倍后12-02续跌，即使sector top3+RPS94.51满足扩展区豁免也不接飞刀——单日重挫+业绩环比减速(Q3净利环比-9~-18%)是动量破坏信号，'价格是真理'优先于行业排名"
+          },
+          {
+            "date": "2026-12-21",
+            "detail": "广度>5:1的普涨日里，防御持仓逆势下跌且距止损<3%，是资金轮动的确认信号，应主动减仓而不是等硬止损"
           }
         ],
         "contradicting": [
@@ -2825,9 +2829,9 @@
           }
         ]
       },
-      "sampleSize": 43,
-      "hitRate": 0.953,
-      "confidence": 0.933,
+      "sampleSize": 44,
+      "hitRate": 0.955,
+      "confidence": 0.935,
       "tags": [
         "exit-rule",
         "timing"
@@ -4900,7 +4904,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-17",
+      "lastTested": "2026-12-21",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5223,6 +5227,10 @@
           {
             "date": "2026-12-17",
             "detail": "行业排名单日可能剧烈跳变(调味发酵品Ⅱ从16名跌到88名)，处于mid档的持仓也要每日跟踪cold_days，不能把前一日的hot当作缓冲"
+          },
+          {
+            "date": "2026-12-21",
+            "detail": "sector_rank按前一交易日收盘计算，单日剧烈轮动（软件涨超7%）时会滞后；防御板块的hot标签在轮动日需打折看待"
           }
         ],
         "contradicting": [
@@ -5232,7 +5240,7 @@
           }
         ]
       },
-      "sampleSize": 81,
+      "sampleSize": 82,
       "hitRate": 0.988,
       "confidence": 0.976,
       "tags": [

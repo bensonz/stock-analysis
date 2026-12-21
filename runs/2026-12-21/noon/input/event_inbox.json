@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-12-21",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 8,
+    "new": 4,
+    "pending": 4,
+    "expired": 0,
+    "ai_retired": 3,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 4,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 0,
+    "fetch_errors": 0,
+    "empty_days": 10,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 4,
+    "kept": 2,
+    "skipped": 2,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261222-976cfcd1",
+        "name": "美国众议院表决MATCH、Chip Security、AI OVERWATCH等五项出口管制法案",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "risk",
+        "reason": "美众议院表决多项对华芯片出口管制法案，冲击半导体板块；仅众院表决未成法，定中级"
+      },
+      {
+        "id": "wscn-20261223-US111033",
+        "name": "美国11月PCE物价指数同比",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "美联储首选通胀指标，影响降息预期、美债与汇率；非决议本身，定中级"
+      },
+      {
+        "id": "wscn-20261223-US111046",
+        "name": "美国11月PCE物价指数环比",
+        "decision": "skip",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "与PCE同比同一时刻发布，已由同比条目覆盖，避免重复"
+      },
+      {
+        "id": "wscn-20270106-5d2629df",
+        "name": "美国黄仁勋在CES 2027发表主题演讲",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "CES展会主题演讲属单一公司产品发布，非系统性政策事件"
+      }
+    ],
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "tokens_in": 2146,
+    "tokens_out": 584
+  },
+  "pending_items": []
+}
