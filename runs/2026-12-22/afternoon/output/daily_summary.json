@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-22",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 13.96,
+      "pnl_pct": 0.07,
+      "note": "铁路公路rank34/128 hot、ret5+0.14%；浮盈+0.07%，止损13.25远，前3日-3%线约13.53未触"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 35.95,
+      "pnl_pct": 0.11,
+      "note": "计算机设备rank3/128 hot、ret5+3.02%；恐慌日网络安全领跌(每经网)而本股+0.11%抗跌；浮盈+0.11%，止损34.11"
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "HOLD",
+      "price": 9.82,
+      "pnl_pct": 0.1,
+      "note": "医疗器械rank32/128 hot、ret5+0.21%；浮盈+0.10%，止损9.32，前3日-3%线约9.52未触"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.3,
+      "pnl_pct": 0.72,
+      "note": "煤炭开采rank57/128 mid、ret5-0.77%；今日+1.77%收复，浮盈+0.72%；融资deleveraging+板块ret5为负是观察项，入cold即开始计冷门天数"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.81,
+      "pnl_pct": 6.19,
+      "note": "航运港口rank28/128 hot、ret5+0.41%；浮盈+6.19%，未到+10%保本线约11.20；12-29临时股东会审议收购董矿70%股权(证券日报12-07/海报新闻12-10)"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.69,
+      "pnl_pct": 2.02,
+      "note": "调味发酵品Ⅱ由cold(cold_days=2)回升至rank45/128 mid、cold_days归零，冷3日卖出条件解除；浮盈+2.02%，止损14.61；第15日需≥+3%(约15.84)"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 959384.36,
+    "dayPnl": 1728.0,
+    "dayReturnPct": 0.18,
+    "totalReturnPct": -4.06,
+    "unrealizedPnl": 3550.0,
+    "realizedPnl": -44165.64,
+    "cashPct": 79.28
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.2455,
+    "up": 1081,
+    "down": 4404,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 36,
+    "limit_downs": 29,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.25:1, 0/3 major indices green, 36 limit-ups / 29 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌日：宽度0.25:1(1081涨/4404跌)，36涨停/29跌停，主要指数全绿为0(上证-0.59%、深成-1.95%、创业板-3.40%、科创50-3.73%)。entry_regime=panic硬性禁止开仓。算力硬件/CPO/半导体/网络安全领跌，新易盛等跌超10%、深南电路触及跌停(每经网、证券时报12-22)，资金切向休闲食品/白酒/银行。Hot sectors (top 5): 医疗服务+4.68%、软件开发+4.38%、计算机设备+3.02%、照明设备+2.87%、航空装备+2.32%。Cold sectors (bottom 5): 渔业-7.15%、焦炭-6.01%、医疗美容-5.52%、元件-4.60%、电子化学品-4.45%。Position sector alignment: 4/6在热门档、0只冷门。IV综合中性(平均rank 34.3%)，50ETF IV rank 3.75%极低。6只持仓全部持有，无新开仓。注：sector_rank成分表沿用11-21版。"
+  }
+}

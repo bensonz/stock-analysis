@@ -58,15 +58,6 @@
         · 2026-11-03 afternoon 抽查 20 只、实际核对 0 只
         · … 另有 36 次更早的
 
-  ▸ phase_failed  [env]
-      15 次 / 15 天   2026-05-28 … 2026-12-08
-      执行:   python3 scripts/run_daily.py --slot afternoon --run
-        · 2026-09-07 afternoon 阶段 llm_analysis 失败
-        · 2026-09-08 noon      阶段 collect 失败
-        · 2026-10-13 afternoon 阶段 llm_analysis 失败
-        · 2026-12-08 afternoon 阶段 llm_analysis 失败
-        · … 另有 11 次更早的
-
   ▸ gate_hard_fail  [env]
       39 次 / 15 天   2026-05-28 … 2026-12-08
       执行:   python3 scripts/pricedb.py repair
@@ -84,6 +75,15 @@
         · 2026-12-08 noon      股票列表未在当日刷新（最后 2026-12-07）
         · 2026-12-14 noon      股票列表未在当日刷新（最后 2026-12-11）
         · 2026-12-14 afternoon 股票列表未在当日刷新（最后 2026-12-11）
+
+  ▸ phase_failed  [env]
+      16 次 / 16 天   2026-05-28 … 2026-12-22
+      执行:   python3 scripts/run_daily.py --slot afternoon --run
+        · 2026-09-08 noon      阶段 collect 失败
+        · 2026-10-13 afternoon 阶段 llm_analysis 失败
+        · 2026-12-08 afternoon 阶段 llm_analysis 失败
+        · 2026-12-22 noon      阶段 unfinished 失败
+        · … 另有 12 次更早的
 
 
 ## 已知并接受 (1)

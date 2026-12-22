@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-22",
+  "slot": "noon",
+  "verdict": "action_needed",
+  "checks_run": 10,
+  "checks_total": 18,
+  "skipped": [
+    {
+      "check": "check_new_positions_absent_from_snapshot",
+      "reason": "snapshot missing or unreadable"
+    },
+    {
+      "check": "check_action_on_code_not_held",
+      "reason": "snapshot missing or unreadable"
+    },
+    {
+      "check": "check_sold_position_still_held",
+      "reason": "snapshot missing or unreadable"
+    },
+    {
+      "check": "check_duplicate_active_positions",
+      "reason": "snapshot missing or unreadable"
+    },
+    {
+      "check": "check_postrun_marks_are_from_run_day",
+      "reason": "snapshot missing or unreadable"
+    },
+    {
+      "check": "check_pricedb_current",
+      "reason": "preflight_pricedb has no latest_date/target"
+    },
+    {
+      "check": "check_snapshot_wrote_rows",
+      "reason": "no snapshot note in preflight (run predates the writer)"
+    },
+    {
+      "check": "check_web_search_failed",
+      "reason": "llm_meta missing or unreadable"
+    }
+  ],
+  "findings": [
+    {
+      "id": "phase-failed:unfinished",
+      "check": "phase_failed",
+      "kind": "env",
+      "title": "阶段 unfinished 失败",
+      "detail": "CRITICAL: run started 2026-12-22T11:35:09.957957+08:00 and has not written its final manifest — still running, or killed/crashed",
+      "suspect": "",
+      "fix_cmd": "python3 scripts/run_daily.py --slot noon --run",
+      "occurrences": 1,
+      "first_seen": "",
+      "accepted": ""
+    }
+  ]
+}

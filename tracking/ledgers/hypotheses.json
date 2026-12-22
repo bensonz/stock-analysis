@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "hypotheses": [
     {
       "id": "h001",
@@ -4908,7 +4908,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-21",
+      "lastTested": "2026-12-22",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5239,6 +5239,10 @@
           {
             "date": "2026-12-21",
             "detail": "持仓板块5日排名跌进倒数15名且cold_days=2时，基本可以预期次日满3天。应提前准备卖出，但不提前执行，以保持纪律一致"
+          },
+          {
+            "date": "2026-12-22",
+            "detail": "科技硬件恐慌杀跌日(创业板-3.4%、宽度0.25:1)，分散于公路/港口/医疗器械/食品的小仓位组合当日仍小幅正收益，跨板块分散在恐慌日有缓冲作用"
           }
         ],
         "contradicting": [
@@ -5248,9 +5252,9 @@
           }
         ]
       },
-      "sampleSize": 83,
+      "sampleSize": 84,
       "hitRate": 0.988,
-      "confidence": 0.976,
+      "confidence": 0.977,
       "tags": [
         "sector",
         "exit-rule"
@@ -9565,7 +9569,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-09-23",
-      "lastTested": "2026-12-11",
+      "lastTested": "2026-12-22",
       "mechanism": "单日情绪波动与趋势转冷是两种信号，需连续确认而非单点触发",
       "evidence": {
         "supporting": [
@@ -9616,13 +9620,17 @@
           {
             "date": "2026-12-11",
             "detail": "亿联网络通信设备cold_days=2逼近冷3日机械卖线——科技主线(通信/半导体)今日集体重挫(费城半导体-4.69%传导)，行业引力正在加速兑现。纪律上今日仍HOLD(未达3日)，明日仍cold则无条件卖，不抢跑也不拖延。"
+          },
+          {
+            "date": "2026-12-22",
+            "detail": "天味食品cold_days从2回落至0(rank45 mid)，再次证明冷3日才卖的阈值避免了在2日时过早卖出"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 12,
+      "sampleSize": 13,
       "hitRate": 1.0,
-      "confidence": 0.929,
+      "confidence": 0.933,
       "tags": [
         "exit-rule"
       ],
