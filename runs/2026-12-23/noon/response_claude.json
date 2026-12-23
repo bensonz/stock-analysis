@@ -1,0 +1,224 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "医疗服务",
+        "5d_pct": 4.68,
+        "trend": "accelerating"
+      },
+      {
+        "name": "软件开发",
+        "5d_pct": 4.38,
+        "trend": "steady"
+      },
+      {
+        "name": "计算机设备",
+        "5d_pct": 3.02,
+        "trend": "steady"
+      },
+      {
+        "name": "照明设备Ⅱ",
+        "5d_pct": 2.87,
+        "trend": "steady"
+      },
+      {
+        "name": "航空装备Ⅱ",
+        "5d_pct": 2.32,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "渔业",
+        "5d_pct": -7.15,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "焦炭Ⅱ",
+        "5d_pct": -6.01,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "医疗美容",
+        "5d_pct": -5.52,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "元件",
+        "5d_pct": -4.6,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "电子化学品Ⅱ",
+        "5d_pct": -4.45,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "4/6 positions in hot sectors (2 mid, 0 cold)",
+    "regime": "硬件科技(元件/通信/半导体)连续退潮，资金转向软件/医疗服务与银行海运等防御；恐慌广度0.21:1硬封锁"
+  },
+  "position_decisions": [
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "reason": "计算机设备rank3/128 hot、ret5+3.02%；弱市逆势+1.14%，浮盈+1.25%，止损34.11远；融资deleveraging仅观察",
+      "sector_rank": "3/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.25,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank28/128 hot、ret5+0.41%；浮盈+7.66%，未到+10%保本线11.20；前湾港区海铁联运箱量同比+18.9%(中证网12-22)，12-29临时股东会审议收购董矿(证券日报12-07)",
+      "sector_rank": "28/128 hot",
+      "new_stop": null,
+      "pnl_pct": 7.66,
+      "days_held": 9,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank45/128 mid、cold_days=0；今日+2.04%，浮盈+4.10%已高于第15日+3%门槛(约15.84)；止损14.61",
+      "sector_rank": "45/128 mid",
+      "new_stop": null,
+      "pnl_pct": 4.1,
+      "days_held": 9,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "煤炭开采rank57/128 mid、ret5-0.77%需观察；浮盈+1.07%，前3日检查已过，止损27.64远",
+      "sector_rank": "57/128 mid",
+      "new_stop": null,
+      "pnl_pct": 1.07,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "铁路公路rank34/128 hot(边缘)、ret5+0.14%；浮盈+0.50%，前3日-3%线约13.53未触",
+      "sector_rank": "34/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.5,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "HOLD",
+      "reason": "医疗器械rank32/128 hot、ret5+0.21%；浮亏-0.20%，stop_proximity WATCH距止损4.8%，前3日-3%线9.52距约2.8%，未触发",
+      "sector_rank": "32/128 hot",
+      "new_stop": null,
+      "pnl_pct": -0.2,
+      "days_held": 2,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "reason": "恐慌盘硬封锁；且RPS120=99.65超95上限，dist_ma10+6.4%",
+      "rps120": 99.65
+    },
+    {
+      "code": "688617",
+      "name": "惠泰医疗",
+      "reason": "恐慌盘硬封锁；RPS120=99.03超95上限",
+      "rps120": 99.03
+    },
+    {
+      "code": "002164",
+      "name": "宁波东力",
+      "reason": "恐慌盘硬封锁；RPS120=99.8超上限",
+      "rps120": 99.8
+    },
+    {
+      "code": "301529",
+      "name": "福赛科技",
+      "reason": "恐慌盘硬封锁；RPS120=99.69超上限",
+      "rps120": 99.69
+    },
+    {
+      "code": "300012",
+      "name": "华测检测",
+      "reason": "恐慌盘硬封锁；专业服务rank79/128 mid非热门",
+      "rps120": 92.96
+    },
+    {
+      "code": "600323",
+      "name": "瀚蓝环境",
+      "reason": "恐慌盘硬封锁；环境治理rank70/128 mid，融资deleveraging",
+      "rps120": 94.61
+    },
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "reason": "恐慌盘硬封锁；城商行Ⅱrank71/128 mid、ret5-1.09%",
+      "rps120": 93.98
+    },
+    {
+      "code": "600998",
+      "name": "九州通",
+      "reason": "医药商业rank97/128 cold(cold_days=4)，板块禁买",
+      "rps120": 89.82
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "电力rank106/128 cold，板块禁买",
+      "rps120": 93.34
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank110/128 cold(cold_days=7)；12-16刚因冷3日卖出，无重入理由",
+      "rps120": 93.84
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "reason": "恐慌盘硬封锁；国有大行rank14 hot但50ETF IV Rank 1.5%减半，等盘面恢复再看",
+      "rps120": 93.93
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "连续两日阴跌(12-22创业板-3.40%、12-23广度0.21:1)中，6只持仓5只收红——热门/中间区+RPS甜点区+贴均线入场的组合在硬件科技退潮期表现出防御性",
+      "type": "observation",
+      "tags": [
+        "sector",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "资金从硬件科技撤出时流入防御/软件，持仓多为港口、高速、消费、安防，恰好处于资金流入侧"
+    },
+    {
+      "text": "hot门槛ret5已接近0(rank39约ret5≈0)：持仓板块ret5转负应视为预警，提前盯cold_days，而非等cold 3日",
+      "type": "heuristic",
+      "tags": [
+        "exit-rule",
+        "sector"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "普跌市中排名带宽压缩，板块从hot边缘落入cold只需小幅相对走弱"
+    }
+  ],
+  "market_summary": "恐慌盘硬封锁：广度0.21:1(968涨/4509跌)，29涨停/15跌停，三大指数全绿为0(上证-0.32%/深成-0.71%/创业板-1.06%)，跌幅集中在0-4%，属阴跌而非踩踏；12-22创业板已-3.40%(21世纪经济报道)，连续第二日走弱。Hot sectors (top 5): 医疗服务+4.68%、软件开发+4.38%、计算机设备+3.02%、照明设备+2.87%、航空装备+2.32%。Cold sectors (bottom 5): 渔业-7.15%、焦炭-6.01%、医疗美容-5.52%、元件-4.60%、电子化学品-4.45%。Position sector alignment: 4/6 positions in hot sectors(2 mid、0 cold)。IV中性(平均IV Rank 32%，50ETF仅1.5%)。sector_rank截至12-22且成分表沿用11-21版本。持仓全部HOLD，无新仓。",
+  "market_sentiment": "bearish",
+  "market_call": "观望"
+}

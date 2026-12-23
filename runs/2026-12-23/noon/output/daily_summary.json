@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-23",
+  "actions": [
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.36,
+      "pnl_pct": 1.25,
+      "note": "计算机设备rank3/128 hot、ret5+3.02%；弱市逆势+1.14%，浮盈+1.25%，止损34.11远；融资deleveraging仅观察"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 10.96,
+      "pnl_pct": 7.66,
+      "note": "航运港口rank28/128 hot、ret5+0.41%；浮盈+7.66%，未到+10%保本线11.20；前湾港区海铁联运箱量同比+18.9%(中证网12-22)，12-29临时股东会审议收购董矿(证券日报12-07)"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 16.01,
+      "pnl_pct": 4.1,
+      "note": "调味发酵品Ⅱrank45/128 mid、cold_days=0；今日+2.04%，浮盈+4.10%已高于第15日+3%门槛(约15.84)；止损14.61"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.4,
+      "pnl_pct": 1.07,
+      "note": "煤炭开采rank57/128 mid、ret5-0.77%需观察；浮盈+1.07%，前3日检查已过，止损27.64远"
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.02,
+      "pnl_pct": 0.5,
+      "note": "铁路公路rank34/128 hot(边缘)、ret5+0.14%；浮盈+0.50%，前3日-3%线约13.53未触"
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "HOLD",
+      "price": 9.79,
+      "pnl_pct": -0.2,
+      "note": "医疗器械rank32/128 hot、ret5+0.21%；浮亏-0.20%，stop_proximity WATCH距止损4.8%，前3日-3%线9.52距约2.8%，未触发"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 961518.36,
+    "dayPnl": 2134.0,
+    "dayReturnPct": 0.22,
+    "totalReturnPct": -3.85,
+    "unrealizedPnl": 5684.0,
+    "realizedPnl": -44165.64,
+    "cashPct": 79.1
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.2147,
+    "up": 968,
+    "down": 4509,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 29,
+    "limit_downs": 15,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.21:1, 0/3 major indices green, 29 limit-ups / 15 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌盘硬封锁：广度0.21:1(968涨/4509跌)，29涨停/15跌停，三大指数全绿为0(上证-0.32%/深成-0.71%/创业板-1.06%)，跌幅集中在0-4%，属阴跌而非踩踏；12-22创业板已-3.40%(21世纪经济报道)，连续第二日走弱。Hot sectors (top 5): 医疗服务+4.68%、软件开发+4.38%、计算机设备+3.02%、照明设备+2.87%、航空装备+2.32%。Cold sectors (bottom 5): 渔业-7.15%、焦炭-6.01%、医疗美容-5.52%、元件-4.60%、电子化学品-4.45%。Position sector alignment: 4/6 positions in hot sectors(2 mid、0 cold)。IV中性(平均IV Rank 32%，50ETF仅1.5%)。sector_rank截至12-22且成分表沿用11-21版本。持仓全部HOLD，无新仓。"
+  }
+}
