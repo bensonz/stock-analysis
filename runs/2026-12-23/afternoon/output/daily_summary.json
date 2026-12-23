@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-23",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.08,
+      "pnl_pct": 0.93,
+      "note": "铁路公路rank5/128 hot、ret5+2.04%；恐慌日+0.86%抗跌，浮盈+0.93%，前3日-3%线13.53未触，止损13.25"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.34,
+      "pnl_pct": 1.2,
+      "note": "计算机设备rank25/128 hot但ret5-0.06%转微负；恐慌日+1.08%逆势，浮盈+1.20%，止损34.11；融资deleveraging仅观察"
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "HOLD",
+      "price": 9.81,
+      "pnl_pct": 0.0,
+      "note": "医疗器械rank33/128 hot边缘、ret5-0.46%；浮盈0.00%，stop_proximity WATCH距止损4.99%，前3日-3%线9.52未触，持仓中最弱需盯紧"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.48,
+      "pnl_pct": 1.34,
+      "note": "煤炭开采rank89/128 mid距cold线仅1名、ret5-2.43%、cold_days=0；浮盈+1.34%，止损27.64远；进入cold即开始计数，满3日机械卖出"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.08,
+      "pnl_pct": 8.84,
+      "note": "航运港口rank7/128 hot、ret5+1.84%；恐慌日+2.5%，浮盈+8.84%，盘中高11.19逼近+10%保本线11.20，触及即止损上移至10.18；12-29临时股东会审议董矿收购"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.73,
+      "pnl_pct": 2.28,
+      "note": "调味发酵品Ⅱrank10/128 hot、ret5+1.46%；浮盈+2.28%，盘中冲高16.18回落；第15日需≥15.84(+3%)否则时间止损，止损14.61"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 961402.36,
+    "dayPnl": 2018.0,
+    "dayReturnPct": 0.21,
+    "totalReturnPct": -3.86,
+    "unrealizedPnl": 5568.0,
+    "realizedPnl": -44165.64,
+    "cashPct": 79.11
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.1489,
+    "up": 717,
+    "down": 4815,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 35,
+    "limit_downs": 35,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.15:1, 0/3 major indices green, 35 limit-ups / 35 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "恐慌盘：涨跌比0.15:1(717涨/4815跌)，35涨停/35跌停，上证-0.68%/深成-1.73%/创业板-2.52%/科创50-2.67%全线下跌，entry_regime=panic硬阻断，今日不开新仓。热门前五：股份制银行Ⅱ+2.40%、医疗服务+2.37%、休闲食品+2.26%、旅游及景区+2.19%、铁路公路+2.04%；冷门后五：元件-9.84%、焦炭Ⅱ-8.16%、半导体-7.04%、玻璃玻纤-6.76%、电子化学品Ⅱ-6.75%。科技→防御轮动加速。持仓与热门板块对齐：5/6在hot区(其中3只板块ret5为正)，陕西煤业所在煤炭开采rank89临界cold需盯。IV：整体中性(平均38%)，50ETF仅4.8%偏自满，500ETF/500ETF深58-59%偏谨慎。sector_rank成分表沿用11-21版本。6只持仓全部HOLD，无止损/时间止损/冷门3日触发；青岛港逼近+10%保本线11.20。"
+  }
+}
