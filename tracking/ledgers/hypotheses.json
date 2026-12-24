@@ -2649,7 +2649,7 @@
       "type": "signal",
       "status": "rule",
       "created": "2026-04-02",
-      "lastTested": "2026-12-21",
+      "lastTested": "2026-12-24",
       "mechanism": "Once price is within 1-2% of the stop, randomness and opening gaps dominate; waiting for exact triggers worsens realized exits.",
       "evidence": {
         "supporting": [
@@ -2820,6 +2820,10 @@
           {
             "date": "2026-12-21",
             "detail": "广度>5:1的普涨日里，防御持仓逆势下跌且距止损<3%，是资金轮动的确认信号，应主动减仓而不是等硬止损"
+          },
+          {
+            "date": "2026-12-24",
+            "detail": "持仓板块刚进入cold第1日，个股即跌破MA10且距止损<4%时，等到cold_days=3可能已逼近硬止损；可考虑'cold第1日+破MA10'作为提前减仓信号，待样本验证"
           }
         ],
         "contradicting": [
@@ -2833,9 +2837,9 @@
           }
         ]
       },
-      "sampleSize": 44,
-      "hitRate": 0.955,
-      "confidence": 0.935,
+      "sampleSize": 45,
+      "hitRate": 0.956,
+      "confidence": 0.936,
       "tags": [
         "exit-rule",
         "timing"
@@ -5289,7 +5293,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-12-23",
+      "lastTested": "2026-12-24",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5576,11 +5580,15 @@
           {
             "date": "2026-12-23",
             "detail": "恐慌硬阻断日继续空仓不追，把修复日候选(招商公路/皖通高速/唐山港)预先列好，避免次日情绪化选股"
+          },
+          {
+            "date": "2026-12-24",
+            "detail": "跌停数刚好越过30的阈值（31家）时，即使指数全红、涨跌比1.23，也会被判为panic硬封锁；应记录此类边界样本，回测f10阈值是否过敏感"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 71,
+      "sampleSize": 72,
       "hitRate": 1.0,
       "confidence": 0.986,
       "tags": [

@@ -1,0 +1,289 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "医疗服务",
+        "5d_pct": 3.42,
+        "trend": "accelerating"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": 2.6,
+        "trend": "rebounding"
+      },
+      {
+        "name": "照明设备Ⅱ",
+        "5d_pct": 2.16,
+        "trend": "steady"
+      },
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": 2.15,
+        "trend": "rebounding"
+      },
+      {
+        "name": "影视院线",
+        "5d_pct": 1.83,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": -9.61,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "焦炭Ⅱ",
+        "5d_pct": -7.56,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": -6.65,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "玻璃玻纤",
+        "5d_pct": -6.5,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "半导体",
+        "5d_pct": -6.43,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "6/7 positions in hot sectors（陕西煤业所属煤炭开采93/128 cold，cold_days=1）",
+    "regime": "科技硬件退潮，红利防御（银行/高速/港口）与医疗消费接力；当日1日涨幅显示资金短线流入制造业"
+  },
+  "position_decisions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "铁路公路rank6/128 hot、ret5+1.65%；浮盈+1.43%，前3日-3%线13.53未触，止损13.25",
+      "sector_rank": "6/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.43,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "reason": "今日新开仓，铁路公路rank6/128 hot；浮亏-0.19%，距止损10.27约4.8%(WATCH)",
+      "sector_rank": "6/128 hot",
+      "new_stop": null,
+      "pnl_pct": -0.19,
+      "days_held": 0,
+      "exit_price": null
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "reason": "计算机设备rank26/128 hot但ret5-0.15%转弱；浮盈+1.48%，止损34.11远；融资deleveraging仅观察，不加仓",
+      "sector_rank": "26/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.48,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "HOLD",
+      "reason": "医疗器械rank34/128 hot边缘、ret5-0.38%；浮亏-1.02%，前3日-3%线9.52未触，距止损4.0%(WATCH)；持仓最弱，近期仅理财/回购常规公告(证券日报12-11)无新催化",
+      "sector_rank": "34/128 hot",
+      "new_stop": null,
+      "pnl_pct": -1.02,
+      "days_held": 3,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "煤炭开采rank93/128进入cold、cold_days=1；今日-2.71%跌破MA5/MA10，浮亏-1.41%，距止损27.64约3.6%(WATCH)；12-21煤炭行业净流出居首陕煤4112万元(证券时报网)。cold_days满3或距止损<3%即卖",
+      "sector_rank": "93/128 cold",
+      "new_stop": null,
+      "pnl_pct": -1.41,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "航运港口rank7/128 hot、ret5+1.63%；浮盈+8.84%，盘中高11.17未及+10%保本线11.20，触及即上移止损至10.18；12-29临时股东会审议19.18亿元收购董矿70%(腾讯新闻)",
+      "sector_rank": "7/128 hot",
+      "new_stop": null,
+      "pnl_pct": 8.84,
+      "days_held": 10,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank8/128 hot、ret5+1.63%；浮盈+3.32%高于第15日+3%门槛15.84；止损14.61",
+      "sector_rank": "8/128 hot",
+      "new_stop": null,
+      "pnl_pct": 3.32,
+      "days_held": 10,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "601077",
+      "name": "渝农商行",
+      "reason": "entry_regime panic硬封锁(跌停31≥30)；本身合格：农商行Ⅱrank15/128 hot ret5+0.85、RPS甜点区，但融资5日-10.41%去杠杆。解封后首选观察",
+      "rps120": 88.99
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "reason": "panic硬封锁；RPS93.45扩展区(0风险可豁免)，50ETF IV rank 0需半仓，融资去杠杆",
+      "rps120": 93.45
+    },
+    {
+      "code": "600012",
+      "name": "皖通高速",
+      "reason": "panic硬封锁；铁路公路rank6 top10%可豁免扩展区，但已持2只高速股，集中度过高",
+      "rps120": 92.37
+    },
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "reason": "panic硬封锁；RPS94.59扩展区，融资去杠杆-5.91%",
+      "rps120": 94.59
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "panic硬封锁；RPS94.55扩展区，50ETF IV rank 0需半仓",
+      "rps120": 94.55
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "reason": "panic硬封锁；RPS94.13扩展区，估值风险+融资-7.23%去杠杆",
+      "rps120": 94.13
+    },
+    {
+      "code": "688475",
+      "name": "萤石网络",
+      "reason": "计算机设备虽hot band但ret5-0.15%<0，Rule 1不允许BUY",
+      "rps120": 92.39
+    },
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "reason": "化学制药hot band但ret5-0.21%<0；价在全部均线下方",
+      "rps120": 92.53
+    },
+    {
+      "code": "000719",
+      "name": "中原传媒",
+      "reason": "出版rank54/128 mid，不在top30%",
+      "rps120": 94.94
+    },
+    {
+      "code": "601098",
+      "name": "中南传媒",
+      "reason": "出版rank54/128 mid",
+      "rps120": 94.09
+    },
+    {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "reason": "中药Ⅱrank62/128 mid",
+      "rps120": 94.22
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "reason": "电力rank75/128 mid",
+      "rps120": 92.51
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "电力rank75/128 mid",
+      "rps120": 93.58
+    },
+    {
+      "code": "601985",
+      "name": "中国核电",
+      "reason": "电力mid；12-21刚止损离场，重入无差异化理由",
+      "rps120": 87.58
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "reason": "电力mid；12-21刚止损离场，价在全部均线下方(dist_ma20-6.6%)",
+      "rps120": 92.22
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "reason": "黑色家电rank105/128 cold、cold_days=9",
+      "rps120": 93.49
+    },
+    {
+      "code": "600007",
+      "name": "中国国贸",
+      "reason": "房地产开发rank122/128 cold、cold_days=9",
+      "rps120": 91.45
+    },
+    {
+      "code": "300012",
+      "name": "华测检测",
+      "reason": "专业服务rank63/128 mid",
+      "rps120": 92.33
+    },
+    {
+      "code": "002216",
+      "name": "三全食品",
+      "reason": "食品加工rank58/128 mid",
+      "rps120": 88.06
+    },
+    {
+      "code": "000415",
+      "name": "渤海租赁",
+      "reason": "多元金融rank42/128 mid，4风险因子含大股东质押99%",
+      "rps120": 90.9
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "跌停数刚好越过30的阈值（31家）时，即使指数全红、涨跌比1.23，也会被判为panic硬封锁；应记录此类边界样本，回测f10阈值是否过敏感",
+      "type": "observation",
+      "tags": [
+        "timing",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h077",
+      "mechanism": "单一跌停计数易受个股事件（ST/题材退潮）驱动，未必代表系统性恐慌"
+    },
+    {
+      "text": "持仓板块刚进入cold第1日，个股即跌破MA10且距止损<4%时，等到cold_days=3可能已逼近硬止损；可考虑'cold第1日+破MA10'作为提前减仓信号，待样本验证",
+      "type": "heuristic",
+      "tags": [
+        "exit-rule",
+        "sector"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h024",
+      "mechanism": "板块资金流出先于排名持续转冷，个股价格往往领先反映"
+    }
+  ],
+  "market_summary": "Breadth 1.23:1偏弱窄幅，66涨停/31跌停，四大指数全红（科创50+1.35%）；跌停31≥30触发entry_regime panic硬封锁，今日不开新仓。IV整体中性(avg rank 34%)，50ETF IV rank 0极度自满。Hot sectors (top 5): 医疗服务+3.42%、国有大型银行Ⅱ+2.60%、照明设备Ⅱ+2.16%、股份制银行Ⅱ+2.15%、影视院线+1.83%。Cold sectors (bottom 5): 元件-9.61%、焦炭Ⅱ-7.56%、通信设备-6.65%、玻璃玻纤-6.50%、半导体-6.43%。Position sector alignment: 6/7 positions in hot sectors（陕西煤业所属煤炭开采cold第1日）。科技硬件退潮、红利防御接力；sector_rank成分表沿用11-21版本需留意。",
+  "market_sentiment": "neutral",
+  "market_call": "观望"
+}
