@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.17,
+      "pnl_pct": 1.58,
+      "note": "铁路公路rank5/128 hot、ret5+2.04%；浮盈+1.58%，前3日-3%线13.53未触，止损13.25"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.67,
+      "pnl_pct": 2.12,
+      "note": "计算机设备rank25/128 hot但ret5-0.06%；今日+0.91%，浮盈+2.12%，止损34.11；融资deleveraging仅观察"
+    },
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "HOLD",
+      "price": 9.77,
+      "pnl_pct": -0.41,
+      "note": "医疗器械rank33/128 hot边缘、ret5-0.46%；浮亏-0.41%，stop_proximity WATCH距止损4.6%，前3日-3%线9.52未触；持仓最弱，盯紧"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 28.82,
+      "pnl_pct": -0.93,
+      "note": "煤炭开采rank89/128 mid距cold线1名、ret5-2.43%、cold_days=0；今日-2.24%跌破MA5/MA10，浮亏-0.93%，距止损4.1%(WATCH)；12-21煤炭行业资金净流出居首(证券时报)；进入cold即计数，满3日或逼近止损即卖"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.09,
+      "pnl_pct": 8.94,
+      "note": "航运港口rank7/128 hot、ret5+1.84%；浮盈+8.94%，盘中高11.17未及+10%保本线11.20，触及即上移止损至10.18；12-29临时股东会审议收购董矿70%(海报新闻12-10)，海铁联运箱量+18.9%(中证网12-22)"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.87,
+      "pnl_pct": 3.19,
+      "note": "调味发酵品Ⅱrank10/128 hot、ret5+1.46%；浮盈+3.19%已高于第15日+3%门槛15.84；止损14.61"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "OPEN",
+      "price": 10.81,
+      "note": "铁路公路rank5/128(top4%)、ret5+2.04%/ret20+3.26%红利防御主线持续；RPS120=91.73甜点区；dist_ma5+0.8%/ma10 0.0%/ma20+0.2%贴均线；VCP SETUP收缩比0.51；弱市0.5x将6%降至3%"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 7,
+    "totalEquity": 962189.36,
+    "dayPnl": 787.0,
+    "dayReturnPct": 0.08,
+    "totalReturnPct": -3.78,
+    "unrealizedPnl": 6355.0,
+    "realizedPnl": -44165.64,
+    "cashPct": 77.93
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "weak",
+    "breadth_ratio": 0.9641,
+    "up": 2634,
+    "down": 2732,
+    "positive_indices": [
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [
+      "上证指数"
+    ],
+    "limit_ups": 55,
+    "limit_downs": 19,
+    "sizing_multiplier": 0.5,
+    "hard_block": false,
+    "reason": "Entry regime weak: breadth 0.96:1, 2/3 major indices green, 55 limit-ups / 19 limit-downs. Allow entries only with 50% sizing."
+  },
+  "newPositions": [
+    {
+      "code": "001965",
+      "name": "招商公路"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "Breadth 0.96:1偏弱(2634涨/2732跌，55涨停/19跌停，分布集中于±2%窄幅)，上证-0.10%、深成+0.21%、创业板+0.10%；entry_regime=weak，0.5x仓位。IV中性(均值35%，50ETF IV Rank 0%自满、500ETF 52%偏高)。Hot sectors(top5): 股份制银行+2.40%、医疗服务+2.37%、休闲食品+2.26%、旅游景区+2.19%、铁路公路+2.04%；Cold sectors(bottom5): 元件-9.84%、焦炭-8.16%、半导体-7.04%、玻璃玻纤-6.76%、电子化学品-6.75%。Position sector alignment: 5/6在热门板块(陕西煤业rank89 mid临界)。科技退潮、红利防御轮动第3日(证券时报12-23午评：银行/港口航运居前)。持仓全部HOLD，青岛港距+10%保本线11.20仅0.1元；新开仓仅建议招商公路3%小仓(甜点区RPS+板块rank5)，PM可视弱市选择空仓。sector_rank成分表沿用11-21版，数据asof 12-23。"
+  }
+}

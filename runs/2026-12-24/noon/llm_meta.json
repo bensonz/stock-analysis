@@ -1,0 +1,100 @@
+{
+  "provider": "anthropic",
+  "primary_model": "claude-opus-5-5",
+  "decision_source": "Claude primary",
+  "input_tokens": 637065,
+  "output_tokens": 10458,
+  "rounds": 4,
+  "duration_sec": 96.0,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=A股+12月24日+收评+板块",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=青岛港+董矿+收购+临时股东会",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=唐山港+历史新高+2026年12月",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=陕西煤业+煤价+12月24日",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=高速公路+银行+红利+板块+走强+12月",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "青岛港"
+      },
+      "result_length": 2074
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "唐山港"
+      },
+      "result_length": 2153
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "陕西煤业"
+      },
+      "result_length": 2113
+    },
+    {
+      "pass": "P1",
+      "round": 3,
+      "tool": "finance_news",
+      "input": {
+        "query": "午评"
+      },
+      "result_length": 2394
+    }
+  ],
+  "fallback_used": false,
+  "cache_creation_input_tokens": 167454,
+  "cache_read_input_tokens": 469601
+}

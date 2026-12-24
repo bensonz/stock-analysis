@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "hypotheses": [
     {
       "id": "h001",
@@ -4908,7 +4908,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-23",
+      "lastTested": "2026-12-24",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5259,6 +5259,10 @@
           {
             "date": "2026-12-23",
             "detail": "sector_rank成分表过期(沿用11-21)时，rank处于89/90或34-39边界的持仓应视为已处于风险区，提前准备退出"
+          },
+          {
+            "date": "2026-12-24",
+            "detail": "防御轮动第3日中，红利内部分化：公路/港口/银行持续走强，而煤炭开采ret5-2.43%滑至rank89——'防御'标签不等于同步受益，持仓煤炭需按cold计数而非按防御属性宽容"
           }
         ],
         "contradicting": [
@@ -5268,7 +5272,7 @@
           }
         ]
       },
-      "sampleSize": 88,
+      "sampleSize": 89,
       "hitRate": 0.989,
       "confidence": 0.978,
       "tags": [
@@ -9235,7 +9239,7 @@
       "type": "heuristic",
       "status": "hypothesis",
       "created": "2026-09-14",
-      "lastTested": "2026-11-26",
+      "lastTested": "2026-12-24",
       "mechanism": "临近减持日的新增供给预期压制个股弹性，即使板块强劲",
       "evidence": {
         "supporting": [
@@ -9246,13 +9250,17 @@
           {
             "date": "2026-11-26",
             "detail": "天味食品案例：RPS甜点区+hot板块+MA全合规，但Q3单季归母净利增速从+100%骤降至+1.5%(财联社10-28)——'业绩动量失速'比静态同比增速更灵敏，是动量入场的一票否决项"
+          },
+          {
+            "date": "2026-12-24",
+            "detail": "主动ETF连续多日减持居首(唐山港12-09/12-10，南方财经网)可作为扩展区RPS候选的降级理由，即使MA和板块均合规"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 2,
+      "sampleSize": 3,
       "hitRate": 1.0,
-      "confidence": 0.75,
+      "confidence": 0.8,
       "tags": [
         "entry-filter"
       ],
