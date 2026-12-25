@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-25",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.4,
+      "pnl_pct": 3.23,
+      "note": "铁路公路rank13/128 hot(ret5 -0.57%)；恐慌日逆势+1.77%，浮盈+3.23%；止损13.25不变，红利避险受益"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 10.89,
+      "pnl_pct": 0.74,
+      "note": "铁路公路rank13/128 hot；恐慌日+0.93%，浮盈+0.74%，前3日-3%线10.49未触；止损10.27"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.76,
+      "pnl_pct": 2.37,
+      "note": "计算机设备rank27/128 hot但ret5 -1.93%，排名向mid滑落；恐慌日+0.88%，浮盈+2.37%；融资deleveraging，不加仓，跟踪cold计数；止损34.11"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 28.92,
+      "pnl_pct": -0.58,
+      "note": "煤炭开采回升至rank62/128 mid，cold_days归零，板块冷3日规则未触发；浮亏-0.58%，距止损27.64约4.43%(WATCH)；距止损<3%或再入cold即主动卖出；12-21资金净流出4111.63万元(证券时报网)"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.47,
+      "pnl_pct": 12.67,
+      "note": "浮盈+12.67%，止损已在保本10.18；航运港口rank6/128 hot且ret5 +0.92%，是唯一板块收益为正的持仓；股价再创历史新高(证券时报网12-25)，红利港口股集体创新高(21世纪经济报道12-25)；未到+20%，让利润奔跑"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.77,
+      "pnl_pct": 2.54,
+      "note": "调味发酵品Ⅱrank11/128 hot(ret5 -0.14%)；浮盈+2.54%；第15日(约12-31)收盘若低于15.84(+3%)即时间止损卖出，无例外；融资5日+26.75%(adding)"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 963587.36,
+    "dayPnl": 2412.0,
+    "dayReturnPct": 0.25,
+    "totalReturnPct": -3.64,
+    "unrealizedPnl": 8466.0,
+    "realizedPnl": -44878.64,
+    "cashPct": 80.08
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.1535,
+    "up": 735,
+    "down": 4787,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 29,
+    "limit_downs": 94,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.15:1, 0/3 major indices green, 29 limit-ups / 94 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "Breadth 0.15:1 恐慌(735涨/4787跌，29涨停/94跌停)，上证-0.73%/深成-1.60%/创业板-2.18%全红，entry_regime=panic硬性禁止开仓。Hot sectors (top 5): 国有大行+2.89%、股份行+2.72%、保险+2.65%、城商行+1.20%、软件开发+0.97%。Cold sectors (bottom 5): 元件-11.89%、焦炭-10.39%、半导体-9.93%、通信设备-9.18%、渔业-8.74%。Position sector alignment: 5/6 positions in hot sectors。科技硬件系统性退潮，资金避险至红利(21世纪经济报道：青岛港、唐山港等创历史新高)。IV：50ETF排名0%(极低)、创业板53.9%，整体中性36%。今日不开仓；持仓全部HOLD；青岛港止损维持保本10.18，天味第15日(约12-31)时间止损待检，陕煤距止损4.43%警戒。注：sector_rank成分表沿用11-21版本。"
+  }
+}

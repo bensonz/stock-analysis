@@ -1,0 +1,206 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": 2.89,
+        "trend": "accelerating"
+      },
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": 2.72,
+        "trend": "accelerating"
+      },
+      {
+        "name": "保险Ⅱ",
+        "5d_pct": 2.65,
+        "trend": "accelerating"
+      },
+      {
+        "name": "城商行Ⅱ",
+        "5d_pct": 1.2,
+        "trend": "steady"
+      },
+      {
+        "name": "软件开发",
+        "5d_pct": 0.97,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": -11.89,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "焦炭Ⅱ",
+        "5d_pct": -10.39,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "半导体",
+        "5d_pct": -9.93,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": -9.18,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "渔业",
+        "5d_pct": -8.74,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "5/6 positions in hot sectors（仅青岛港所属航运港口ret5为正；陕西煤业煤炭开采rank62 mid）",
+    "regime": "恐慌盘，科技硬件系统性退潮，资金避险至银行/保险/红利港口高速；128个板块中仅前9个5日收益为正"
+  },
+  "position_decisions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "铁路公路rank13/128 hot(ret5 -0.57%)；恐慌日逆势+1.77%，浮盈+3.23%；止损13.25不变，红利避险受益",
+      "sector_rank": "rank13/128 hot",
+      "new_stop": null,
+      "pnl_pct": 3.23,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "reason": "铁路公路rank13/128 hot；恐慌日+0.93%，浮盈+0.74%，前3日-3%线10.49未触；止损10.27",
+      "sector_rank": "rank13/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.74,
+      "days_held": 1,
+      "exit_price": null
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "reason": "计算机设备rank27/128 hot但ret5 -1.93%，排名向mid滑落；恐慌日+0.88%，浮盈+2.37%；融资deleveraging，不加仓，跟踪cold计数；止损34.11",
+      "sector_rank": "rank27/128 hot",
+      "new_stop": null,
+      "pnl_pct": 2.37,
+      "days_held": 4,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "煤炭开采回升至rank62/128 mid，cold_days归零，板块冷3日规则未触发；浮亏-0.58%，距止损27.64约4.43%(WATCH)；距止损<3%或再入cold即主动卖出；12-21资金净流出4111.63万元(证券时报网)",
+      "sector_rank": "rank62/128 mid",
+      "new_stop": null,
+      "pnl_pct": -0.58,
+      "days_held": 6,
+      "exit_price": null
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "浮盈+12.67%，止损已在保本10.18；航运港口rank6/128 hot且ret5 +0.92%，是唯一板块收益为正的持仓；股价再创历史新高(证券时报网12-25)，红利港口股集体创新高(21世纪经济报道12-25)；未到+20%，让利润奔跑",
+      "sector_rank": "rank6/128 hot",
+      "new_stop": null,
+      "pnl_pct": 12.67,
+      "days_held": 11,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "调味发酵品Ⅱrank11/128 hot(ret5 -0.14%)；浮盈+2.54%；第15日(约12-31)收盘若低于15.84(+3%)即时间止损卖出，无例外；融资5日+26.75%(adding)",
+      "sector_rank": "rank11/128 hot",
+      "new_stop": null,
+      "pnl_pct": 2.54,
+      "days_held": 11,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "reason": "恐慌盘硬性禁止开仓(涨跌比0.15:1、94只跌停)；形态合规(城商行rank4且ret5 +1.2%，dist_ma5 +1.0%)，但融资deleveraging",
+      "rps120": 94.83
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "恐慌盘硬性禁止开仓；50ETF IV排名0，即使放行也只能半仓",
+      "rps120": 94.59
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "reason": "恐慌盘硬性禁止开仓；融资deleveraging(5日-6.22%)",
+      "rps120": 93.78
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "reason": "恐慌盘硬性禁止开仓；国有大行rank1，有1个估值风险因子",
+      "rps120": 94.33
+    },
+    {
+      "code": "600428",
+      "name": "中远海特",
+      "reason": "RPS>95%且dist_ma10 +8.5%、dist_ma20 +12.7%，违反均线距离规则",
+      "rps120": 98.97
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "通信设备rank125 cold、cold_days 3，属禁买区",
+      "rps120": 99.27
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体rank126 cold、cold_days 4",
+      "rps120": 95.43
+    },
+    {
+      "code": "300628",
+      "name": "亿联网络",
+      "reason": "通信设备cold，且12-11刚因板块冷3日卖出",
+      "rps120": 96.94
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "恐慌日(涨跌比0.15:1、94只跌停)红利/高速/港口持仓6只中5只收红(粤高速+1.77%、青岛港+3.52%)：弱市中选择防御板块的持仓能显著降低组合回撤，恐慌盘正确动作是持有防御赢家、不开新仓",
+      "type": "observation",
+      "tags": [
+        "sector",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h077",
+      "mechanism": "科技去杠杆时资金避险流入高股息资产，形成逆向资金流"
+    },
+    {
+      "text": "恐慌盘中128个板块仅前9个5日收益为正，hot标签大量为'跌得少'；未来放行后ret5>0这一条将成为主要筛选门槛，候选应优先看银行/保险/港口",
+      "type": "heuristic",
+      "tags": [
+        "sector",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": null,
+      "mechanism": "排名是相对指标，在普跌环境下失去趋势含义"
+    }
+  ],
+  "market_summary": "Breadth 0.15:1 恐慌(735涨/4787跌，29涨停/94跌停)，上证-0.73%/深成-1.60%/创业板-2.18%全红，entry_regime=panic硬性禁止开仓。Hot sectors (top 5): 国有大行+2.89%、股份行+2.72%、保险+2.65%、城商行+1.20%、软件开发+0.97%。Cold sectors (bottom 5): 元件-11.89%、焦炭-10.39%、半导体-9.93%、通信设备-9.18%、渔业-8.74%。Position sector alignment: 5/6 positions in hot sectors。科技硬件系统性退潮，资金避险至红利(21世纪经济报道：青岛港、唐山港等创历史新高)。IV：50ETF排名0%(极低)、创业板53.9%，整体中性36%。今日不开仓；持仓全部HOLD；青岛港止损维持保本10.18，天味第15日(约12-31)时间止损待检，陕煤距止损4.43%警戒。注：sector_rank成分表沿用11-21版本。",
+  "market_sentiment": "bearish",
+  "market_call": "观望"
+}

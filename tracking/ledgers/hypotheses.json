@@ -5297,7 +5297,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-12-24",
+      "lastTested": "2026-12-25",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5588,13 +5588,17 @@
           {
             "date": "2026-12-24",
             "detail": "跌停数刚好越过30的阈值（31家）时，即使指数全红、涨跌比1.23，也会被判为panic硬封锁；应记录此类边界样本，回测f10阈值是否过敏感"
+          },
+          {
+            "date": "2026-12-25",
+            "detail": "恐慌日(涨跌比0.15:1、94只跌停)红利/高速/港口持仓6只中5只收红(粤高速+1.77%、青岛港+3.52%)：弱市中选择防御板块的持仓能显著降低组合回撤，恐慌盘正确动作是持有防御赢家、不开新仓"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 72,
+      "sampleSize": 73,
       "hitRate": 1.0,
-      "confidence": 0.986,
+      "confidence": 0.987,
       "tags": [
         "entry-filter",
         "position-sizing"
@@ -10728,6 +10732,34 @@
         "sector",
         "entry-filter",
         "position-sizing"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h241",
+      "text": "恐慌盘中128个板块仅前9个5日收益为正，hot标签大量为'跌得少'；未来放行后ret5>0这一条将成为主要筛选门槛，候选应优先看银行/保险/港口",
+      "type": "heuristic",
+      "status": "observation",
+      "created": "2026-12-25",
+      "lastTested": "2026-12-25",
+      "mechanism": "排名是相对指标，在普跌环境下失去趋势含义",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-25",
+            "detail": "恐慌盘中128个板块仅前9个5日收益为正，hot标签大量为'跌得少'；未来放行后ret5>0这一条将成为主要筛选门槛，候选应优先看银行/保险/港口"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "sector",
+        "entry-filter"
       ],
       "parentRule": null,
       "retiredDate": null,
