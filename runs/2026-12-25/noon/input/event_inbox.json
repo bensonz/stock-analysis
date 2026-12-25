@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-12-25",
+  "step_errors": [],
+  "promote": {
+    "promoted": 0,
+    "skipped": 0,
+    "reopened": 0,
+    "invalid": [],
+    "overrides": 0,
+    "warnings": [],
+    "pending": 0
+  },
+  "refresh": {
+    "fetched": 10,
+    "new": 6,
+    "pending": 6,
+    "expired": 0,
+    "ai_retired": 2,
+    "dup_existing": 0,
+    "below_threshold": 0,
+    "already_listed": 4,
+    "decided": 0,
+    "past": 0,
+    "dup_id": 0,
+    "dup_fuzzy": 0,
+    "fetch_errors": 0,
+    "empty_days": 10,
+    "errors": [],
+    "warnings": []
+  },
+  "triage": {
+    "attempted": 6,
+    "kept": 2,
+    "skipped": 4,
+    "high": 0,
+    "invalid": [],
+    "missing": [],
+    "unknown_ids": 0,
+    "error": null,
+    "decisions": [
+      {
+        "id": "wscn-20261229-658779e7",
+        "name": "中国摩尔线程MUSA开发者大会（MDC 2026）在北京举行",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "单一公司开发者大会，属行业会议，非系统性政策事件"
+      },
+      {
+        "id": "wscn-20261231-CN151359",
+        "name": "中国官方制造业PMI",
+        "decision": "skip",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "与日历已有12-31官方制造业PMI重复"
+      },
+      {
+        "id": "wscn-20270102-cb08f7cc",
+        "name": "美国特朗普表示将签署《2026年出口管制现代化法案》，10天签署期限至1月2日",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "risk",
+        "reason": "美国出口管制立法落地，涉及对华科技限制，冲击半导体等板块；属预期内事件，定为中等"
+      },
+      {
+        "id": "wscn-20270104-6f99445f",
+        "name": "美国第120届国会宣誓就职（美东1月3日正午）",
+        "decision": "skip",
+        "impact": "low",
+        "direction": "two_sided",
+        "reason": "新国会宣誓属程序性事件，选举结果已知，难以单独驱动A股"
+      },
+      {
+        "id": "wscn-20270108-US121058",
+        "name": "美国12月非农就业人口变动(万人)",
+        "decision": "skip",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "与日历已有1-11美国非农就业重复"
+      },
+      {
+        "id": "wscn-20270113-US111017",
+        "name": "美国12月CPI同比",
+        "decision": "keep",
+        "impact": "medium",
+        "direction": "two_sided",
+        "reason": "美国CPI是1月FOMC前的关键通胀数据，影响美债利率与汇率，进而影响北向资金"
+      }
+    ],
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "tokens_in": 2278,
+    "tokens_out": 783
+  },
+  "pending_items": []
+}

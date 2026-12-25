@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "hypotheses": [
     {
       "id": "h001",
@@ -4912,7 +4912,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-24",
+      "lastTested": "2026-12-25",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5267,6 +5267,10 @@
           {
             "date": "2026-12-24",
             "detail": "防御轮动第3日中，红利内部分化：公路/港口/银行持续走强，而煤炭开采ret5-2.43%滑至rank89——'防御'标签不等于同步受益，持仓煤炭需按cold计数而非按防御属性宽容"
+          },
+          {
+            "date": "2026-12-25",
+            "detail": "0.19:1恐慌日，hot且ret5>0板块的持仓(青岛港+3.25%、粤高速+1.27%、招商公路+1.11%)全部逆势收红，而hot band但ret5<0的三鑫医疗-2.16%触及CRITICAL止损区——ret5>0过滤在持仓端同样有效"
           }
         ],
         "contradicting": [
@@ -5276,7 +5280,7 @@
           }
         ]
       },
-      "sampleSize": 89,
+      "sampleSize": 90,
       "hitRate": 0.989,
       "confidence": 0.978,
       "tags": [

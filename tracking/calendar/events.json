@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "note": "手动维护的前瞻事件日历（scripts/event_calendar.py 读取；到期/失效条目请及时清理）。tz=US 的事件影响其后第一个A股交易日。direction: risk(默认)|supportive|two_sided。 【数字纪律】notes 中禁止出现未经复测的数字或\"历史规律\"——任何统计口径的断言必须先用真实数据复测并标注 n 与口径（教训: 2026-08-04 政治局+2%小盘占优系模型folklore, 实测≈0, 见 git log）。 每条必须带 source（URL或可重算的脚本/口径说明）。",
   "events": [
     {
@@ -197,6 +197,34 @@
       "inbox_id": "wscn-20270206-3d1a8ac8",
       "decided_by": "ai",
       "reason": "DeepSeek申报科创板牵动AI板块情绪，可能提振题材，也可能分流资金；属板块级而非全市场影响"
+    },
+    {
+      "date": "2027-01-02",
+      "tz": "US",
+      "name": "美国特朗普表示将签署《2026年出口管制现代化法案》，10天签署期限至1月2日",
+      "kind": "other",
+      "certainty": "scheduled",
+      "impact": "medium",
+      "direction": "risk",
+      "notes": "北京时间 2027-01-02 00:00（华尔街见闻财经日历）",
+      "source": "华尔街见闻财经日历 imp=4",
+      "inbox_id": "wscn-20270102-cb08f7cc",
+      "decided_by": "ai",
+      "reason": "美国出口管制立法落地，涉及对华科技限制，冲击半导体等板块；属预期内事件，定为中等"
+    },
+    {
+      "date": "2027-01-13",
+      "tz": "US",
+      "name": "美国12月CPI同比",
+      "kind": "other",
+      "certainty": "scheduled",
+      "impact": "medium",
+      "direction": "two_sided",
+      "notes": "北京时间 2027-01-13 21:30（华尔街见闻财经日历）",
+      "source": "https://wallstreetcn.com/calendar/US111017/overview",
+      "inbox_id": "wscn-20270113-US111017",
+      "decided_by": "ai",
+      "reason": "美国CPI是1月FOMC前的关键通胀数据，影响美债利率与汇率，进而影响北向资金"
     }
   ]
 }

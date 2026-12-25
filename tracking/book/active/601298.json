@@ -16,7 +16,7 @@
   "entryPrice": 10.18,
   "targetPrice": 11.7,
   "stopLoss": 9.67,
-  "currentStop": 9.67,
+  "currentStop": 10.18,
   "allocation_pct": 5.0,
   "shares": 4000,
   "allocatedCapital": 40720.0,
@@ -196,6 +196,16 @@
       "change_pct": 8.84,
       "action": "HOLD",
       "note": "航运港口rank7/128 hot、ret5+1.63%；浮盈+8.84%，盘中高11.17未及+10%保本线11.20，触及即上移止损至10.18；12-29临时股东会审议19.18亿元收购董矿70%(腾讯新闻)"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "noon",
+      "price": 11.44,
+      "change_pct": 12.38,
+      "action": "RAISE_STOP",
+      "note": "浮盈+12.38%超过+10%，按Rule5止损上移至保本10.18；航运港口rank7/128 hot、ret5+1.63%；股价再创历史新高(证券时报网12-25)；12-29临时股东会审议收购董矿70%",
+      "old_stop": 9.67,
+      "new_stop": 10.18
     }
   ],
   "exitDate": null,
@@ -205,6 +215,6 @@
   "holdingDays": null,
   "lessonLearned": null,
   "createdAt": "2026-12-10T11:41:57.516098+08:00",
-  "updatedAt": "2026-12-24T15:08:06.350978+08:00",
+  "updatedAt": "2026-12-25T11:38:11.205320+08:00",
   "trackerVersion": "2.1"
 }

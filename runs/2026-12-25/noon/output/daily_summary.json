@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-25",
+  "actions": [
+    {
+      "code": "300453",
+      "name": "三鑫医疗",
+      "action": "SELL",
+      "price": 9.5,
+      "pnl_pct": -3.16,
+      "note": "浮亏-3.16%，stop_proximity CRITICAL距止损9.32仅1.89%，按h024主动止损；价在MA5(-2.9%)/MA10(-3.0%)下方，今日-2.16%弱于板块；医疗器械rank34/128虽hot但ret5-0.38%为负；近期仅理财/回购常规公告(证券日报12-11)无新催化"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "RAISE_STOP",
+      "price": 11.44,
+      "pnl_pct": 12.38,
+      "note": "浮盈+12.38%超过+10%，按Rule5止损上移至保本10.18；航运港口rank7/128 hot、ret5+1.63%；股价再创历史新高(证券时报网12-25)；12-29临时股东会审议收购董矿70%"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 28.97,
+      "pnl_pct": -0.41,
+      "note": "浮亏-0.41%，今日+1.01%；煤炭开采rank93/128 cold、cold_days=1，满3日机械卖出或距止损27.64<3%即卖；当前距止损4.59%(WATCH)，仓位仅1.5%"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.72,
+      "pnl_pct": 2.21,
+      "note": "调味发酵品Ⅱrank8/128 hot、ret5+1.63%；浮盈+2.21%回落至+3%下方，第15日(约12-31)收盘需≥15.84否则时间止损；止损14.61"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.84,
+      "pnl_pct": 2.59,
+      "note": "恐慌日逆势+1.10%，浮盈+2.59%；计算机设备rank26/128 hot但ret5-0.15%，科技整体走弱不加仓；止损34.11"
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.33,
+      "pnl_pct": 2.72,
+      "note": "铁路公路rank6/128 hot、ret5+1.65%；恐慌日+1.27%，浮盈+2.72%；止损13.25"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 10.91,
+      "pnl_pct": 0.93,
+      "note": "铁路公路rank6/128 hot；恐慌日+1.11%，浮盈+0.93%；止损10.27"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 963298.36,
+    "dayPnl": 2123.0,
+    "dayReturnPct": 0.22,
+    "totalReturnPct": -3.67,
+    "unrealizedPnl": 8177.0,
+    "realizedPnl": -44878.64,
+    "cashPct": 80.1
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.1869,
+    "up": 866,
+    "down": 4634,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 26,
+    "limit_downs": 39,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.19:1, 0/3 major indices green, 26 limit-ups / 39 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "Breadth 0.19:1恐慌（866涨/4634跌，26涨停/39跌停），三大指数全绿，科创50 -2.54%，entry_regime=panic硬拦截新仓。IV：50ETF IV Rank 0%极度自满、500/创业板约51-54%偏高，均值36.3%中性。Hot sectors (top5): 医疗服务+3.42%、国有大行+2.60%、照明设备+2.16%、股份行+2.15%、影视院线+1.83%。Cold sectors (bottom5): 元件-9.61%、焦炭-7.56%、通信设备-6.65%、玻璃玻纤-6.50%、半导体-6.43%。Position sector alignment: 6/7 hot band（4/7 hot且ret5>0），陕煤处cold。科技→高股息防御轮动延续。操作：卖出三鑫医疗(CRITICAL止损区)，青岛港止损上移保本10.18，其余持有，不开新仓。注：sector_rank成分表沿用11-21版本。"
+  }
+}

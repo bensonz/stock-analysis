@@ -14,25 +14,9 @@
 > `date`、`tz` (US=影响其后第一个A股交易日 / CN=当日)、`kind`、`note`。不要改 `ai:`、`src:` 和 `id:` 三行（🤖 可留可删）。
 > 标题日期 = A股影响日，由 date+tz 推算，重写时刷新。规则与局限: docs/EVENT_INBOX/DECISIONS.md
 
-_更新: 2026-12-24 · 共 7 条 · 待定 0 条_
+_更新: 2026-12-25 · 共 11 条 · 待定 0 条_
 
-## 2026-12-24 (T-0) 美国 — 美国11月PCE物价指数同比
-- [x] keep 🤖   impact: medium   direction: two_sided
-  date: 2026-12-23   tz: US   kind: macro_release
-  note:
-  ai: 保留 · medium/two_sided · 美联储首选通胀指标，影响降息预期、美债与汇率；非决议本身，定中级（claude-opus-5-5，2026-12-21）
-  src: wallstreetcn imp=4 北京 2026-12-23 21:30 | https://wallstreetcn.com/calendar/US111033/overview
-  id: wscn-20261223-US111033
-
-## 2026-12-24 (T-0) 美国 — 美国11月PCE物价指数环比
-- [-] keep 🤖   impact: medium   direction: two_sided
-  date: 2026-12-23   tz: US   kind: macro_release
-  note:
-  ai: 跳过 · medium/two_sided · 与PCE同比同一时刻发布，已由同比条目覆盖，避免重复（claude-opus-5-5，2026-12-21）
-  src: wallstreetcn imp=4 北京 2026-12-23 21:30 | https://wallstreetcn.com/calendar/US111046/overview
-  id: wscn-20261223-US111046
-
-## 2026-12-29 (T-5) 中国 — 中国商务部对部分腿式机器人相关物项实施出口管制
+## 2026-12-29 (T-4) 中国 — 中国商务部对部分腿式机器人相关物项实施出口管制
 - [x] keep 🤖   impact: medium   direction: risk
   date: 2026-12-29   tz: CN   kind: other
   note:
@@ -40,7 +24,31 @@ _更新: 2026-12-24 · 共 7 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-29 12:02 |
   id: wscn-20261229-16043344
 
-## 2027-01-04 (T-11) 美国 — 1月3日：美国第120届国会宣誓就职
+## 2026-12-29 (T-4) 中国 — 中国摩尔线程MUSA开发者大会（MDC 2026）在北京举行
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2026-12-29   tz: CN   kind: other
+  note:
+  ai: 跳过 · low/two_sided · 单一公司开发者大会，属行业会议，非系统性政策事件（claude-opus-5-5，2026-12-25）
+  src: wallstreetcn imp=4 北京 2026-12-29 09:00 |
+  id: wscn-20261229-658779e7
+
+## 2026-12-31 (T-6) 中国 — 中国官方制造业PMI
+- [-] keep 🤖   impact: medium   direction: two_sided
+  date: 2026-12-31   tz: CN   kind: macro_release
+  note:
+  ai: 跳过 · medium/two_sided · 与日历已有12-31官方制造业PMI重复（claude-opus-5-5，2026-12-25）
+  src: wallstreetcn imp=4 北京 2026-12-31 09:30 | https://wallstreetcn.com/calendar/CN151359/overview
+  id: wscn-20261231-CN151359
+
+## 2027-01-04 (T-10) 美国 — 美国特朗普表示将签署《2026年出口管制现代化法案》，10天签署期限至1月2日
+- [x] keep 🤖   impact: medium   direction: risk
+  date: 2027-01-02   tz: US   kind: other
+  note:
+  ai: 保留 · medium/risk · 美国出口管制立法落地，涉及对华科技限制，冲击半导体等板块；属预期内事件，定为中等（claude-opus-5-5，2026-12-25）
+  src: wallstreetcn imp=4 北京 2027-01-02 00:00 |
+  id: wscn-20270102-cb08f7cc
+
+## 2027-01-04 (T-10) 美国 — 1月3日：美国第120届国会宣誓就职
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-03   tz: US   kind: other
   note:
@@ -48,7 +56,15 @@ _更新: 2026-12-24 · 共 7 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-03 12:02 |
   id: wscn-20270103-03b7842e
 
-## 2027-01-06 (T-13) 美国 — 美国黄仁勋在CES 2027发表主题演讲
+## 2027-01-04 (T-10) 美国 — 美国第120届国会宣誓就职（美东1月3日正午）
+- [-] keep 🤖   impact: low   direction: two_sided
+  date: 2027-01-03   tz: US   kind: other
+  note:
+  ai: 跳过 · low/two_sided · 新国会宣誓属程序性事件，选举结果已知，难以单独驱动A股（claude-opus-5-5，2026-12-25）
+  src: wallstreetcn imp=4 北京 2027-01-04 01:00 |
+  id: wscn-20270104-6f99445f
+
+## 2027-01-06 (T-12) 美国 — 美国黄仁勋在CES 2027发表主题演讲
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-05   tz: US   kind: other
   note:
@@ -56,7 +72,23 @@ _更新: 2026-12-24 · 共 7 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-06 04:00 |
   id: wscn-20270106-5d2629df
 
-## 2027-01-18 (T-25) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
+## 2027-01-11 (T-17) 美国 — 美国12月非农就业人口变动(万人)
+- [-] keep 🤖   impact: medium   direction: two_sided
+  date: 2027-01-08   tz: US   kind: other
+  note:
+  ai: 跳过 · medium/two_sided · 与日历已有1-11美国非农就业重复（claude-opus-5-5，2026-12-25）
+  src: wallstreetcn imp=4 北京 2027-01-08 21:30 | https://wallstreetcn.com/calendar/US121058/overview
+  id: wscn-20270108-US121058
+
+## 2027-01-14 (T-20) 美国 — 美国12月CPI同比
+- [x] keep 🤖   impact: medium   direction: two_sided
+  date: 2027-01-13   tz: US   kind: other
+  note:
+  ai: 保留 · medium/two_sided · 美国CPI是1月FOMC前的关键通胀数据，影响美债利率与汇率，进而影响北向资金（claude-opus-5-5，2026-12-25）
+  src: wallstreetcn imp=4 北京 2027-01-13 21:30 | https://wallstreetcn.com/calendar/US111017/overview
+  id: wscn-20270113-US111017
+
+## 2027-01-18 (T-24) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-18   tz: CN   kind: other
   note:
@@ -64,7 +96,7 @@ _更新: 2026-12-24 · 共 7 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-18 00:00 |
   id: wscn-20270118-7236a547
 
-## 2027-02-08 (T-46) 中国 — 中国DeepSeek向上海证券交易所提交科创板上市申请（最迟2027年2月6日）
+## 2027-02-08 (T-45) 中国 — 中国DeepSeek向上海证券交易所提交科创板上市申请（最迟2027年2月6日）
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2027-02-06   tz: CN   kind: other
   note:
