@@ -1,0 +1,82 @@
+{
+  "provider": "anthropic",
+  "primary_model": "claude-opus-5-5",
+  "decision_source": "Claude primary",
+  "input_tokens": 523590,
+  "output_tokens": 7436,
+  "rounds": 3,
+  "duration_sec": 73.3,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=A股+12月28日+收盘+银行+航运港口+科创50",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=青岛港+董矿+临时股东会+12月29日",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=天味食品+最新消息+12月",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=海康威视+12月28日",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=动力煤价格+秦皇岛+12月下旬+陕西煤业",
+        "maxChars": 3000
+      },
+      "result_length": 3000
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "青岛港"
+      },
+      "result_length": 1958
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "银行板块"
+      },
+      "result_length": 2086
+    }
+  ],
+  "fallback_used": false,
+  "cache_creation_input_tokens": 181325,
+  "cache_read_input_tokens": 342257
+}
