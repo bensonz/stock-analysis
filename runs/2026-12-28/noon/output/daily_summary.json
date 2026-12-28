@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-28",
+  "actions": [
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.51,
+      "pnl_pct": 13.07,
+      "note": "浮盈+13.07%，止损已在保本10.18；航运港口rank6/128 hot且ret5+0.92%；股价再创历史新高、融资客加仓(证券时报网12-28)；12-29临时股东会审议收购董矿，到+20%(12.22)再上移止损至+10%"
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.32,
+      "pnl_pct": 2.65,
+      "note": "浮盈+2.65%，铁路公路rank13/128 hot(ret5 -0.57%)；距止损13.25约7.5%，无触发"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 10.9,
+      "pnl_pct": 0.83,
+      "note": "浮盈+0.83%，前3日-3%卖线10.49未触；铁路公路rank13/128 hot；止损10.27"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.57,
+      "pnl_pct": 1.84,
+      "note": "浮盈+1.84%；计算机设备rank27/128 hot但ret5 -1.93%，接近mid；融资余额下降，不加仓；止损34.11"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.12,
+      "pnl_pct": 0.1,
+      "note": "浮盈+0.10%；煤炭开采rank62/128 mid，cold_days=0；止损27.64；约01-08第15日未达+3%(29.96)即时间止损"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.57,
+      "pnl_pct": 1.24,
+      "note": "浮盈+1.24%，check_time_decay显示12/15日；第15日(约12-31)收盘低于15.84即卖出，无例外；12-25公告以1.51亿元增持坛坛香至91.79%(上证报)，属小规模外延，不算强催化；调味发酵品rank11/128 hot"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 6,
+    "totalEquity": 962818.36,
+    "dayPnl": -769.0,
+    "dayReturnPct": -0.08,
+    "totalReturnPct": -3.72,
+    "unrealizedPnl": 7697.0,
+    "realizedPnl": -44878.64,
+    "cashPct": 80.14
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.7223,
+    "up": 2266,
+    "down": 3137,
+    "positive_indices": [
+      "创业板指"
+    ],
+    "negative_indices": [
+      "上证指数",
+      "深证成指"
+    ],
+    "limit_ups": 45,
+    "limit_downs": 40,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.72:1, 1/3 major indices green, 45 limit-ups / 40 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "涨跌比0.72:1(2266涨/3137跌)，45涨停/40跌停，跌停超过30家触发panic硬性禁止开仓；仅创业板指+0.48%收红；涨跌幅集中在跌0-2%，缩量阴跌(财联社：半日7667亿，缩量98亿)。热点：光纤/玻纤/元件/通信设备单日反弹，但5日排名仍在末尾(元件128/128)；贵金属、养殖领跌。Hot sectors(5d)：国有大行+2.89%、股份行+2.72%、保险+2.65%、城商行+1.20%、软件开发+0.97%。Cold sectors(5d)：元件-11.89%、焦炭-10.39%、半导体-9.93%、通信设备-9.18%、渔业-8.74%。Position sector alignment：5/6在hot。IV：整体中性37.7%，50ETF 3.2%极低(按规则减半仓)，创业板55%偏高。sector_rank数据截至12-25且成分表沿用11-21版本。今日不开新仓，6只持仓全部持有；天味食品约12-31到第15日时间止损检查，青岛港12-29股东会，止损在保本价。"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": 2.89,
+        "trend": "steady"
+      },
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": 2.72,
+        "trend": "steady"
+      },
+      {
+        "name": "保险Ⅱ",
+        "5d_pct": 2.65,
+        "trend": "steady"
+      },
+      {
+        "name": "城商行Ⅱ",
+        "5d_pct": 1.2,
+        "trend": "steady"
+      },
+      {
+        "name": "软件开发",
+        "5d_pct": 0.97,
+        "trend": "steady"
+      },
+      {
+        "name": "航运港口",
+        "5d_pct": 0.92,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "元件",
+        "5d_pct": -11.89,
+        "trend": "deteriorating（今日单日反弹+2.37%）"
+      },
+      {
+        "name": "焦炭Ⅱ",
+        "5d_pct": -10.39,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "半导体",
+        "5d_pct": -9.93,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "通信设备",
+        "5d_pct": -9.18,
+        "trend": "deteriorating（今日单日反弹+2.37%）"
+      },
+      {
+        "name": "渔业",
+        "5d_pct": -8.74,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "5/6 持仓在hot板块(铁路公路×2、计算机设备、航运港口、调味发酵品)，陕西煤业所在煤炭开采为mid(62/128)；仅航运港口ret5为正",
+    "regime": "红利/金融防御板块领先、科技深度超跌；今日科技单日反弹而5日仍垫底，属超跌反弹不是轮动"
+  },
+  "position_decisions": [
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "浮盈+13.07%，止损已在保本10.18；航运港口rank6/128 hot且ret5+0.92%；股价再创历史新高、融资客加仓(证券时报网12-28)；12-29临时股东会审议收购董矿，到+20%(12.22)再上移止损至+10%",
+      "sector_rank": "6/128 hot",
+      "new_stop": null,
+      "pnl_pct": 13.07,
+      "days_held": 12,
+      "exit_price": null
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "浮盈+2.65%，铁路公路rank13/128 hot(ret5 -0.57%)；距止损13.25约7.5%，无触发",
+      "sector_rank": "13/128 hot",
+      "new_stop": null,
+      "pnl_pct": 2.65,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "reason": "浮盈+0.83%，前3日-3%卖线10.49未触；铁路公路rank13/128 hot；止损10.27",
+      "sector_rank": "13/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.83,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "reason": "浮盈+1.84%；计算机设备rank27/128 hot但ret5 -1.93%，接近mid；融资余额下降，不加仓；止损34.11",
+      "sector_rank": "27/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.84,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "浮盈+0.10%；煤炭开采rank62/128 mid，cold_days=0；止损27.64；约01-08第15日未达+3%(29.96)即时间止损",
+      "sector_rank": "62/128 mid",
+      "new_stop": null,
+      "pnl_pct": 0.1,
+      "days_held": 7,
+      "exit_price": null
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "reason": "浮盈+1.24%，check_time_decay显示12/15日；第15日(约12-31)收盘低于15.84即卖出，无例外；12-25公告以1.51亿元增持坛坛香至91.79%(上证报)，属小规模外延，不算强催化；调味发酵品rank11/128 hot",
+      "sector_rank": "11/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.24,
+      "days_held": 12,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "601077",
+      "name": "渝农商行",
+      "reason": "系统判定panic，硬性禁止开仓；农商行rank7 hot且ret5+0.81%，RPS120 89.51在甜点区，市场恢复后优先评估",
+      "rps120": 89.51
+    },
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "reason": "硬性禁止开仓；融资余额下降(chg5 -10.41%)，rps20仅33",
+      "rps120": 94.83
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "reason": "硬性禁止开仓；50ETF代理IV Rank 3.2%需减半仓，融资余额下降",
+      "rps120": 94.59
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "reason": "硬性禁止开仓；rps20仅8.55，短期动能弱",
+      "rps120": 94.33
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "reason": "硬性禁止开仓；融资余额下降(chg5 -9.59%)",
+      "rps120": 93.78
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "reason": "硬性禁止开仓；12-15因板块连续3日cold刚卖出，重入需说明价位/形态/催化有何不同，目前说不出",
+      "rps120": 92.24
+    },
+    {
+      "code": "601816",
+      "name": "京沪高铁",
+      "reason": "硬性禁止开仓；融资余额下降(chg5 -9.97%)",
+      "rps120": 94.11
+    },
+    {
+      "code": "601298",
+      "name": "青岛港(加仓)",
+      "reason": "已持有，不加仓；RPS120>95",
+      "rps120": 97.41
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "reason": "通信设备rank125/128 cold、cold_days=3；RPS>95",
+      "rps120": 99.27
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体rank126 cold；今日的反弹只是超跌反弹",
+      "rps120": 95.43
+    },
+    {
+      "code": "002164",
+      "name": "宁波东力",
+      "reason": "RPS>95超出上限",
+      "rps120": 99.8
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "当日1日涨幅榜前3(元件/通信设备/玻璃玻纤)恰为5日排名倒数1/4/8时，属超跌反弹而非轮动，不应据此转向科技",
+      "type": "observation",
+      "tags": [
+        "sector",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h019",
+      "mechanism": "单日空头回补不改变5日资金流向，cold板块需持续数日才能摆脱cold"
+    },
+    {
+      "text": "指数近乎平盘(上证-0.09%)也可能因跌停≥30触发panic硬性禁止开仓，个股层面的风险比指数显示的更大",
+      "type": "signal",
+      "tags": [
+        "entry-filter",
+        "timing"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h077",
+      "mechanism": "指数被权重股托住，跌停数更能反映个股层面的去杠杆"
+    }
+  ],
+  "market_summary": "涨跌比0.72:1(2266涨/3137跌)，45涨停/40跌停，跌停超过30家触发panic硬性禁止开仓；仅创业板指+0.48%收红；涨跌幅集中在跌0-2%，缩量阴跌(财联社：半日7667亿，缩量98亿)。热点：光纤/玻纤/元件/通信设备单日反弹，但5日排名仍在末尾(元件128/128)；贵金属、养殖领跌。Hot sectors(5d)：国有大行+2.89%、股份行+2.72%、保险+2.65%、城商行+1.20%、软件开发+0.97%。Cold sectors(5d)：元件-11.89%、焦炭-10.39%、半导体-9.93%、通信设备-9.18%、渔业-8.74%。Position sector alignment：5/6在hot。IV：整体中性37.7%，50ETF 3.2%极低(按规则减半仓)，创业板55%偏高。sector_rank数据截至12-25且成分表沿用11-21版本。今日不开新仓，6只持仓全部持有；天味食品约12-31到第15日时间止损检查，青岛港12-29股东会，止损在保本价。",
+  "market_sentiment": "bearish",
+  "market_call": "观望"
+}
