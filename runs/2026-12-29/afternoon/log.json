@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-29",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1798527932.238878,
+      "errors": [],
+      "end": 1798527993.7262452,
+      "duration_sec": 61.5
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8045,
+      "tokens": {
+        "input_tokens": 570996,
+        "output_tokens": 8037
+      },
+      "rounds": 3,
+      "tool_calls_count": 8,
+      "duration_sec": 76.8,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1798528071.3098292,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h077 (rule): +1 supporting evidence → hitRate=100%, n=76",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=129",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-29",
+        "status": "ok",
+        "checked": 8,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 2,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "601225",
+                "name": "陕西煤业",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 28.82,
+                "stopLoss": 27.64,
+                "distance_pct": 4.09,
+                "suggestion": "🟠 WATCH — 4.1% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "603317",
+                "name": "天味食品",
+                "rule": "time_decay",
+                "severity": "INFO",
+                "trading_days": 13,
+                "threshold": 15,
+                "pnl_pct": 1.82,
+                "is_commodity": false,
+                "suggestion": "APPROACHING threshold — 13/15 trading days, PnL=1.8%. Will trigger in 2 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1798528073.2830248,
+      "duration_sec": 2.0
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 601225 — 🟠 WATCH — 4.1% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_time_decay: 603317 — APPROACHING threshold — 13/15 trading days, PnL=1.8%. Will trigger in 2 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 140.3
+  }
+}

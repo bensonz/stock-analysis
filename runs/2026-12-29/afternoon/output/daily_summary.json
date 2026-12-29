@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-29",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.5,
+      "pnl_pct": 3.94,
+      "note": "浮盈+3.94%，铁路公路rank11/128 hot，无规则触发，止损13.25"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 10.88,
+      "pnl_pct": 0.65,
+      "note": "浮盈+0.65%，前3日卖线10.49未触，铁路公路rank11/128 hot，止损10.27"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "HOLD",
+      "price": 36.31,
+      "pnl_pct": 2.34,
+      "note": "今日新仓浮盈+2.34%，城商行Ⅱrank4/128且ret5+2.27%，盘中创新高(东方财富Choice 12-29)，止损33.71"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.33,
+      "pnl_pct": 1.17,
+      "note": "浮盈+1.17%，计算机设备回升至rank12/128 hot(cold_days=0)，融资deleveraging需盯，止损34.11"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "HOLD",
+      "price": 18.37,
+      "pnl_pct": 0.88,
+      "note": "今日新仓浮盈+0.88%，城商行Ⅱrank4/128且ret5+2.27%，止损17.30"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 28.82,
+      "pnl_pct": -0.93,
+      "note": "浮亏-0.93%，距止损4.09%(WATCH)，煤炭开采rank52/128 mid且ret5-3.94%，价在MA5/MA10下方；跌破约28.47按h024主动卖出，约01-08第15日未达29.96即时间止损"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.57,
+      "pnl_pct": 13.65,
+      "note": "浮盈+13.65%，止损已在保本10.18；航运港口rank6/128且ret5+1.17%；近一月11日创历史新高、融资客加仓(证券时报网12-28)；到12.22(+20%)上移止损至11.20"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.66,
+      "pnl_pct": 1.82,
+      "note": "13/15交易日浮盈+1.82%，调味发酵品Ⅱrank16/128 hot；第15日(约12-31)收盘低于15.84即卖出，无例外；止损14.61"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 8,
+    "totalEquity": 964342.36,
+    "dayPnl": 874.0,
+    "dayReturnPct": 0.09,
+    "totalReturnPct": -3.57,
+    "unrealizedPnl": 9221.0,
+    "realizedPnl": -44878.64,
+    "cashPct": 74.07
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 1.7769,
+    "up": 3472,
+    "down": 1954,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 69,
+    "limit_downs": 30,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 1.78:1, 3/3 major indices green, 69 limit-ups / 30 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "宽度1.78:1(3472涨/1954跌)，69涨停/30跌停，三大指数全红；跌停数正好触到30的硬线，entry_regime=panic硬封锁，今日不开新仓。热门板块：国有大行+2.86%/股份行+2.71%/保险+2.32%/城商行+2.27%/农商行+1.41%；冷门板块：焦炭-10.8%/房地产-10.1%/综合-9.08%/光伏-8.75%/消费电子-8.27%。持仓板块对齐：7/8在hot区间，仅3只所在板块ret5为正。IV整体中性(平均32.6%)，50ETF=0%偏自满。银行创新高，光大证券看好跨年保费增配(中证报12-29)。8只持仓全部HOLD；天味食品12-31到第15日，陕西煤业为最弱需盯。"
+  }
+}

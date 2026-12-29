@@ -67,15 +67,6 @@
         · 2026-12-08 afternoon phase2_to_phase3 硬闸门拦截
         · … 另有 35 次更早的
 
-  ▸ stock_list_fresh  [env]
-      4 次 / 3 天   2026-11-10 … 2026-12-14   最长连续 2
-      改这里: scripts/pricedb refresh_stock_list
-      执行:   python3 scripts/pricedb.py stocks && python3 scripts/pricedb.py update
-        · 2026-11-10 noon      股票列表未在当日刷新（最后 2026-11-09）
-        · 2026-12-08 noon      股票列表未在当日刷新（最后 2026-12-07）
-        · 2026-12-14 noon      股票列表未在当日刷新（最后 2026-12-11）
-        · 2026-12-14 afternoon 股票列表未在当日刷新（最后 2026-12-11）
-
   ▸ phase_failed  [env]
       16 次 / 16 天   2026-05-28 … 2026-12-22
       执行:   python3 scripts/run_daily.py --slot afternoon --run
@@ -84,6 +75,16 @@
         · 2026-12-08 afternoon 阶段 llm_analysis 失败
         · 2026-12-22 noon      阶段 unfinished 失败
         · … 另有 12 次更早的
+
+  ▸ stock_list_fresh  [env]
+      5 次 / 4 天   2026-11-10 … 2026-12-29   最长连续 2
+      改这里: scripts/pricedb refresh_stock_list
+      执行:   python3 scripts/pricedb.py stocks && python3 scripts/pricedb.py update
+        · 2026-12-08 noon      股票列表未在当日刷新（最后 2026-12-07）
+        · 2026-12-14 noon      股票列表未在当日刷新（最后 2026-12-11）
+        · 2026-12-14 afternoon 股票列表未在当日刷新（最后 2026-12-11）
+        · 2026-12-29 noon      股票列表未在当日刷新（最后 2026-12-28）
+        · … 另有 1 次更早的
 
 
 ## 已知并接受 (1)

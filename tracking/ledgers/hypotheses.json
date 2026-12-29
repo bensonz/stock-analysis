@@ -1302,7 +1302,7 @@
       "type": "heuristic",
       "status": "rule",
       "created": "2026-04-01",
-      "lastTested": "2026-12-28",
+      "lastTested": "2026-12-29",
       "mechanism": "Relative strength at the stock level decays quickly when sector flow turns against it; sector gravity tends to overwhelm single-name quality.",
       "evidence": {
         "supporting": [
@@ -1817,11 +1817,15 @@
           {
             "date": "2026-12-28",
             "detail": "当全市场128个板块中仅6个5日收益为正时，'hot band'的top30%大部分是跌得少的板块；Rule1的ret5>0条件实际把可买范围压缩至银行/保险/港口，应据此提前准备阻断解除后的复评名单(如渝农商行RPS89.81)"
+          },
+          {
+            "date": "2026-12-29",
+            "detail": "大跌市中hot区间39个板块里仅约6个ret5>0；'ret5必须为正'过滤把可开仓板块大幅收窄到金融/港口，避免在下跌板块里相对强度抄底"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 128,
+      "sampleSize": 129,
       "hitRate": 1.0,
       "confidence": 0.992,
       "tags": [
@@ -5305,7 +5309,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-12-28",
+      "lastTested": "2026-12-29",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5608,11 +5612,15 @@
           {
             "date": "2026-12-28",
             "detail": "跌停61家触发panic硬阻断时，即使银行板块ret5+3.81%持续走强也不开仓；红利板块强势不等于全市场风险可承受"
+          },
+          {
+            "date": "2026-12-29",
+            "detail": "跌停数正好落在30的硬线上，即使涨跌比1.78:1且三指数全红也被判panic；需事后复盘这类阈值边界封锁日之后的表现，检验阈值是否合理"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 75,
+      "sampleSize": 76,
       "hitRate": 1.0,
       "confidence": 0.987,
       "tags": [
