@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-29",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.33,
+      "pnl_pct": 2.72,
+      "note": "浮盈+2.72%，铁路公路rank9/128 hot，距止损13.25约7.5%，无规则触发"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 10.93,
+      "pnl_pct": 1.11,
+      "note": "浮盈+1.11%，前3日-3%卖线10.49未触；铁路公路rank9/128 hot；止损10.27"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 36.39,
+      "pnl_pct": 1.34,
+      "note": "浮盈+1.34%；计算机设备rank77/128 mid、cold_days=0；今日板块单日+2.95%但个股-0.44%跑输，融资deleveraging；进入cold满3日即机械卖出；止损34.11"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 28.83,
+      "pnl_pct": -0.89,
+      "note": "浮亏-0.89%，距止损27.64约4.13%(WATCH)；跌破约28.47(距止损<3%)按h024主动卖出；约01-08第15日未达29.96即时间止损"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.48,
+      "pnl_pct": 12.77,
+      "note": "浮盈+12.77%，止损已在保本10.18；航运港口rank4/128且ret5+2.06%为正；近一月11个交易日创历史新高、融资客加仓(证券时报网12-28)；到12.22(+20%)再上移止损至11.20"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.44,
+      "pnl_pct": 0.39,
+      "note": "13/15交易日，浮盈+0.39%；第15日(约12-31)收盘低于15.84(+3%)即卖出，无例外；坛坛香增持1.51亿(证券时报网12-25)不算强催化；止损14.61"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "OPEN",
+      "price": 35.48,
+      "note": "城商行Ⅱrank3/128(top2.3%)且ret5+2.39%；RPS120=93.01扩展区(板块top10%豁免)；dist_ma5+0.2%/ma10+1.2%/ma20+1.1%贴均线；0风险因子；今日盘中36.28创历史新高；IV代理500ETF深47%正常"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "OPEN",
+      "price": 18.21,
+      "note": "城商行Ⅱrank3/128且ret5+2.39%；RPS120=94.33扩展区(板块top10%豁免)；dist_ma5+0.5%/ma10+1.8%/ma20+2.1%；0风险因子；今日创历史新高；IV代理50ETF=0%按规则半仓(6%→3%)；融资deleveraging-9.98%为风险项"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 8,
+    "totalEquity": 962067.36,
+    "dayPnl": -1311.0,
+    "dayReturnPct": -0.14,
+    "totalReturnPct": -3.79,
+    "unrealizedPnl": 6946.0,
+    "realizedPnl": -44878.64,
+    "cashPct": 74.25
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 1.7276,
+    "up": 3438,
+    "down": 1990,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 53,
+    "limit_downs": 22,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 1.73:1, 3/3 major indices green, 53 limit-ups / 22 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [
+    {
+      "code": "002142",
+      "name": "宁波银行"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行"
+    }
+  ],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "广度1.73:1，三大指数全红，53家涨停/22家跌停；r4_7+r7_10+r10=510，略越过过热线。entry_regime strong，仓位1.0×。今日单日科技反弹(IT服务+3.75%)，5日维度仍是红利主导：Hot(5d): 国有大行+3.81%、股份行+3.39%、城商行+2.39%、航运港口+2.06%、保险+1.93%；Cold: 焦炭-12.10%、酒店餐饮-11.84%、元件-11.83%、消费电子-11.82%、半导体-11.65%。持仓板块对齐5/6在hot档。IV：50ETF=0%(半仓)，整体32.7%中性。未提供事件窗口数据；百度热搜有美古冲突标题，作为背景风险。新开城商行两只：宁波银行5%、杭州银行3%(半仓)；天味食品12-31为时间止损决定日。"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "provider": "anthropic",
+  "primary_model": "claude-opus-5-5",
+  "decision_source": "Claude primary",
+  "input_tokens": 561901,
+  "output_tokens": 10669,
+  "rounds": 3,
+  "duration_sec": 105.3,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=A股+12月29日+午盘+板块+软件+银行",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=青岛港+临时股东会+董矿+收购+12月29日",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=宁波银行+历史新高+12月",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=杭州银行+股价+创历史新高+12月",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_fetch",
+      "input": {
+        "url": "https://www.baidu.com/s?wd=银行板块+资金+12月28日+红利",
+        "maxChars": 4000
+      },
+      "result_length": 4000
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "青岛港"
+      },
+      "result_length": 1958
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "银行板块"
+      },
+      "result_length": 2101
+    },
+    {
+      "pass": "P1",
+      "round": 2,
+      "tool": "finance_news",
+      "input": {
+        "query": "天味食品"
+      },
+      "result_length": 2095
+    }
+  ],
+  "fallback_used": false,
+  "cache_creation_input_tokens": 197081,
+  "cache_read_input_tokens": 364812
+}

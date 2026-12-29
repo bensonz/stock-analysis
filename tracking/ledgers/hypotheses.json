@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "hypotheses": [
     {
       "id": "h001",
@@ -7755,7 +7755,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-08-11",
-      "lastTested": "2026-12-18",
+      "lastTested": "2026-12-29",
       "mechanism": null,
       "evidence": {
         "supporting": [
@@ -7954,13 +7954,17 @@
           {
             "date": "2026-12-18",
             "detail": "RPS扩展区豁免只代表可以买，不代表应该买；MA5低于MA20或有股本供给事件(配售)时应否决"
+          },
+          {
+            "date": "2026-12-29",
+            "detail": "下跌市里Rule 1的ret5>0过滤把候选池压缩到仅6个板块(银行+港口+保险)，此时RPS 95上限成为主要筛选力量，大部分银行和港口标的因RPS>95被剔除"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 49,
+      "sampleSize": 50,
       "hitRate": 1.0,
-      "confidence": 0.98,
+      "confidence": 0.981,
       "tags": [
         "entry-filter"
       ],
@@ -10776,6 +10780,34 @@
       "tags": [
         "sector",
         "entry-filter"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h242",
+      "text": "入场前要检查分红除息日：除息幅度约3%会机械占用-5%止损空间的六成，除息前2周内不开该股新仓",
+      "type": "rule",
+      "status": "observation",
+      "created": "2026-12-29",
+      "lastTested": "2026-12-29",
+      "mechanism": "除息导致价格机械下调，但止损线按原入场价计算",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-29",
+            "detail": "入场前要检查分红除息日：除息幅度约3%会机械占用-5%止损空间的六成，除息前2周内不开该股新仓"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "entry-filter",
+        "timing"
       ],
       "parentRule": null,
       "retiredDate": null,

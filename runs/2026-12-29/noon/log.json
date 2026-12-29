@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-29",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1798515333.8041432,
+      "errors": [],
+      "end": 1798515397.855191,
+      "duration_sec": 64.1
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 9048,
+      "tokens": {
+        "input_tokens": 561901,
+        "output_tokens": 10669
+      },
+      "rounds": 3,
+      "tool_calls_count": 8,
+      "duration_sec": 105.3,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1798515503.77356,
+      "actions": [
+        "OPEN 002142 @ 35.48",
+        "OPEN 600926 @ 18.21",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h151 (rule): +1 supporting evidence → hitRate=100%, n=50",
+        "Hypothesis: Created h242 (observation): 入场前要检查分红除息日：除息幅度约3%会机械占用-5%止损空间的六成，除息前2周内不开该股新仓...",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-29",
+        "status": "ok",
+        "checked": 6,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 4,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "002142",
+                "name": "宁波银行",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 35.48,
+                "stopLoss": 33.71,
+                "distance_pct": 4.99,
+                "suggestion": "🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "600926",
+                "name": "杭州银行",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 18.21,
+                "stopLoss": 17.3,
+                "distance_pct": 5.0,
+                "suggestion": "🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready."
+              },
+              {
+                "code": "601225",
+                "name": "陕西煤业",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 28.83,
+                "stopLoss": 27.64,
+                "distance_pct": 4.13,
+                "suggestion": "🟠 WATCH — 4.1% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "603317",
+                "name": "天味食品",
+                "rule": "time_decay",
+                "severity": "INFO",
+                "trading_days": 13,
+                "threshold": 15,
+                "pnl_pct": 0.39,
+                "is_commodity": false,
+                "suggestion": "APPROACHING threshold — 13/15 trading days, PnL=0.4%. Will trigger in 2 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1798515505.650676,
+      "duration_sec": 1.9
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 002142 — 🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 600926 — 🟠 WATCH — 5.0% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_stop_proximity: 601225 — 🟠 WATCH — 4.1% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_time_decay: 603317 — APPROACHING threshold — 13/15 trading days, PnL=0.4%. Will trigger in 2 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 171.29999999999998
+  }
+}
