@@ -155,9 +155,9 @@ Position sector alignment: X/Y positions in hot sectors
 - **Distribution skewed heavily to r0_2**: Weak rally, most stocks barely up. Not ideal for chasing.
 - Include a one-line breadth read in your `market_summary` (e.g., "Breadth 3.7:1 bullish, 83涨停/6跌停, broad-based rally").
 
-## Research (web_fetch)
+## Research (web_search, finance_news)
 
-**Mandatory: at least 5 web_fetch calls per run.**
+**Mandatory: at least 5 research calls per run, at least 2 of them `web_search`.**
 
 Priority order:
 1. **Sector news** — What's driving today's hot sectors?
@@ -165,11 +165,13 @@ Priority order:
 3. **Top BUY candidates** — Verify the catalyst is real and fresh
 4. **Macro/policy** — Anything moving the whole market?
 
-Use Baidu search:
+Which tool:
 ```
-web_fetch("https://www.baidu.com/s?wd=染料+涨价+龙盛+2026", maxChars=5000)
-web_fetch("https://www.baidu.com/s?wd=A股+热门板块+今日", maxChars=5000)
+web_search("A股 12月30日 午盘 跌停 原因")      # sectors, macro, the whole market: put the date in the query
+finance_news("青岛港")                          # one stock you hold or may buy: its NAME only
+web_fetch("<url from a result above>")          # open one article when its snippet is not enough
 ```
+Check the date of every result: older articles come back too. Do not `web_fetch` a search page (baidu.com/s?wd=…): it returns menus and page code, not news.
 
 ## IV Sentiment
 
