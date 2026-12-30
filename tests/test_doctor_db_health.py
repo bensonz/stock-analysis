@@ -154,3 +154,40 @@ def test_a_run_predating_the_field_is_skipped_with_a_reason(tmp_path):
     res = doc.audit_run("2026-09-24", "afternoon", p, runs_dir=tmp_path, accepted={})
     skipped = {s["check"]: s["reason"] for s in res.skipped}
     assert "stock_list_updated" in skipped.get("check_stock_list_fresh", "")
+
+
+# --- sector ranking (2026-12-30) ---------------------------------------------
+
+def _sector_findings(tmp_path, block):
+    p = make_run(tmp_path, "2026-12-29", "noon")
+    (p / "input").mkdir(parents=True, exist_ok=True)
+    if block is not None:
+        (p / "input" / "sector_rank.json").write_text(
+            json.dumps(block, ensure_ascii=False), encoding="utf-8")
+    res = doc.audit_run("2026-12-29", "noon", p, runs_dir=tmp_path, accepted={})
+    return [f for f in res.findings if f.check == "sector_rank"], res
+
+
+def test_a_failed_membership_refresh_is_reported(tmp_path):
+    """The live note of 2026-12-29: every run reused the 11-21 list, audits clean."""
+    found, _ = _sector_findings(tmp_path, {
+        "asof": "2026-12-28", "n": 128,
+        "note": "成分表刷新失败, 沿用 2026-11-21 版本: only 0 sectors returned"})
+    assert [f.id for f in found] == ["sector-members-stale"]
+    assert found[0].kind == doc.ENV and "2026-11-21" in found[0].detail
+
+
+def test_a_missing_ranking_is_reported(tmp_path):
+    found, _ = _sector_findings(tmp_path, {"error": "OSError: down"})
+    assert [f.id for f in found] == ["sector-rank-failed"]
+
+
+def test_a_clean_ranking_has_no_finding(tmp_path):
+    found, _ = _sector_findings(tmp_path, {"asof": "2026-12-28", "n": 128})
+    assert found == []
+
+
+def test_a_run_without_a_ranking_is_skipped_with_a_reason(tmp_path):
+    _, res = _sector_findings(tmp_path, None)
+    skipped = {s["check"]: s["reason"] for s in res.skipped}
+    assert "sector_rank" in skipped["check_sector_rank"]

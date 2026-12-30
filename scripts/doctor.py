@@ -161,6 +161,7 @@ class RunView:
     report: str | None = None
     db_health: dict | None = None
     event_inbox: dict | None = None
+    sector_rank: dict | None = None
     llm_meta: dict | None = None
 
     @classmethod
@@ -192,6 +193,8 @@ class RunView:
                    # a historical sweep never judges an old run by today's
                    # tracking/calendar/event_inbox.md.
                    event_inbox=js(path / "input" / "event_inbox.json"),
+                   # What the prompt's sector block said, `note`/`error` included.
+                   sector_rank=js(path / "input" / "sector_rank.json"),
                    # The model's tool calls this run (written by run_daily).
                    llm_meta=js(path / "llm_meta.json"))
 
@@ -571,6 +574,28 @@ def check_stock_list_fresh(v: RunView) -> list[Finding]:
         fix_cmd="python3 scripts/pricedb.py stocks && python3 scripts/pricedb.py update")]
 
 
+def check_sector_rank(v: RunView) -> list[Finding]:
+    """The sector ranking failed, or ran on an old membership list.
+
+    ANALYST.md Rule 1 and the cold-sector exit both read this block. A failed
+    membership refresh degrades to the cached list and says so only in the
+    block's `note`: from 2026-12-22 to 12-30 every refresh failed (legulegu had
+    changed its page) while the audits read clean.
+    """
+    block = v.need("sector_rank")
+    problem = block.get("error") or block.get("note")
+    if not problem:
+        return []
+    failed = "error" in block
+    return [Finding(
+        id="sector-rank-failed" if failed else "sector-members-stale",
+        check="sector_rank",
+        kind=ENV,
+        title="板块排名缺失" if failed else "申万二级成分表刷新失败，沿用旧表",
+        detail=str(problem)[:300],
+        suspect="scripts/sector_rank.py refresh_members")]
+
+
 def check_event_inbox_undecided(v: RunView) -> list[Finding]:
     """An inbox candidate is still undecided and hits A-shares within a week.
 
@@ -711,6 +736,7 @@ CHECKS = [
     check_db_health_warnings,
     check_db_health_spot_check,
     check_stock_list_fresh,
+    check_sector_rank,
     check_event_inbox_undecided,
     check_event_inbox_triage,
     check_web_search_failed,

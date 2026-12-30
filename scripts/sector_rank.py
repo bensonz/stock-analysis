@@ -8,8 +8,8 @@ for 3+ days. Until now the prompt carried only today's top-5/bottom-5 by
 
 How it is computed — locally, so it covers every sector and has history from
 day one:
-- Membership: akshare `sw_index_second_info` + `index_component_sw`, cached in
-  data/sw_l2_members.json and refreshed every MEMBERS_MAX_AGE_DAYS (~3 min).
+- Membership: legulegu's 二级 sector list + akshare `index_component_sw`, cached
+  in data/sw_l2_members.json and refreshed every MEMBERS_MAX_AGE_DAYS (~6 min).
 - Return: equal-weighted mean of the members' adjusted-close returns from the
   local price DB. NOT the official (cap-weighted) 申万 index, so it can
   differ from the 1-day top-5 line, which comes from a different feed.
@@ -18,11 +18,13 @@ day one:
 """
 import json
 import math
+import re
 import sqlite3
 from datetime import date as _date
 from pathlib import Path
 
 import akshare as ak
+import requests
 
 import price_adjust
 from rps_calculator import _load_trading_dates, _resolve_reference_date
@@ -31,6 +33,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = PROJECT_ROOT / "data" / "pricedb" / "ashare_prices.db"
 MEMBERS_CACHE = PROJECT_ROOT / "data" / "sw_l2_members.json"
 MEMBERS_MAX_AGE_DAYS = 30
+SECTOR_LIST_URL = "https://legulegu.com/stockdata/sw-industry-overview/items?level=2"
 BAND_PCT = 0.30        # ANALYST.md: top 30% to enter, bottom 30% is "cold"
 WINDOW = 5             # sessions for the ranking return
 LONG_WINDOW = 20       # sessions for the context return
@@ -40,14 +43,28 @@ TOP_N = 10             # sectors listed at each end in the prompt
 BASIS = "申万二级, 成分股等权5日涨幅 (本地价格库, 复权); 非官方指数"
 
 
+def parse_sector_list(html: str) -> list[tuple[str, str, str]]:
+    """[(code, name, parent)] from legulegu's 二级 list fragment."""
+    codes = re.findall(r'lg-industries-item-chinese-title">\s*(\d{6})', html)
+    names = re.findall(r'lg-industries-item-number">\s*([^<(]+)\(\d+\)\s*'
+                       r'<span[^>]*>\[([^\]]+)\]', html)
+    if len(codes) != len(names):
+        raise ValueError(f"sector list layout changed: {len(codes)} codes, {len(names)} names")
+    return [(c, n.strip(), parent) for c, (n, parent) in zip(codes, names)]
+
+
 def refresh_members() -> dict:
-    """{sector_code: {name, parent, codes}} for every 申万二级 sector."""
-    info = ak.sw_index_second_info()
+    """{sector_code: {name, parent, codes}} for every 申万二级 sector.
+
+    The list is read here and not through akshare's `sw_index_second_info`:
+    legulegu moved it out of the page into SECTOR_LIST_URL, and akshare
+    1.18.21 still parses the page, so it returns 0 sectors (2026-12-30)."""
+    resp = requests.get(SECTOR_LIST_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+    resp.raise_for_status()
     sectors = {}
-    for _, row in info.iterrows():
-        code = str(row["行业代码"]).split(".")[0]
+    for code, name, parent in parse_sector_list(resp.text):
         members = ak.index_component_sw(symbol=code)
-        sectors[code] = {"name": str(row["行业名称"]), "parent": str(row["上级行业"]),
+        sectors[code] = {"name": name, "parent": parent,
                          "codes": sorted(str(c).zfill(6) for c in members["证券代码"])}
     return sectors
 

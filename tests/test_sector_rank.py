@@ -69,6 +69,25 @@ def test_no_cache_and_no_refresh_raises(tmp_path):
         sr.load_members("2026-11-21", cache=tmp_path / "none.json", refresh=boom)
 
 
+# legulegu's /items?level=2 fragment, 2026-12-30 (values cut)
+FRAGMENT = """
+<div class="lg-industries-item-chinese-title">801016.SI</div>
+<div class="lg-industries-item-number">种植业(19)<span class="parent-industry-name">[农林牧渔]</span></div>
+<div class="lg-industries-item-chinese-title">801011.SI</div>
+<div class="lg-industries-item-number">林业Ⅱ(4)<span class="parent-industry-name">[农林牧渔]</span></div>
+"""
+
+
+def test_sector_list_is_parsed_from_the_fragment():
+    assert sr.parse_sector_list(FRAGMENT) == [
+        ("801016", "种植业", "农林牧渔"), ("801011", "林业Ⅱ", "农林牧渔")]
+
+
+def test_a_changed_layout_raises_instead_of_pairing_wrong_names():
+    with pytest.raises(ValueError, match="layout changed"):
+        sr.parse_sector_list(FRAGMENT.replace("[农林牧渔]", "农林牧渔", 1))
+
+
 # --- ranking ---------------------------------------------------------------
 
 def _db(paths: dict) -> sqlite3.Connection:
