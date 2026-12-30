@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "手动维护的前瞻事件日历（scripts/event_calendar.py 读取；到期/失效条目请及时清理）。tz=US 的事件影响其后第一个A股交易日。direction: risk(默认)|supportive|two_sided。 【数字纪律】notes 中禁止出现未经复测的数字或\"历史规律\"——任何统计口径的断言必须先用真实数据复测并标注 n 与口径（教训: 2026-08-04 政治局+2%小盘占优系模型folklore, 实测≈0, 见 git log）。 每条必须带 source（URL或可重算的脚本/口径说明）。",
   "events": [
     {
@@ -253,6 +253,20 @@
       "inbox_id": "wscn-20270114-32365f31",
       "decided_by": "ai",
       "reason": "台积电法说会的资本开支与AI需求指引牵动A股半导体及算力板块情绪，属板块级影响"
+    },
+    {
+      "date": "2027-02-09",
+      "tz": "US",
+      "name": "美国众议院就AI监管举行听证，OpenAI、Anthropic、谷歌、Meta、SpaceX五家CEO出席",
+      "kind": "other",
+      "certainty": "scheduled",
+      "impact": "low",
+      "direction": "two_sided",
+      "notes": "北京时间 2027-02-09 00:00（华尔街见闻财经日历）",
+      "source": "华尔街见闻财经日历 imp=4",
+      "inbox_id": "wscn-20270209-c48bc447",
+      "decided_by": "ai",
+      "reason": "美国会AI监管听证属政策信号，可能影响AI/算力板块情绪，但听证不产生决策，仅作背景"
     }
   ]
 }

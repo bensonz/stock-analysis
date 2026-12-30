@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-30",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1798601722.616334,
+      "errors": [],
+      "end": 1798601778.148431,
+      "duration_sec": 55.5
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8034,
+      "tokens": {
+        "input_tokens": 558643,
+        "output_tokens": 8403
+      },
+      "rounds": 3,
+      "tool_calls_count": 8,
+      "duration_sec": 86.8,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1798601865.80777,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=91",
+        "Hypothesis: Updated h019 (rule): +1 supporting evidence → hitRate=100%, n=130",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-30",
+        "status": "ok",
+        "checked": 8,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 1,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "603317",
+                "name": "天味食品",
+                "rule": "time_decay",
+                "severity": "INFO",
+                "trading_days": 14,
+                "threshold": 15,
+                "pnl_pct": 0.72,
+                "is_commodity": false,
+                "suggestion": "APPROACHING threshold — 14/15 trading days, PnL=0.7%. Will trigger in 1 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1798601867.574271,
+      "duration_sec": 1.8
+    }
+  ],
+  "validation_errors": [
+    "RULE check_time_decay: 603317 — APPROACHING threshold — 14/15 trading days, PnL=0.7%. Will trigger in 1 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 144.1
+  }
+}

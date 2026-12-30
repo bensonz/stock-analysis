@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-30",
+  "actions": [
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.64,
+      "pnl_pct": 14.34,
+      "note": "浮盈+14.34%，止损已在保本10.18；航运港口rank6/128 hot且ret5+1.17%；12-29临时股东会通过收购董矿70%(证券日报12-29)、全年吞吐量破8亿吨(央视新闻12-30)；到12.22(+20%)上移止损至11.20"
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.5,
+      "pnl_pct": 3.94,
+      "note": "浮盈+3.94%，铁路公路rank11/128 hot，恐慌日平盘抗跌；融资deleveraging(5日-8.76%)需盯；止损13.25"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 11.19,
+      "pnl_pct": 3.52,
+      "note": "浮盈+3.52%，今日+2.85%逆市走强创12个月新高；铁路公路rank11/128 hot；止损10.27"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 37.07,
+      "pnl_pct": 3.23,
+      "note": "浮盈+3.23%，今日+2.04%逆市；计算机设备rank12/128 hot；融资deleveraging为风险项；止损34.11"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "HOLD",
+      "price": 36.08,
+      "pnl_pct": 1.69,
+      "note": "浮盈+1.69%，城商行Ⅱrank4/128 hot且ret5+2.27%；止损33.71"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.42,
+      "pnl_pct": 1.13,
+      "note": "浮盈+1.13%，今日+2.08%收复MA5/MA10；煤炭开采rank52/128 mid未cold；止损27.64；约01-08第15日未达29.96(+3%)即时间止损"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "HOLD",
+      "price": 18.34,
+      "pnl_pct": 0.71,
+      "note": "浮盈+0.71%，城商行Ⅱrank4/128 hot且ret5+2.27%；止损17.30"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.49,
+      "pnl_pct": 0.72,
+      "note": "14/15交易日浮盈+0.72%；明日(12-31)第15日收盘低于15.84(+3%)即卖出，无例外；增持坛坛香(证券时报网12-25)属整合非业绩催化；调味发酵品Ⅱrank16/128 hot但ret5-2.44%；止损14.61"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 8,
+    "totalEquity": 965332.36,
+    "dayPnl": 990.0,
+    "dayReturnPct": 0.1,
+    "totalReturnPct": -3.47,
+    "unrealizedPnl": 10211.0,
+    "realizedPnl": -44878.64,
+    "cashPct": 74.0
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.1717,
+    "up": 803,
+    "down": 4678,
+    "positive_indices": [],
+    "negative_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "limit_ups": 34,
+    "limit_downs": 45,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.17:1, 0/3 major indices green, 34 limit-ups / 45 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "宽度：0.17:1恐慌(803涨/4678跌，34涨停/45跌停)，三大指数全绿缺席，entry_regime=panic硬性禁买。IV：50ETF 0%/300ETF 18.5%大盘蓝筹自满，500/创业板约50%偏谨慎。Hot sectors(top5)：国有大行+2.86%、股份行+2.71%、保险+2.32%、城商行+2.27%、农商行+1.41%。Cold sectors(bottom5)：焦炭-10.8%、房地产开发-10.1%、综合-9.08%、光伏设备-8.75%、消费电子-8.27%。Position sector alignment: 7/8 positions in hot sectors。CRO、工业母机领跌(财闻/证券时报网12-30)。8只持仓全部HOLD；天味食品明日第15日未达15.84即时间止损。sector_rank成分表沿用11-21版本。"
+  }
+}
