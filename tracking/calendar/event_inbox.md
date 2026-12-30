@@ -14,7 +14,7 @@
 > `date`、`tz` (US=影响其后第一个A股交易日 / CN=当日)、`kind`、`note`。不要改 `ai:`、`src:` 和 `id:` 三行（🤖 可留可删）。
 > 标题日期 = A股影响日，由 date+tz 推算，重写时刷新。规则与局限: docs/EVENT_INBOX/DECISIONS.md
 
-_更新: 2026-12-30 · 共 14 条 · 待定 0 条_
+_更新: 2026-12-30 · 共 13 条 · 待定 0 条_
 
 ## 2026-12-31 (T-1) 美国 — 美国美联储公布12月会议纪要
 - [x] keep 🤖   impact: medium   direction: two_sided
@@ -39,14 +39,6 @@ _更新: 2026-12-30 · 共 14 条 · 待定 0 条_
   ai: 跳过 · low/two_sided · 元旦例行休市安排，属交易日历信息，非可冲击市场的事件（claude-opus-5-5，2026-12-28）
   src: wallstreetcn imp=4 北京 2027-01-01 00:00 |
   id: wscn-20270101-9f32e274
-
-## 2027-01-04 (T-5) 美国 — 美国特朗普表示将签署《2026年出口管制现代化法案》，10天签署期限至1月2日
-- [x] keep 🤖   impact: medium   direction: risk
-  date: 2027-01-02   tz: US   kind: other
-  note:
-  ai: 保留 · medium/risk · 美国出口管制立法落地，涉及对华科技限制，冲击半导体等板块；属预期内事件，定为中等（claude-opus-5-5，2026-12-25）
-  src: wallstreetcn imp=4 北京 2027-01-02 00:00 |
-  id: wscn-20270102-cb08f7cc
 
 ## 2027-01-04 (T-5) 美国 — 1月3日：美国第120届国会宣誓就职
 - [-] keep 🤖   impact: low   direction: two_sided
