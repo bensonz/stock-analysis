@@ -49,6 +49,7 @@ for d in [CRAWL_DIR, MARKET_DIR, PRICES_DIR]:
 # Import CheeseForTune client (same directory)
 sys.path.insert(0, str(Path(__file__).parent))
 from cheesefortune_client import CheeseFortuneClient, normalize_code
+from pricedb import is_session_open
 from run_paths import list_runs_sorted
 
 
@@ -1513,11 +1514,22 @@ def _fetch_position_prices_sina(positions: list[dict]) -> dict:
 
 def _enrich_with_mavol30(prices: dict):
     """Add MAVOL30 from local pricedb for prices that don't have it (e.g., Sina source).
-    
-    Note: pricedb stores volume in shares (股), but the pipeline convention
-    (from AkShare) is lots (手, 1 lot = 100 shares). We convert pricedb
-    volumes to lots for consistency.
+
+    Both sides are in lots (手): the feeds' `volume` and daily_prices.volume.
+    (daily_prices held shares until 2026-04-20; the ÷100 written for that
+    outlived the switch, so MAVOL30 was 100x too small and the volume rule
+    could not fire until this was fixed on 2026-12-30.)
+
+    While the session is open `volume` is only part of a day, so it cannot be
+    compared with a full-day average: no source's MAVOL30 is kept, and the
+    volume rule skips a position without one.
     """
+    if is_session_open():
+        for p in prices.values():
+            p.pop("mavol30", None)
+            p.pop("volume_below_mavol30", None)
+        return
+
     need_mavol = [code for code, p in prices.items()
                   if isinstance(p, dict) and not p.get("error") and p.get("mavol30") is None]
     if not need_mavol or not DEFAULT_PRICEDB_PATH.exists():
@@ -1532,8 +1544,7 @@ def _enrich_with_mavol30(prices: dict):
                 (code,),
             ).fetchall()
             if rows:
-                # Convert shares → lots (手) to match AkShare/Sina convention
-                volumes = [int(r[0]) // 100 for r in rows if r[0] is not None]
+                volumes = [int(r[0]) for r in rows if r[0] is not None]
                 if volumes:
                     mavol30 = round(sum(volumes) / len(volumes), 2)
                     prices[code]["mavol30"] = mavol30

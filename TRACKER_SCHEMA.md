@@ -136,7 +136,9 @@ lastUpdated            ISO timestamp of last regeneration
 activePositions[]      per-code snapshot + live-mark fields:
                        currentPrice, pnl_pct, currentValue, unrealizedPnl,
                        volume, mavol30, volumeBelowMavol30, weight_pct,
-                       dividendCash (only when non-zero)
+                       dividendCash (only when non-zero).
+                       Volumes in 手. The two mavol30 fields are absent while
+                       the session is open: half a day is not comparable
 portfolio{}            startingCapital, totalEquity, cash, investedValue,
                        unrealizedPnl, realizedPnl, dividendCash, totalPnl,
                        totalReturnPct, positionsUsed, positionsMax, cashPct,
