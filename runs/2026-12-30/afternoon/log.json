@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-30",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1798614331.720783,
+      "errors": [],
+      "end": 1798614392.776434,
+      "duration_sec": 61.1
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 7680,
+      "tokens": {
+        "input_tokens": 380587,
+        "output_tokens": 7241
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 67.4,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1798614460.805025,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h156 (rule): +1 supporting evidence → hitRate=100%, n=12",
+        "Hypothesis: Updated h236 (hypothesis): +1 supporting evidence → hitRate=100%, n=2",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-30",
+        "status": "ok",
+        "checked": 8,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 4,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "603317",
+                "name": "天味食品",
+                "rule": "time_decay",
+                "severity": "INFO",
+                "trading_days": 14,
+                "threshold": 15,
+                "pnl_pct": 1.43,
+                "is_commodity": false,
+                "suggestion": "APPROACHING threshold — 14/15 trading days, PnL=1.4%. Will trigger in 1 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000429",
+                "name": "粤高速A",
+                "rule": "volume_below_mavol30",
+                "volume": 77128,
+                "mavol30": 94667.1,
+                "ratio_pct": 81.5,
+                "suggestion": "Latest volume 77,128 is below MAVOL30 94,667 (81.5% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses."
+              },
+              {
+                "code": "600926",
+                "name": "杭州银行",
+                "rule": "volume_below_mavol30",
+                "volume": 251431,
+                "mavol30": 404474.83,
+                "ratio_pct": 62.2,
+                "suggestion": "Latest volume 251,431 is below MAVOL30 404,475 (62.2% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses."
+              },
+              {
+                "code": "603317",
+                "name": "天味食品",
+                "rule": "volume_below_mavol30",
+                "volume": 54211,
+                "mavol30": 98894.8,
+                "ratio_pct": 54.8,
+                "suggestion": "Latest volume 54,211 is below MAVOL30 98,895 (54.8% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses."
+              }
+            ],
+            "error": null
+          }
+        ]
+      },
+      "end": 1798614462.9638588,
+      "duration_sec": 2.2
+    }
+  ],
+  "validation_errors": [
+    "RULE check_time_decay: 603317 — APPROACHING threshold — 14/15 trading days, PnL=1.4%. Will trigger in 1 days unless PnL reaches 3%. Prepare exit plan — note that Rule 5 allows no event-driven exception, so plan the exit, not a case for it.",
+    "RULE check_volume_below_mavol30: 000429 — Latest volume 77,128 is below MAVOL30 94,667 (81.5% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses.",
+    "RULE check_volume_below_mavol30: 600926 — Latest volume 251,431 is below MAVOL30 404,475 (62.2% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses.",
+    "RULE check_volume_below_mavol30: 603317 — Latest volume 54,211 is below MAVOL30 98,895 (54.8% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 130.70000000000002
+  }
+}

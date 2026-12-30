@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-30",
+  "actions": [
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.49,
+      "pnl_pct": 3.87,
+      "note": "浮盈+3.87%，铁路公路17/128 hot，止损13.25远未触及；融资deleveraging且量低于MAVOL30，不加仓"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 11.09,
+      "pnl_pct": 2.59,
+      "note": "浮盈+2.59%，今日+1.93%放量，铁路公路17/128 hot，止损10.27"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "HOLD",
+      "price": 36.5,
+      "pnl_pct": 2.87,
+      "note": "浮盈+2.87%，城商行Ⅱ 6/128且ret5+1.48%，贷款贴息延续至2027年底(东方财富12-30)，止损33.71"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 37.25,
+      "pnl_pct": 3.73,
+      "note": "浮盈+3.73%，今日+2.53%逆市放量，计算机设备13/128 hot；融资deleveraging为风险项，止损34.11"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "HOLD",
+      "price": 18.4,
+      "pnl_pct": 1.04,
+      "note": "浮盈+1.04%，城商行Ⅱ 6/128 ret5+1.48%；缩量至MAVOL30的62%需盯，止损17.30"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 29.98,
+      "pnl_pct": 3.06,
+      "note": "浮盈+3.06%，今日+4.02%放量收复均线，煤炭开采22/128 hot；止损27.64；第15日约01-08需≥29.96"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.88,
+      "pnl_pct": 16.7,
+      "note": "浮盈+16.70%，止损保持保本10.18；航运港口3/128 ret5+2.76%；临时股东会通过收购董矿70%(证券日报12-29)、全年吞吐量破8亿吨(央视新闻12-30)；到12.22(+20%)上移止损至11.20"
+    },
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "HOLD",
+      "price": 15.6,
+      "pnl_pct": 1.43,
+      "note": "14/15交易日浮盈+1.43%；明日第15日收盘低于15.84(+3%)即卖出无例外；调味发酵品Ⅱ 74/128 mid ret5-4.32%，缩量54.8%，坛坛香增持属整合非业绩催化(证券时报网12-25)；止损14.61"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 8,
+    "totalEquity": 967370.36,
+    "dayPnl": 3028.0,
+    "dayReturnPct": 0.31,
+    "totalReturnPct": -3.26,
+    "unrealizedPnl": 12249.0,
+    "realizedPnl": -44878.64,
+    "cashPct": 73.84
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 0.3304,
+    "up": 1365,
+    "down": 4131,
+    "positive_indices": [
+      "上证指数",
+      "深证成指"
+    ],
+    "negative_indices": [
+      "创业板指"
+    ],
+    "limit_ups": 49,
+    "limit_downs": 67,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 0.33:1, 2/3 major indices green, 49 limit-ups / 67 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "广度0.33:1恐慌(1365涨/4131跌，49涨停/67跌停)，entry_regime=panic硬禁令，new_positions为空。上证+0.59%、深成+0.06%、创业板-0.19%，被银行/红利权重拉红；贷款贴息延续至2027年底推动银行指数创历史新高(东方财富12-30)，算力/机器人/医药领跌(财联社12-30)。Hot sectors: 股份制银行+3.31%、国有大行+3.22%、航运港口+2.76%、保险+2.67%、软件开发+1.98%；Cold: 渔业-11.64%、焦炭-9.30%、房地产开发-8.23%、饲料-8.09%、电机-7.93%。持仓板块对齐：7/8在hot band。IV均值0.34中性，50ETF IV Rank 2.6%显示蓝筹自满、抱团拥挤风险。天味食品明日第15日执行时间止损检查(收盘<15.84即卖)；青岛港+16.7%，到12.22上移止损至11.20。"
+  }
+}
