@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-31",
+  "slot": "afternoon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1798701483.691947,
+      "errors": [],
+      "end": 1798701616.215308,
+      "duration_sec": 132.5
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8282,
+      "tokens": {
+        "input_tokens": 390098,
+        "output_tokens": 8122
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 83.7,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1798701700.6998882,
+      "actions": [
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h077 (rule): +1 supporting evidence → hitRate=100%, n=77",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=93",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-31",
+        "status": "ok",
+        "checked": 7,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 2,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "600926",
+                "name": "杭州银行",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 18.18,
+                "stopLoss": 17.3,
+                "distance_pct": 4.84,
+                "suggestion": "🟠 WATCH — 4.8% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "000429",
+                "name": "粤高速A",
+                "rule": "volume_below_mavol30",
+                "volume": 77153,
+                "mavol30": 93614.27,
+                "ratio_pct": 82.4,
+                "suggestion": "Latest volume 77,153 is below MAVOL30 93,614 (82.4% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses."
+              }
+            ],
+            "error": null
+          }
+        ]
+      },
+      "end": 1798701702.138904,
+      "duration_sec": 1.4
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 600926 — 🟠 WATCH — 4.8% above stop. Monitor closely. No immediate action but be ready.",
+    "RULE check_volume_below_mavol30: 000429 — Latest volume 77,153 is below MAVOL30 93,614 (82.4% of average). Momentum confirmation is weak; avoid adding and review closely if price action stalls or reverses."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 217.6
+  }
+}

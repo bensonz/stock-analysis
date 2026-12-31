@@ -1,0 +1,61 @@
+{
+  "provider": "anthropic",
+  "primary_model": "claude-opus-5-5",
+  "decision_source": "Claude primary",
+  "input_tokens": 390098,
+  "output_tokens": 8122,
+  "rounds": 2,
+  "duration_sec": 83.7,
+  "tool_calls": [
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "A股 2026年12月31日 收盘 软件开发 工业金属 大涨 原因"
+      },
+      "result_length": 3198,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "web_search",
+      "input": {
+        "query": "2026年12月31日 A股 跌停 银行股回调 年末收官"
+      },
+      "result_length": 2506,
+      "fallback": "exa"
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "青岛港"
+      },
+      "result_length": 1874
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "海康威视"
+      },
+      "result_length": 2107
+    },
+    {
+      "pass": "P1",
+      "round": 1,
+      "tool": "finance_news",
+      "input": {
+        "query": "陕西煤业"
+      },
+      "result_length": 2149
+    }
+  ],
+  "fallback_used": false,
+  "cache_creation_input_tokens": 200842,
+  "cache_read_input_tokens": 189250
+}

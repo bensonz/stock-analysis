@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-31",
+  "actions": [
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.85,
+      "pnl_pct": 16.4,
+      "note": "浮盈+16.40%，止损保持保本10.18；航运港口4/128 ret5+3.24%；股价再创历史新高、近一月13日刷新纪录(证券时报网12-31)；到12.22(+20%)上移止损至11.20"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 37.77,
+      "pnl_pct": 5.18,
+      "note": "浮盈+5.18%，今日+1.40%逆银行回撤，计算机设备5/128 ret5+2.70%；融资deleveraging为风险项；止损34.11"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 30.06,
+      "pnl_pct": 3.33,
+      "note": "浮盈+3.33%，煤炭开采16/128 hot ret5+0.64%；12-30板块净流出居首1.15亿(证券时报网)需盯；第15日约01-08需≥29.96；止损27.64"
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.4,
+      "pnl_pct": 3.23,
+      "note": "浮盈+3.23%，铁路公路29/128 hot但ret5-0.68%转负；量为MAVOL30的82%不加仓；止损13.25"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "HOLD",
+      "price": 36.0,
+      "pnl_pct": 1.47,
+      "note": "浮盈+1.47%，城商行Ⅱ 19/128 ret5+0.54%；收官日银行42只全跌(观点网)属板块回撤，前3日-3%线约34.42未破；止损33.71"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 10.9,
+      "pnl_pct": 0.83,
+      "note": "浮盈+0.83%，铁路公路29/128 hot，融资adding；止损10.27"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "HOLD",
+      "price": 18.18,
+      "pnl_pct": -0.16,
+      "note": "浮亏-0.16%，城商行Ⅱ 19/128；距止损4.84%(WATCH)，前3日-3%线约17.66未破；融资deleveraging；止损17.30"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 7,
+    "totalEquity": 965324.36,
+    "dayPnl": -590.0,
+    "dayReturnPct": -0.06,
+    "totalReturnPct": -3.47,
+    "unrealizedPnl": 11043.0,
+    "realizedPnl": -45718.64,
+    "cashPct": 78.37
+  },
+  "entryRegime": {
+    "allow_new_positions": false,
+    "regime": "panic",
+    "breadth_ratio": 6.6934,
+    "up": 4759,
+    "down": 711,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 81,
+    "limit_downs": 30,
+    "sizing_multiplier": 0.0,
+    "hard_block": true,
+    "reason": "Entry regime panic: breadth 6.69:1, 3/3 major indices green, 81 limit-ups / 30 limit-downs. Block new longs."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "涨跌比6.69:1偏多，81家涨停、30家跌停，三指数全红(上证+0.76%重回3600，同花顺)；但f10=30触发entry_regime panic硬阻断，今日不开新仓。热门(5日)：软件开发+7.64%、小金属+4.86%、保险Ⅱ+4.04%、航运港口+3.24%、计算机设备+2.70%；冷门：电机Ⅱ-8.17%、房地产开发-8.07%、渔业-7.83%、焦炭Ⅱ-7.32%、消费电子-6.76%。持仓7/7在热门板块。主线为网安/软件(AI攻击金融系统风险提示，格隆汇)与铜(美精炼铜阶梯关税，格隆汇)；银行收官日全跌(观点网)。IV整体中性，平均32%，50ETF 9.4%极低。持仓全部HOLD；青岛港+16.4%止损在保本价。"
+  }
+}

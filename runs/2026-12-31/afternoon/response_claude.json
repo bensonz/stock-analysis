@@ -1,0 +1,241 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "软件开发",
+        "5d_pct": 7.64,
+        "trend": "accelerating"
+      },
+      {
+        "name": "小金属",
+        "5d_pct": 4.86,
+        "trend": "accelerating"
+      },
+      {
+        "name": "保险Ⅱ",
+        "5d_pct": 4.04,
+        "trend": "steady"
+      },
+      {
+        "name": "航运港口",
+        "5d_pct": 3.24,
+        "trend": "steady"
+      },
+      {
+        "name": "计算机设备",
+        "5d_pct": 2.7,
+        "trend": "steady"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "电机Ⅱ",
+        "5d_pct": -8.17,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "房地产开发",
+        "5d_pct": -8.07,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "渔业",
+        "5d_pct": -7.83,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "焦炭Ⅱ",
+        "5d_pct": -7.32,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "消费电子",
+        "5d_pct": -6.76,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "7/7 positions in hot sectors (rank ≤39/128)",
+    "regime": "年末收官日资金由银行红利回流软件/网安与铜金属；航运港口、计算机设备持续型领涨；银行42只全跌"
+  },
+  "position_decisions": [
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "浮盈+16.40%，止损保持保本10.18；航运港口4/128 ret5+3.24%；股价再创历史新高、近一月13日刷新纪录(证券时报网12-31)；到12.22(+20%)上移止损至11.20",
+      "sector_rank": "4/128 hot",
+      "new_stop": null,
+      "pnl_pct": 16.4,
+      "days_held": 15,
+      "exit_price": null
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "reason": "浮盈+5.18%，今日+1.40%逆银行回撤，计算机设备5/128 ret5+2.70%；融资deleveraging为风险项；止损34.11",
+      "sector_rank": "5/128 hot",
+      "new_stop": null,
+      "pnl_pct": 5.18,
+      "days_held": 8,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "浮盈+3.33%，煤炭开采16/128 hot ret5+0.64%；12-30板块净流出居首1.15亿(证券时报网)需盯；第15日约01-08需≥29.96；止损27.64",
+      "sector_rank": "16/128 hot",
+      "new_stop": null,
+      "pnl_pct": 3.33,
+      "days_held": 10,
+      "exit_price": null
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "浮盈+3.23%，铁路公路29/128 hot但ret5-0.68%转负；量为MAVOL30的82%不加仓；止损13.25",
+      "sector_rank": "29/128 hot",
+      "new_stop": null,
+      "pnl_pct": 3.23,
+      "days_held": 8,
+      "exit_price": null
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "HOLD",
+      "reason": "浮盈+1.47%，城商行Ⅱ 19/128 ret5+0.54%；收官日银行42只全跌(观点网)属板块回撤，前3日-3%线约34.42未破；止损33.71",
+      "sector_rank": "19/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.47,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "reason": "浮盈+0.83%，铁路公路29/128 hot，融资adding；止损10.27",
+      "sector_rank": "29/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.83,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "HOLD",
+      "reason": "浮亏-0.16%，城商行Ⅱ 19/128；距止损4.84%(WATCH)，前3日-3%线约17.66未破；融资deleveraging；止损17.30",
+      "sector_rank": "19/128 hot",
+      "new_stop": null,
+      "pnl_pct": -0.16,
+      "days_held": 2,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "688475",
+      "name": "萤石网络",
+      "reason": "通过全部个股门槛(计算机设备5/128 ret5+2.7%、dist_ma5+0.8%、Q净利+72%)，但entry_regime panic硬阻断(f10=30)；下一交易日优先复核",
+      "rps120": 92.14
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "reason": "股份制银行6/128 ret5+2.09%、MA距离合规，但硬阻断且IV代理50ETF 9.4%需半仓、今日银行全线回撤",
+      "rps120": 94.59
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "reason": "硬阻断；融资deleveraging，次于招商银行",
+      "rps120": 93.24
+    },
+    {
+      "code": "601816",
+      "name": "京沪高铁",
+      "reason": "铁路公路hot band但ret5-0.68%≤0，不满足Rule 1",
+      "rps120": 94.91
+    },
+    {
+      "code": "600012",
+      "name": "皖通高速",
+      "reason": "铁路公路ret5-0.68%≤0",
+      "rps120": 92.18
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "reason": "电力ret5-1.05%≤0；融资deleveraging",
+      "rps120": 94.92
+    },
+    {
+      "code": "601098",
+      "name": "中南传媒",
+      "reason": "出版ret5-1.03%≤0；融资deleveraging",
+      "rps120": 94.37
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体cold 8日，硬性不买",
+      "rps120": 94.06
+    },
+    {
+      "code": "300866",
+      "name": "安克创新",
+      "reason": "消费电子cold 7日",
+      "rps120": 93.18
+    },
+    {
+      "code": "600007",
+      "name": "中国国贸",
+      "reason": "房地产开发cold 10日",
+      "rps120": 88.8
+    },
+    {
+      "code": "601998",
+      "name": "中信银行",
+      "reason": "RPS120>95封顶",
+      "rps120": 97.49
+    },
+    {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "reason": "中药Ⅱ 41/128 mid，不在top30%",
+      "rps120": 94.14
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "涨跌比6.69:1且三指数全红的普涨日，仍因f10=30触发panic硬阻断；需单独记录此类'普涨+30跌停'日的次日表现以评估阈值(≥30 vs >30)",
+      "type": "observation",
+      "tags": [
+        "timing",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h077",
+      "mechanism": "跌停集中可能来自题材退潮而非系统性恐慌，机械阈值可能误伤强势日"
+    },
+    {
+      "text": "年末收官日银行42只全跌、资金回流软件/铜，持仓7/7为红利方向，若城商行未来2-3日滑出hot band应优先处理新仓宁波/杭州银行",
+      "type": "heuristic",
+      "tags": [
+        "sector",
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "风格切换首日之后通常延续数日，红利抱团松动时新仓缓冲最薄"
+    }
+  ],
+  "market_summary": "涨跌比6.69:1偏多，81家涨停、30家跌停，三指数全红(上证+0.76%重回3600，同花顺)；但f10=30触发entry_regime panic硬阻断，今日不开新仓。热门(5日)：软件开发+7.64%、小金属+4.86%、保险Ⅱ+4.04%、航运港口+3.24%、计算机设备+2.70%；冷门：电机Ⅱ-8.17%、房地产开发-8.07%、渔业-7.83%、焦炭Ⅱ-7.32%、消费电子-6.76%。持仓7/7在热门板块。主线为网安/软件(AI攻击金融系统风险提示，格隆汇)与铜(美精炼铜阶梯关税，格隆汇)；银行收官日全跌(观点网)。IV整体中性，平均32%，50ETF 9.4%极低。持仓全部HOLD；青岛港+16.4%止损在保本价。",
+  "market_sentiment": "bullish",
+  "market_call": "观望"
+}

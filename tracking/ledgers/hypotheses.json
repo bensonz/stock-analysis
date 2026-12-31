@@ -5295,6 +5295,10 @@
           {
             "date": "2026-12-31",
             "detail": "5日排名领先的板块若当日落入1日跌幅bottom5(如12-31银行-1.4%~-2.8%)，sector_rank有一日滞后，应等板块止跌再入场，而非逆着当日资金方向买入"
+          },
+          {
+            "date": "2026-12-31",
+            "detail": "年末收官日银行42只全跌、资金回流软件/铜，持仓7/7为红利方向，若城商行未来2-3日滑出hot band应优先处理新仓宁波/杭州银行"
           }
         ],
         "contradicting": [
@@ -5304,7 +5308,7 @@
           }
         ]
       },
-      "sampleSize": 92,
+      "sampleSize": 93,
       "hitRate": 0.989,
       "confidence": 0.979,
       "tags": [
@@ -5321,7 +5325,7 @@
       "type": "rule",
       "status": "rule",
       "created": "2026-06-29",
-      "lastTested": "2026-12-29",
+      "lastTested": "2026-12-31",
       "mechanism": "Entry regime gates prevent the most common momentum failure mode: buying good setups into a deteriorating tape. Price is truth — breadth is price.",
       "evidence": {
         "supporting": [
@@ -5628,11 +5632,15 @@
           {
             "date": "2026-12-29",
             "detail": "跌停数正好落在30的硬线上，即使涨跌比1.78:1且三指数全红也被判panic；需事后复盘这类阈值边界封锁日之后的表现，检验阈值是否合理"
+          },
+          {
+            "date": "2026-12-31",
+            "detail": "涨跌比6.69:1且三指数全红的普涨日，仍因f10=30触发panic硬阻断；需单独记录此类'普涨+30跌停'日的次日表现以评估阈值(≥30 vs >30)"
           }
         ],
         "contradicting": []
       },
-      "sampleSize": 76,
+      "sampleSize": 77,
       "hitRate": 1.0,
       "confidence": 0.987,
       "tags": [
