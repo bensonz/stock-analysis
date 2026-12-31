@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-31",
+  "source": "options-learn backend (/api/history/iv-rank)",
+  "core_underlyings": [
+    "510050",
+    "510300",
+    "510500",
+    "588000",
+    "159915"
+  ],
+  "etf_iv_data": [
+    {
+      "underlying": "510050",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 243,
+      "current_iv": 0.1058,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:25+00:00",
+      "iv_high": 0.202,
+      "iv_low": 0.1055,
+      "iv_high_raw": 0.2497,
+      "iv_low_raw": 0.1018,
+      "iv_rank": 0.0031,
+      "iv_rank_raw": 0.0271,
+      "iv_percentile": 0.0041,
+      "iv_percentile_raw": 0.0079,
+      "outliers_removed": 9,
+      "outlier_details": [
+        {
+          "date": "2026-02-02",
+          "iv": 0.2497
+        },
+        {
+          "date": "2026-02-13",
+          "iv": 0.2455
+        },
+        {
+          "date": "2026-03-23",
+          "iv": 0.2496
+        },
+        {
+          "date": "2026-06-26",
+          "iv": 0.2035
+        },
+        {
+          "date": "2026-07-02",
+          "iv": 0.2131
+        },
+        {
+          "date": "2026-07-13",
+          "iv": 0.2126
+        },
+        {
+          "date": "2026-07-17",
+          "iv": 0.2204
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.2163
+        },
+        {
+          "date": "2026-12-29",
+          "iv": 0.1018
+        }
+      ],
+      "sigma_range": [
+        0.1019,
+        0.2028
+      ],
+      "name": "50ETF",
+      "desc": "大盘蓝筹",
+      "interpretation": "极低 (市场极度乐观/自满，适合买入保护)"
+    },
+    {
+      "underlying": "510300",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 242,
+      "current_iv": 0.146,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:25+00:00",
+      "iv_high": 0.2205,
+      "iv_low": 0.1258,
+      "iv_high_raw": 0.2525,
+      "iv_low_raw": 0.1244,
+      "iv_rank": 0.2137,
+      "iv_rank_raw": 0.1685,
+      "iv_percentile": 0.1033,
+      "iv_percentile_raw": 0.1032,
+      "outliers_removed": 10,
+      "outlier_details": [
+        {
+          "date": "2026-02-02",
+          "iv": 0.2524
+        },
+        {
+          "date": "2026-02-13",
+          "iv": 0.2516
+        },
+        {
+          "date": "2026-02-27",
+          "iv": 0.1244
+        },
+        {
+          "date": "2026-03-23",
+          "iv": 0.2525
+        },
+        {
+          "date": "2026-07-02",
+          "iv": 0.2233
+        },
+        {
+          "date": "2026-07-13",
+          "iv": 0.2273
+        },
+        {
+          "date": "2026-07-17",
+          "iv": 0.2441
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.2437
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.2307
+        },
+        {
+          "date": "2026-11-27",
+          "iv": 0.2222
+        }
+      ],
+      "sigma_range": [
+        0.1245,
+        0.2215
+      ],
+      "name": "300ETF",
+      "desc": "沪深300",
+      "interpretation": "低 (市场偏乐观，波动率便宜)"
+    },
+    {
+      "underlying": "510500",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 237,
+      "current_iv": 0.2553,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:25+00:00",
+      "iv_high": 0.3497,
+      "iv_low": 0.1768,
+      "iv_high_raw": 0.4191,
+      "iv_low_raw": 0.1679,
+      "iv_rank": 0.4541,
+      "iv_rank_raw": 0.348,
+      "iv_percentile": 0.4599,
+      "iv_percentile_raw": 0.4444,
+      "outliers_removed": 15,
+      "outlier_details": [
+        {
+          "date": "2025-12-17",
+          "iv": 0.1709
+        },
+        {
+          "date": "2025-12-22",
+          "iv": 0.1679
+        },
+        {
+          "date": "2025-12-23",
+          "iv": 0.1699
+        },
+        {
+          "date": "2026-02-02",
+          "iv": 0.3749
+        },
+        {
+          "date": "2026-03-23",
+          "iv": 0.3862
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.4191
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.3886
+        },
+        {
+          "date": "2026-10-15",
+          "iv": 0.3637
+        },
+        {
+          "date": "2026-10-30",
+          "iv": 0.3689
+        },
+        {
+          "date": "2026-11-03",
+          "iv": 0.3721
+        },
+        {
+          "date": "2026-11-06",
+          "iv": 0.3532
+        },
+        {
+          "date": "2026-11-20",
+          "iv": 0.3766
+        },
+        {
+          "date": "2026-11-25",
+          "iv": 0.3646
+        },
+        {
+          "date": "2026-11-26",
+          "iv": 0.3746
+        },
+        {
+          "date": "2026-11-27",
+          "iv": 0.3944
+        }
+      ],
+      "sigma_range": [
+        0.1759,
+        0.3525
+      ],
+      "name": "500ETF",
+      "desc": "中证500",
+      "interpretation": "中性"
+    },
+    {
+      "underlying": "588000",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 246,
+      "current_iv": 0.4007,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:26+00:00",
+      "iv_high": 0.6127,
+      "iv_low": 0.2213,
+      "iv_high_raw": 0.6685,
+      "iv_low_raw": 0.2213,
+      "iv_rank": 0.4584,
+      "iv_rank_raw": 0.4012,
+      "iv_percentile": 0.4715,
+      "iv_percentile_raw": 0.4603,
+      "outliers_removed": 6,
+      "outlier_details": [
+        {
+          "date": "2026-07-15",
+          "iv": 0.6334
+        },
+        {
+          "date": "2026-07-17",
+          "iv": 0.6245
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.6616
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.6685
+        },
+        {
+          "date": "2026-08-03",
+          "iv": 0.6225
+        },
+        {
+          "date": "2026-11-27",
+          "iv": 0.6246
+        }
+      ],
+      "sigma_range": [
+        0.2103,
+        0.6213
+      ],
+      "name": "科创50",
+      "desc": "科创板",
+      "interpretation": "中性"
+    },
+    {
+      "underlying": "159915",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 245,
+      "current_iv": 0.3414,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:25+00:00",
+      "iv_high": 0.4723,
+      "iv_low": 0.2031,
+      "iv_high_raw": 0.5331,
+      "iv_low_raw": 0.2031,
+      "iv_rank": 0.5137,
+      "iv_rank_raw": 0.419,
+      "iv_percentile": 0.551,
+      "iv_percentile_raw": 0.5357,
+      "outliers_removed": 7,
+      "outlier_details": [
+        {
+          "date": "2026-07-17",
+          "iv": 0.4937
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.5223
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.5331
+        },
+        {
+          "date": "2026-10-30",
+          "iv": 0.4831
+        },
+        {
+          "date": "2026-11-03",
+          "iv": 0.484
+        },
+        {
+          "date": "2026-11-06",
+          "iv": 0.4862
+        },
+        {
+          "date": "2026-11-27",
+          "iv": 0.4921
+        }
+      ],
+      "sigma_range": [
+        0.1988,
+        0.4807
+      ],
+      "name": "创业板ETF",
+      "desc": "创业板",
+      "interpretation": "偏高 (市场谨慎，波动率偏贵)"
+    },
+    {
+      "underlying": "159922",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 236,
+      "current_iv": 0.2577,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:34+00:00",
+      "iv_high": 0.352,
+      "iv_low": 0.1782,
+      "iv_high_raw": 0.4229,
+      "iv_low_raw": 0.1635,
+      "iv_rank": 0.4573,
+      "iv_rank_raw": 0.3631,
+      "iv_percentile": 0.4534,
+      "iv_percentile_raw": 0.4444,
+      "outliers_removed": 16,
+      "outlier_details": [
+        {
+          "date": "2025-12-17",
+          "iv": 0.1683
+        },
+        {
+          "date": "2025-12-19",
+          "iv": 0.1762
+        },
+        {
+          "date": "2025-12-22",
+          "iv": 0.1635
+        },
+        {
+          "date": "2025-12-23",
+          "iv": 0.1644
+        },
+        {
+          "date": "2025-12-25",
+          "iv": 0.1762
+        },
+        {
+          "date": "2026-02-02",
+          "iv": 0.3654
+        },
+        {
+          "date": "2026-03-23",
+          "iv": 0.3947
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.4229
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.3904
+        },
+        {
+          "date": "2026-10-15",
+          "iv": 0.3578
+        },
+        {
+          "date": "2026-10-30",
+          "iv": 0.3607
+        },
+        {
+          "date": "2026-11-03",
+          "iv": 0.3613
+        },
+        {
+          "date": "2026-11-20",
+          "iv": 0.3744
+        },
+        {
+          "date": "2026-11-25",
+          "iv": 0.3693
+        },
+        {
+          "date": "2026-11-26",
+          "iv": 0.3755
+        },
+        {
+          "date": "2026-11-27",
+          "iv": 0.3859
+        }
+      ],
+      "sigma_range": [
+        0.1779,
+        0.3534
+      ],
+      "name": "500ETF深",
+      "desc": "深市中盘",
+      "interpretation": "中性"
+    },
+    {
+      "underlying": "159919",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 244,
+      "current_iv": 0.1453,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:25+00:00",
+      "iv_high": 0.2218,
+      "iv_low": 0.1273,
+      "iv_high_raw": 0.2544,
+      "iv_low_raw": 0.1273,
+      "iv_rank": 0.1907,
+      "iv_rank_raw": 0.1418,
+      "iv_percentile": 0.0902,
+      "iv_percentile_raw": 0.0873,
+      "outliers_removed": 8,
+      "outlier_details": [
+        {
+          "date": "2026-02-02",
+          "iv": 0.2526
+        },
+        {
+          "date": "2026-02-13",
+          "iv": 0.2474
+        },
+        {
+          "date": "2026-03-23",
+          "iv": 0.2519
+        },
+        {
+          "date": "2026-07-02",
+          "iv": 0.2287
+        },
+        {
+          "date": "2026-07-13",
+          "iv": 0.2317
+        },
+        {
+          "date": "2026-07-17",
+          "iv": 0.2544
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.2483
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.2357
+        }
+      ],
+      "sigma_range": [
+        0.1257,
+        0.2241
+      ],
+      "name": "300ETF深",
+      "desc": "深市宽基",
+      "interpretation": "低 (市场偏乐观，波动率便宜)"
+    },
+    {
+      "underlying": "159901",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 243,
+      "current_iv": 0.2299,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:26+00:00",
+      "iv_high": 0.3223,
+      "iv_low": 0.1662,
+      "iv_high_raw": 0.3538,
+      "iv_low_raw": 0.1618,
+      "iv_rank": 0.4079,
+      "iv_rank_raw": 0.3546,
+      "iv_percentile": 0.3416,
+      "iv_percentile_raw": 0.3413,
+      "outliers_removed": 9,
+      "outlier_details": [
+        {
+          "date": "2026-01-19",
+          "iv": 0.1618
+        },
+        {
+          "date": "2026-01-21",
+          "iv": 0.1625
+        },
+        {
+          "date": "2026-02-27",
+          "iv": 0.1658
+        },
+        {
+          "date": "2026-07-02",
+          "iv": 0.3346
+        },
+        {
+          "date": "2026-07-13",
+          "iv": 0.3275
+        },
+        {
+          "date": "2026-07-17",
+          "iv": 0.3516
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.3538
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.3317
+        },
+        {
+          "date": "2026-11-27",
+          "iv": 0.3373
+        }
+      ],
+      "sigma_range": [
+        0.166,
+        0.3262
+      ],
+      "name": "深100ETF",
+      "desc": "深市蓝筹",
+      "interpretation": "中性"
+    },
+    {
+      "underlying": "588080",
+      "lookback_days": 252,
+      "data_points": 252,
+      "data_points_filtered": 247,
+      "current_iv": 0.4027,
+      "is_live": true,
+      "source": "openvlab",
+      "as_of": "2026-12-31T03:35:34+00:00",
+      "iv_high": 0.6163,
+      "iv_low": 0.2335,
+      "iv_high_raw": 0.6656,
+      "iv_low_raw": 0.2335,
+      "iv_rank": 0.442,
+      "iv_rank_raw": 0.3916,
+      "iv_percentile": 0.4737,
+      "iv_percentile_raw": 0.4643,
+      "outliers_removed": 5,
+      "outlier_details": [
+        {
+          "date": "2026-07-15",
+          "iv": 0.6485
+        },
+        {
+          "date": "2026-07-17",
+          "iv": 0.6273
+        },
+        {
+          "date": "2026-07-20",
+          "iv": 0.6656
+        },
+        {
+          "date": "2026-07-30",
+          "iv": 0.6632
+        },
+        {
+          "date": "2026-08-03",
+          "iv": 0.6248
+        }
+      ],
+      "sigma_range": [
+        0.21,
+        0.6236
+      ],
+      "name": "科创板50",
+      "desc": "科创板（备用代理）",
+      "interpretation": "中性"
+    }
+  ],
+  "coverage": {
+    "expected": 9,
+    "fetched": 9,
+    "missing": [],
+    "partial": false
+  },
+  "overall_sentiment": {
+    "signal": "中性",
+    "avg_iv_rank": 0.3286,
+    "avg_iv_percentile": 0.318,
+    "implication": "波动率适中，无明显方向性信号。",
+    "based_on": [
+      "510050",
+      "510300",
+      "510500",
+      "588000",
+      "159915"
+    ]
+  }
+}

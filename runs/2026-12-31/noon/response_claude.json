@@ -1,0 +1,241 @@
+{
+  "sector_analysis": {
+    "hot_sectors": [
+      {
+        "name": "股份制银行Ⅱ",
+        "5d_pct": 3.31,
+        "trend": "今日反转(-1.63%)"
+      },
+      {
+        "name": "国有大型银行Ⅱ",
+        "5d_pct": 3.22,
+        "trend": "今日反转(-2.8%)"
+      },
+      {
+        "name": "航运港口",
+        "5d_pct": 2.76,
+        "trend": "steady"
+      },
+      {
+        "name": "保险Ⅱ",
+        "5d_pct": 2.67,
+        "trend": "steady"
+      },
+      {
+        "name": "软件开发",
+        "5d_pct": 1.98,
+        "trend": "accelerating(今日+5.71%)"
+      }
+    ],
+    "cold_sectors": [
+      {
+        "name": "渔业",
+        "5d_pct": -11.64,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "焦炭Ⅱ",
+        "5d_pct": -9.3,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "房地产开发",
+        "5d_pct": -8.23,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "饲料",
+        "5d_pct": -8.09,
+        "trend": "deteriorating"
+      },
+      {
+        "name": "电机Ⅱ",
+        "5d_pct": -7.93,
+        "trend": "deteriorating"
+      }
+    ],
+    "position_alignment": "7/8 positions in hot-band sectors (3 with positive ret5); 天味食品 in mid 74/128",
+    "regime": "防御红利5日领先但今日银行回撤、网安/软件与小金属领涨，高低切换中"
+  },
+  "position_decisions": [
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "SELL",
+      "reason": "持有第15个交易日浮亏-1.95%未达+3%，时间止损触发无例外；今日-3.33%跌破MA5/10/20；调味发酵品Ⅱ 74/128 mid且ret5-4.32%；增持坛坛香为整合非业绩催化(证券时报网12-25)",
+      "sector_rank": "74/128 mid",
+      "new_stop": null,
+      "pnl_pct": -1.95,
+      "days_held": 15,
+      "exit_price": 15.08
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "reason": "浮盈+15.42%，止损保本10.18；航运港口3/128 ret5+2.76%；今日再创历史新高融资客加仓(证券时报网12-31)；到12.22(+20%)上移止损至11.20",
+      "sector_rank": "3/128 hot",
+      "new_stop": null,
+      "pnl_pct": 15.42,
+      "days_held": 15,
+      "exit_price": null
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "reason": "浮盈+4.48%，今日逆市+0.72%，计算机设备13/128 hot；融资deleveraging为风险项；止损34.11",
+      "sector_rank": "13/128 hot",
+      "new_stop": null,
+      "pnl_pct": 4.48,
+      "days_held": 8,
+      "exit_price": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "reason": "浮盈+3.64%，煤炭开采22/128 hot；止损27.64；约01-08第15日需≥29.96",
+      "sector_rank": "22/128 hot",
+      "new_stop": null,
+      "pnl_pct": 3.64,
+      "days_held": 10,
+      "exit_price": null
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "reason": "浮盈+2.72%，铁路公路17/128 hot但ret5-1.22%；融资adding；止损13.25",
+      "sector_rank": "17/128 hot",
+      "new_stop": null,
+      "pnl_pct": 2.72,
+      "days_held": 8,
+      "exit_price": null
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "HOLD",
+      "reason": "浮盈+1.01%，城商行Ⅱ 6/128 ret5+1.48%；今日银行板块回撤需盯，前3日-3%线约34.42；止损33.71",
+      "sector_rank": "6/128 hot",
+      "new_stop": null,
+      "pnl_pct": 1.01,
+      "days_held": 2,
+      "exit_price": null
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "reason": "浮盈+0.74%，铁路公路17/128 hot，融资adding；止损10.27",
+      "sector_rank": "17/128 hot",
+      "new_stop": null,
+      "pnl_pct": 0.74,
+      "days_held": 5,
+      "exit_price": null
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "HOLD",
+      "reason": "浮亏-0.11%，城商行Ⅱ 6/128；距止损4.89%(WATCH)，前3日-3%线约17.66；网安提示事件属情绪面；止损17.30",
+      "sector_rank": "6/128 hot",
+      "new_stop": null,
+      "pnl_pct": -0.11,
+      "days_held": 2,
+      "exit_price": null
+    }
+  ],
+  "new_positions": [],
+  "skip_list": [
+    {
+      "code": "002807",
+      "name": "江阴银行",
+      "reason": "RPS甜点区、0风险、贴均线，但今日银行板块处1日跌幅bottom5，融资5日-7.07%；已持2只城商行，集中度高，暂不入场",
+      "rps120": 91.85
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "reason": "RPS 94.45扩展区合规，但01-05除息约2.3%易误触前3日-3%线，IV代理50ETF需半仓，银行今日回撤",
+      "rps120": 94.45
+    },
+    {
+      "code": "601077",
+      "name": "渝农商行",
+      "reason": "01-05除息约2.9%，几乎等于前3日-3%卖出线；银行今日回撤",
+      "rps120": 90.71
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "reason": "rps20仅32短期偏弱、融资deleveraging，银行今日回撤",
+      "rps120": 93.07
+    },
+    {
+      "code": "002322",
+      "name": "理工能科",
+      "reason": "软件开发为今日领涨板块，但RPS120 97.64超95%上限",
+      "rps120": 97.64
+    },
+    {
+      "code": "601998",
+      "name": "中信银行",
+      "reason": "RPS120>95%上限",
+      "rps120": 97.53
+    },
+    {
+      "code": "601816",
+      "name": "京沪高铁",
+      "reason": "铁路公路hot但ret5-1.22%为负，WATCH",
+      "rps120": 94.96
+    },
+    {
+      "code": "603893",
+      "name": "瑞芯微",
+      "reason": "半导体98/128 cold，cold_days=7",
+      "rps120": 94.81
+    },
+    {
+      "code": "300866",
+      "name": "安克创新",
+      "reason": "消费电子121/128 cold",
+      "rps120": 92.94
+    },
+    {
+      "code": "600007",
+      "name": "中国国贸",
+      "reason": "房地产开发126/128 cold 10日",
+      "rps120": 89.48
+    }
+  ],
+  "new_learnings": [
+    {
+      "text": "5日排名领先的板块若当日落入1日跌幅bottom5(如12-31银行-1.4%~-2.8%)，sector_rank有一日滞后，应等板块止跌再入场，而非逆着当日资金方向买入",
+      "type": "heuristic",
+      "tags": [
+        "sector",
+        "timing",
+        "entry-filter"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "h076",
+      "mechanism": "5日排名滞后于当日资金切换，高低切换期领先板块可能在1-2日内掉出前列"
+    },
+    {
+      "text": "入场前核对除息日：股息率2-3%的银行股在入场后3日内除息，会机械下跌并可能触发'前3日-3%'卖出规则",
+      "type": "rule",
+      "tags": [
+        "entry-filter",
+        "exit-rule"
+      ],
+      "evidence_type": "supporting",
+      "related_hypothesis": "",
+      "mechanism": "除息导致价格下调，若盈亏未复权则会误判为下跌"
+    }
+  ],
+  "market_summary": "宽度5.26:1，52涨停/22跌停，三大指数全红，entry_regime强势1.0x。网安带动软件全面上涨(金融界12-31)，银行/地产调整(华尔街见闻12-31)。Hot sectors(top5)：股份制银行+3.31/国有大行+3.22/航运港口+2.76/保险+2.67/软件开发+1.98；Cold sectors(bottom5)：渔业-11.64/焦炭-9.30/房地产开发-8.23/饲料-8.09/电机-7.93。Position sector alignment: 7/8在hot区(3只ret5为正)。IV均值33%中性，50ETF代理0.31%需半仓。卖出天味食品(第15日时间止损)；可选候选均为银行股，今日被卖出且临近除息，不开新仓。",
+  "market_sentiment": "neutral",
+  "market_call": "谨慎积极"
+}

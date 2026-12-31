@@ -14,9 +14,9 @@
 > `date`、`tz` (US=影响其后第一个A股交易日 / CN=当日)、`kind`、`note`。不要改 `ai:`、`src:` 和 `id:` 三行（🤖 可留可删）。
 > 标题日期 = A股影响日，由 date+tz 推算，重写时刷新。规则与局限: docs/EVENT_INBOX/DECISIONS.md
 
-_更新: 2026-12-30 · 共 13 条 · 待定 0 条_
+_更新: 2026-12-31 · 共 13 条 · 待定 0 条_
 
-## 2026-12-31 (T-1) 美国 — 美国美联储公布12月会议纪要
+## 2026-12-31 (T-0) 美国 — 美国美联储公布12月会议纪要
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-30   tz: US   kind: other
   note:
@@ -24,7 +24,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-31 03:00 |
   id: wscn-20261231-7bd2b964
 
-## 2026-12-31 (T-1) 中国 — 中国官方制造业PMI
+## 2026-12-31 (T-0) 中国 — 中国官方制造业PMI
 - [-] keep 🤖   impact: medium   direction: two_sided
   date: 2026-12-31   tz: CN   kind: macro_release
   note:
@@ -32,7 +32,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2026-12-31 09:30 | https://wallstreetcn.com/calendar/CN151359/overview
   id: wscn-20261231-CN151359
 
-## 2027-01-04 (T-5) 美国 — 美国跨年休市：A股1月1日至3日休市、港股、美日韩1月1日休市
+## 2027-01-04 (T-4) 美国 — 美国跨年休市：A股1月1日至3日休市、港股、美日韩1月1日休市
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-01   tz: US   kind: other
   note:
@@ -40,7 +40,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-01 00:00 |
   id: wscn-20270101-9f32e274
 
-## 2027-01-04 (T-5) 美国 — 1月3日：美国第120届国会宣誓就职
+## 2027-01-04 (T-4) 美国 — 1月3日：美国第120届国会宣誓就职
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-03   tz: US   kind: other
   note:
@@ -48,7 +48,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-03 12:02 |
   id: wscn-20270103-03b7842e
 
-## 2027-01-04 (T-5) 美国 — 美国第120届国会宣誓就职（美东1月3日正午）
+## 2027-01-04 (T-4) 美国 — 美国第120届国会宣誓就职（美东1月3日正午）
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-03   tz: US   kind: other
   note:
@@ -56,7 +56,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-04 01:00 |
   id: wscn-20270104-6f99445f
 
-## 2027-01-06 (T-7) 美国 — 美国黄仁勋在CES 2027发表主题演讲
+## 2027-01-06 (T-6) 美国 — 美国黄仁勋在CES 2027发表主题演讲
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-05   tz: US   kind: other
   note:
@@ -64,7 +64,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-06 04:00 |
   id: wscn-20270106-5d2629df
 
-## 2027-01-11 (T-12) 美国 — 美国12月非农就业人口变动(万人)
+## 2027-01-11 (T-11) 美国 — 美国12月非农就业人口变动(万人)
 - [-] keep 🤖   impact: medium   direction: two_sided
   date: 2027-01-08   tz: US   kind: other
   note:
@@ -72,7 +72,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-08 21:30 | https://wallstreetcn.com/calendar/US121058/overview
   id: wscn-20270108-US121058
 
-## 2027-01-14 (T-15) 美国 — 美国12月CPI同比
+## 2027-01-14 (T-14) 美国 — 美国12月CPI同比
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2027-01-13   tz: US   kind: other
   note:
@@ -80,7 +80,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-13 21:30 | https://wallstreetcn.com/calendar/US111017/overview
   id: wscn-20270113-US111017
 
-## 2027-01-14 (T-15) 中国台北 — 中国台北台积电2026年第四季法说会，北京时间1月14日14时举行
+## 2027-01-14 (T-14) 中国台北 — 中国台北台积电2026年第四季法说会，北京时间1月14日14时举行
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2027-01-14   tz: CN   kind: other
   note:
@@ -88,7 +88,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-14 14:00 |
   id: wscn-20270114-32365f31
 
-## 2027-01-18 (T-19) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
+## 2027-01-18 (T-18) 瑞典 — 瑞典世界经济论坛达沃斯年会（18日–22日）
 - [-] keep 🤖   impact: low   direction: two_sided
   date: 2027-01-18   tz: CN   kind: other
   note:
@@ -96,7 +96,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-18 00:00 |
   id: wscn-20270118-7236a547
 
-## 2027-01-28 (T-29) 美国 — 美国美联储1月议息会议，决议北京时间1月28日3时公布
+## 2027-01-28 (T-28) 美国 — 美国美联储1月议息会议，决议北京时间1月28日3时公布
 - [-] keep 🤖   impact: high   direction: two_sided
   date: 2027-01-27   tz: US   kind: other
   note:
@@ -104,7 +104,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-01-28 03:00 |
   id: wscn-20270128-a5cc40dd
 
-## 2027-02-08 (T-40) 中国 — 中国DeepSeek向上海证券交易所提交科创板上市申请（最迟2027年2月6日）
+## 2027-02-08 (T-39) 中国 — 中国DeepSeek向上海证券交易所提交科创板上市申请（最迟2027年2月6日）
 - [x] keep 🤖   impact: medium   direction: two_sided
   date: 2027-02-06   tz: CN   kind: other
   note:
@@ -112,7 +112,7 @@ _更新: 2026-12-30 · 共 13 条 · 待定 0 条_
   src: wallstreetcn imp=4 北京 2027-02-06 00:00 |
   id: wscn-20270206-3d1a8ac8
 
-## 2027-02-10 (T-42) 美国 — 美国众议院就AI监管举行听证，OpenAI、Anthropic、谷歌、Meta、SpaceX五家CEO出席
+## 2027-02-10 (T-41) 美国 — 美国众议院就AI监管举行听证，OpenAI、Anthropic、谷歌、Meta、SpaceX五家CEO出席
 - [x] keep 🤖   impact: low   direction: two_sided
   date: 2027-02-09   tz: US   kind: other
   note:

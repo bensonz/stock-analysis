@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-31",
+  "slot": "noon",
+  "run_started_at": "2026-12-31T11:35:06.401136+08:00",
+  "status": "success",
+  "exit_code": 0,
+  "total_duration_sec": 152.3,
+  "phases": {
+    "health_check": {
+      "status": "ok",
+      "duration_sec": 0.0,
+      "sources": {
+        "sina": {
+          "status": "ok",
+          "latency_ms": 75.9
+        },
+        "cheesefortune": {
+          "status": "ok",
+          "latency_ms": 499.3
+        },
+        "pricedb": {
+          "status": "ok",
+          "latest_date": "2026-12-30",
+          "stale": false
+        }
+      }
+    },
+    "preflight_pricedb": {
+      "status": "ok",
+      "duration_sec": 0.0,
+      "latest_date": "2026-12-30",
+      "target": "2026-12-30",
+      "snapshot": null,
+      "stock_list": "stock list: 5587 listed, 2 new (301698, 920316)"
+    },
+    "collect": {
+      "status": "ok",
+      "duration_sec": 51.4,
+      "errors": []
+    },
+    "llm_analysis": {
+      "status": "ok",
+      "duration_sec": 99.1
+    },
+    "apply": {
+      "status": "ok",
+      "duration_sec": 1.8
+    },
+    "validate": {
+      "status": "warnings",
+      "duration_sec": 0.0,
+      "errors": [
+        "RULE check_stop_proximity: 600926 — 🟠 WATCH — 4.9% above stop. Monitor closely. No immediate action but be ready."
+      ]
+    }
+  },
+  "gates": {
+    "phase1_to_phase2": {
+      "passed": true,
+      "hard_fails": [],
+      "soft_warns": [],
+      "notes": []
+    },
+    "phase2_to_phase3": {
+      "passed": true,
+      "hard_fails": [],
+      "soft_warns": [],
+      "notes": []
+    },
+    "phase3_to_phase4": {
+      "passed": true,
+      "hard_fails": [],
+      "soft_warns": [],
+      "notes": [
+        "rule check_stop_proximity: 🟠 WATCH — 4.9% above stop. Monitor closely. No immediate action but be ready."
+      ]
+    }
+  }
+}

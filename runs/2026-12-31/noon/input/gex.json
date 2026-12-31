@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-31",
+  "source": "期权实验室 http://47.94.238.128:8080/api/history/gex (自建后端, 每标的可复查)",
+  "etf_gex_data": [
+    {
+      "underlying": "510050",
+      "spot": 2.874,
+      "flip_point": 2.936,
+      "dist_to_flip_pct": -2.12,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴下方(put-gamma主导区)",
+      "total_net_gex": 176236480.6527828,
+      "call_wall": 2.85,
+      "put_wall": 2.85,
+      "expiry_month": "2701",
+      "captured_at": "2026-12-31T03:30:00.031558+00:00",
+      "name": "50ETF"
+    },
+    {
+      "underlying": "510300",
+      "spot": 4.041,
+      "flip_point": 4.122,
+      "dist_to_flip_pct": -1.97,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴下方(put-gamma主导区)",
+      "total_net_gex": 157565307.95189273,
+      "call_wall": 4.1,
+      "put_wall": 4.0,
+      "expiry_month": "2701",
+      "captured_at": "2026-12-31T03:30:00.415705+00:00",
+      "name": "300ETF"
+    },
+    {
+      "underlying": "510500",
+      "spot": 6.448,
+      "flip_point": 7.119,
+      "dist_to_flip_pct": -9.43,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴下方(put-gamma主导区)",
+      "total_net_gex": 30965749.909190536,
+      "call_wall": 6.5,
+      "put_wall": 6.5,
+      "expiry_month": "2701",
+      "captured_at": "2026-12-31T03:30:00.558083+00:00",
+      "name": "500ETF"
+    },
+    {
+      "underlying": "588000",
+      "spot": 1.297,
+      "flip_point": 1.417,
+      "dist_to_flip_pct": -8.47,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴下方(put-gamma主导区)",
+      "total_net_gex": 69373203.47840098,
+      "call_wall": 1.4,
+      "put_wall": 1.25,
+      "expiry_month": "2701",
+      "captured_at": "2026-12-31T03:30:01.399495+00:00",
+      "name": "科创50ETF"
+    },
+    {
+      "underlying": "159915",
+      "spot": 2.222,
+      "flip_point": 2.439,
+      "dist_to_flip_pct": -8.88,
+      "regime": "净正gamma(压制倾向)",
+      "spot_vs_flip": "剖面零轴下方(put-gamma主导区)",
+      "total_net_gex": 76802918.5691753,
+      "call_wall": 2.4,
+      "put_wall": 2.2,
+      "expiry_month": "2701",
+      "captured_at": "2026-12-31T03:30:00.840493+00:00",
+      "name": "创业板ETF"
+    }
+  ],
+  "coverage": {
+    "expected": 5,
+    "fetched": 5,
+    "missing": [],
+    "partial": false
+  },
+  "overall": {
+    "signal": "全面净正gamma",
+    "net_negative": "0/5",
+    "below_flip": "5/5",
+    "implication": "全部标的做市净多gamma——对冲盘压制波动，倾向收敛/钉住。注意：现价虽均处行权价剖面put-gamma主导区（零轴下方），但整体净gamma为正——剖面位置是结构参考，不改变当前压制判读。"
+  }
+}

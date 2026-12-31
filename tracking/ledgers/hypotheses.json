@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "hypotheses": [
     {
       "id": "h001",
@@ -4928,7 +4928,7 @@
       "type": "observation",
       "status": "rule",
       "created": "2026-06-26",
-      "lastTested": "2026-12-30",
+      "lastTested": "2026-12-31",
       "mechanism": "机构调仓从高估值成长股转向低估值防御股通常需要数个交易日完成,首日极差扩大往往是加速信号而非反转信号。",
       "evidence": {
         "supporting": [
@@ -5291,6 +5291,10 @@
           {
             "date": "2026-12-30",
             "detail": "恐慌日(涨跌比0.17、跌停45)红利防御持仓(银行/高速/港口)整体收红、组合日盈利为正——板块优先规则把仓位对齐到资金避险方向，弱市中比个股选择更有效"
+          },
+          {
+            "date": "2026-12-31",
+            "detail": "5日排名领先的板块若当日落入1日跌幅bottom5(如12-31银行-1.4%~-2.8%)，sector_rank有一日滞后，应等板块止跌再入场，而非逆着当日资金方向买入"
           }
         ],
         "contradicting": [
@@ -5300,9 +5304,9 @@
           }
         ]
       },
-      "sampleSize": 91,
+      "sampleSize": 92,
       "hitRate": 0.989,
-      "confidence": 0.978,
+      "confidence": 0.979,
       "tags": [
         "sector",
         "exit-rule"
@@ -10832,6 +10836,34 @@
       "tags": [
         "entry-filter",
         "timing"
+      ],
+      "parentRule": null,
+      "retiredDate": null,
+      "retiredReason": null
+    },
+    {
+      "id": "h243",
+      "text": "入场前核对除息日：股息率2-3%的银行股在入场后3日内除息，会机械下跌并可能触发'前3日-3%'卖出规则",
+      "type": "rule",
+      "status": "observation",
+      "created": "2026-12-31",
+      "lastTested": "2026-12-31",
+      "mechanism": "除息导致价格下调，若盈亏未复权则会误判为下跌",
+      "evidence": {
+        "supporting": [
+          {
+            "date": "2026-12-31",
+            "detail": "入场前核对除息日：股息率2-3%的银行股在入场后3日内除息，会机械下跌并可能触发'前3日-3%'卖出规则"
+          }
+        ],
+        "contradicting": []
+      },
+      "sampleSize": 1,
+      "hitRate": 1.0,
+      "confidence": 0.6,
+      "tags": [
+        "entry-filter",
+        "exit-rule"
       ],
       "parentRule": null,
       "retiredDate": null,

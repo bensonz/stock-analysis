@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-31",
+  "actions": [
+    {
+      "code": "603317",
+      "name": "天味食品",
+      "action": "SELL",
+      "price": 15.08,
+      "pnl_pct": -1.95,
+      "note": "持有第15个交易日浮亏-1.95%未达+3%，时间止损触发无例外；今日-3.33%跌破MA5/10/20；调味发酵品Ⅱ 74/128 mid且ret5-4.32%；增持坛坛香为整合非业绩催化(证券时报网12-25)"
+    },
+    {
+      "code": "601298",
+      "name": "青岛港",
+      "action": "HOLD",
+      "price": 11.75,
+      "pnl_pct": 15.42,
+      "note": "浮盈+15.42%，止损保本10.18；航运港口3/128 ret5+2.76%；今日再创历史新高融资客加仓(证券时报网12-31)；到12.22(+20%)上移止损至11.20"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "action": "HOLD",
+      "price": 37.52,
+      "pnl_pct": 4.48,
+      "note": "浮盈+4.48%，今日逆市+0.72%，计算机设备13/128 hot；融资deleveraging为风险项；止损34.11"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "action": "HOLD",
+      "price": 30.15,
+      "pnl_pct": 3.64,
+      "note": "浮盈+3.64%，煤炭开采22/128 hot；止损27.64；约01-08第15日需≥29.96"
+    },
+    {
+      "code": "000429",
+      "name": "粤高速A",
+      "action": "HOLD",
+      "price": 14.33,
+      "pnl_pct": 2.72,
+      "note": "浮盈+2.72%，铁路公路17/128 hot但ret5-1.22%；融资adding；止损13.25"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "action": "HOLD",
+      "price": 35.84,
+      "pnl_pct": 1.01,
+      "note": "浮盈+1.01%，城商行Ⅱ 6/128 ret5+1.48%；今日银行板块回撤需盯，前3日-3%线约34.42；止损33.71"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "action": "HOLD",
+      "price": 10.89,
+      "pnl_pct": 0.74,
+      "note": "浮盈+0.74%，铁路公路17/128 hot，融资adding；止损10.27"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "action": "HOLD",
+      "price": 18.19,
+      "pnl_pct": -0.11,
+      "note": "浮亏-0.11%，城商行Ⅱ 6/128；距止损4.89%(WATCH)，前3日-3%线约17.66；网安提示事件属情绪面；止损17.30"
+    }
+  ],
+  "portfolioStats": {
+    "totalPositions": 7,
+    "totalEquity": 964300.36,
+    "dayPnl": -1614.0,
+    "dayReturnPct": -0.17,
+    "totalReturnPct": -3.57,
+    "unrealizedPnl": 10019.0,
+    "realizedPnl": -45718.64,
+    "cashPct": 78.45
+  },
+  "entryRegime": {
+    "allow_new_positions": true,
+    "regime": "strong",
+    "breadth_ratio": 5.2569,
+    "up": 4584,
+    "down": 872,
+    "positive_indices": [
+      "上证指数",
+      "深证成指",
+      "创业板指"
+    ],
+    "negative_indices": [],
+    "limit_ups": 52,
+    "limit_downs": 22,
+    "sizing_multiplier": 1.0,
+    "hard_block": false,
+    "reason": "Entry regime strong: breadth 5.26:1, 3/3 major indices green, 52 limit-ups / 22 limit-downs. Allow entries at full size; per-stock overextension is filtered individually (dist_ma)."
+  },
+  "newPositions": [],
+  "blockedOpens": [],
+  "marketContext": {
+    "summary": "宽度5.26:1，52涨停/22跌停，三大指数全红，entry_regime强势1.0x。网安带动软件全面上涨(金融界12-31)，银行/地产调整(华尔街见闻12-31)。Hot sectors(top5)：股份制银行+3.31/国有大行+3.22/航运港口+2.76/保险+2.67/软件开发+1.98；Cold sectors(bottom5)：渔业-11.64/焦炭-9.30/房地产开发-8.23/饲料-8.09/电机-7.93。Position sector alignment: 7/8在hot区(3只ret5为正)。IV均值33%中性，50ETF代理0.31%需半仓。卖出天味食品(第15日时间止损)；可选候选均为银行股，今日被卖出且临近除息，不开新仓。"
+  }
+}

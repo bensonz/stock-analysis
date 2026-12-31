@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-31",
+  "slot": "noon",
+  "runs": [
+    {
+      "phase": "collect",
+      "start": 1798688124.222868,
+      "errors": [],
+      "end": 1798688175.615593,
+      "duration_sec": 51.4
+    },
+    {
+      "phase": "llm_analysis",
+      "response_size_bytes": 8345,
+      "tokens": {
+        "input_tokens": 379901,
+        "output_tokens": 9983
+      },
+      "rounds": 2,
+      "tool_calls_count": 5,
+      "duration_sec": 99.1,
+      "fallback_used": false,
+      "provider": "anthropic",
+      "decision_source": "Claude primary",
+      "primary_model": "claude-opus-5-5"
+    },
+    {
+      "phase": "apply",
+      "start": 1798688275.336573,
+      "actions": [
+        "SELL 603317",
+        "Generated watchlist",
+        "Generated report",
+        "Saved daily summary",
+        "Hypothesis: Updated h076 (rule): +1 supporting evidence → hitRate=99%, n=92",
+        "Hypothesis: Created h243 (observation): 入场前核对除息日：股息率2-3%的银行股在入场后3日内除息，会机械下跌并可能触发'前3日-3%'卖出规则...",
+        "Updated LEARNINGS.md (legacy)"
+      ],
+      "corporate_actions": {
+        "date": "2026-12-31",
+        "status": "ok",
+        "checked": 8,
+        "applied": [],
+        "fetch_failed": [],
+        "warnings": []
+      },
+      "post_apply_rule_violations": {
+        "status": "violations",
+        "total_rules": 6,
+        "total_violations": 1,
+        "crashed_rules": 0,
+        "rules": [
+          {
+            "rule": "check_breakout_failure",
+            "file": "scripts/rules/check_breakout_failure.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_iv_filter",
+            "file": "scripts/rules/check_iv_filter.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_overextended_entry",
+            "file": "scripts/rules/check_overextended_entry.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_stop_proximity",
+            "file": "scripts/rules/check_stop_proximity.py",
+            "status": "violations",
+            "exit_code": 1,
+            "violations": [
+              {
+                "code": "600926",
+                "name": "杭州银行",
+                "rule": "stop_proximity",
+                "severity": "WATCH",
+                "currentPrice": 18.19,
+                "stopLoss": 17.3,
+                "distance_pct": 4.89,
+                "suggestion": "🟠 WATCH — 4.9% above stop. Monitor closely. No immediate action but be ready."
+              }
+            ],
+            "error": null
+          },
+          {
+            "rule": "check_time_decay",
+            "file": "scripts/rules/check_time_decay.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          },
+          {
+            "rule": "check_volume_below_mavol30",
+            "file": "scripts/rules/check_volume_below_mavol30.py",
+            "status": "ok",
+            "exit_code": 0,
+            "violations": [],
+            "error": null
+          }
+        ]
+      },
+      "end": 1798688277.135941,
+      "duration_sec": 1.8
+    }
+  ],
+  "validation_errors": [
+    "RULE check_stop_proximity: 600926 — 🟠 WATCH — 4.9% above stop. Monitor closely. No immediate action but be ready."
+  ],
+  "summary": {
+    "totalPhases": 3,
+    "totalDurationSec": 152.29999999999998
+  }
+}
